@@ -43,9 +43,7 @@
 ::-webkit-scrollbar-track {
   border-radius: 0px !important;
   background: var(--backgroundColor);
-  box-shadow:
-    inset 1px 1px 2px #cfcfd4,
-    inset -1px -1px 2px #ffffff;
+  box-shadow: inset 1px 1px 2px #cfcfd4, inset -1px -1px 2px #ffffff;
 }
 ::-webkit-scrollbar-thumb {
   background-color: #bdbdbd;
@@ -248,7 +246,9 @@ input {
 .select2 {
   min-width: 100px;
 }
-.select2-container--default .select2-selection--single .select2-selection__arrow {
+.select2-container--default
+  .select2-selection--single
+  .select2-selection__arrow {
   left: 1px;
   right: unset;
   top: 50%;
@@ -262,7 +262,8 @@ span.select2.select2-container.select2-container--default {
   margin-bottom: 2px;
   padding: 12px;
 }
-.select2-container--default .select2-results__option--highlighted.select2-results__option--selectable {
+.select2-container--default
+  .select2-results__option--highlighted.select2-results__option--selectable {
   background-color: var(--secondColor) !important;
   color: var(--whiteColor) !important;
 }
@@ -761,9 +762,8 @@ textarea.inputForm {
             object-fit: cover;
             border-radius: 12px;
             @media (max-width: 768px) {
-              border-radius: 0px 0px 12px 12px;;
+              border-radius: 0px 0px 12px 12px;
             }
-      
           }
         }
       }
@@ -1306,7 +1306,8 @@ footer {
   padding: 80px 0;
   display: flex;
   flex-direction: column;
-  background: linear-gradient(to left, #1f3236, #1f323687), url(../img/banner.jpg);
+  background: linear-gradient(to left, #1f3236, #1f323687),
+    url(../img/banner.jpg);
   background-size: cover;
   @media (max-width: 768px) {
     padding: 50px 10px;
@@ -1791,8 +1792,14 @@ footer {
     background-color: var(--mainColor);
     transition: var(--transition);
   }
-  table.dataTable.dtr-inline.collapsed > tbody > tr.parent > td.dtr-control:before,
-  table.dataTable.dtr-inline.collapsed > tbody > tr.parent > th.dtr-control:before {
+  table.dataTable.dtr-inline.collapsed
+    > tbody
+    > tr.parent
+    > td.dtr-control:before,
+  table.dataTable.dtr-inline.collapsed
+    > tbody
+    > tr.parent
+    > th.dtr-control:before {
     content: "-";
     background-color: var(--secondColor);
   }
@@ -2534,12 +2541,14 @@ footer {
 .vision {
   padding: 50px 0;
   position: relative;
-  background: linear-gradient(to left, #06253b00, var(--mainColor10)), url(../img/bg-1.jpg);
+  background: linear-gradient(to left, #06253b00, var(--mainColor10)),
+    url(../img/bg-1.jpg);
   background-attachment: fixed;
   background-size: cover;
   background-position: right top;
   @media (max-width: 768px) {
-    background: linear-gradient(to bottom, #06253b00, var(--mainColor10)), url(../img/bg-1.jpg);
+    background: linear-gradient(to bottom, #06253b00, var(--mainColor10)),
+      url(../img/bg-1.jpg);
   }
   .inner {
     width: min(100% - 30px, 1320px);
@@ -2886,5 +2895,12 @@ footer {
         transform: translateY(0%);
       }
     }
+  }
+}
+
+.Map {
+  #map {
+    height: 400px;
+    width: 100%;
   }
 }

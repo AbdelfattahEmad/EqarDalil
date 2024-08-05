@@ -1,352 +1,456 @@
 <!DOCTYPE html>
 <html>
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="" />
+    <!-- title -->
+    <title>دار دليل العقارية</title>
+    <!-- favicon -->
+    <link rel="icon" type="image/x-icon" href="img/fav.svg" />
+    <!-- aos -->
+    <link rel="stylesheet" href="css/aos.css" />
+    <!-- odometer -->
+    <link rel="stylesheet" href="css/odometer.min.css" />
+    <!-- Swiper -->
+    <link rel="stylesheet" href="css/swiper-bundle.min.css" />
+    <!-- fancybox -->
+    <link rel="stylesheet" href="css/jquery.fancybox.min.css" />
+    <!-- select2 -->
+    <link rel="stylesheet" href="css/select2.min.css" />
+    <!-- Custom style  -->
+    <link rel="stylesheet" id="styleLink" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css"
+      integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm"
+      crossorigin="anonymous"
+    />
+  </head>
 
-<head>
-  <!-- Required meta tags -->
-  <meta charset="UTF-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="" />
-  <!-- title -->
-  <title> دار دليل العقارية </title>
-  <!-- favicon -->
-  <link rel="icon" type="image/x-icon" href="img/fav.svg" />
-  <!-- aos -->
-  <link rel="stylesheet" href="css/aos.css" />
-  <!-- odometer -->
-  <link rel="stylesheet" href="css/odometer.min.css" />
-  <!-- Swiper -->
-  <link rel="stylesheet" href="css/swiper-bundle.min.css" />
-  <!-- fancybox -->
-  <link rel="stylesheet" href="css/jquery.fancybox.min.css" />
-  <!-- select2 -->
-  <link rel="stylesheet" href="css/select2.min.css" />
-  <!-- Custom style  -->
-  <link rel="stylesheet" id="styleLink" href="css/style.css" />
-
-</head>
-
-<body>
-  <!-- ================ Header ================= -->
-  <section class="headerContact">
-    <div class="inner">
-      <a href="#!" class="link location">
-        <img src="img/icons/location.svg" class="icon" alt="">
-        الرياض - المملكة العربية السعودية
-      </a>
-      <a href="#!" class="link working">
-        <img src="img/icons/clock.svg" class="icon" alt="">
-        الاحد - الخميس 9:00 - 1800
-      </a>
-      <a href="#!" class="link call">
-        <img src="img/icons/call.svg" class="icon" alt="">
-        (+996)05000000
-      </a>
-    </div>
-  </section>
-  <header>
-    <nav>
-      <!-- logo -->
-      <a class="logo" href="index.html" style="text-decoration: none; color: #0000;">
-        <img src="img/logo.svg" />
-      </a>
-      <!-- nav menu -->
-      <div class="navMenu">
-        <a class="navLink" href="index.html"> الرئيسية </a>
-        <a class="navLink" href="about.html"> من نحن </a>
-        <a class="navLink" href="allProjects.html"> المشاريع </a>
-        <a class="navLink" href="gallery.html"> معرض الصور </a>
-        <a class="navLink" href="contact.html"> تواصل </a>
-        <div class="dropdown">
-          <img class="icon me-2" src="img/icons/language.svg" alt="">
-          اللغة
-          <div class="dropdown-content">
-            <a href="#!" id="arabicLanguage" class="dropdownItem">
-              <img src="img/flag.svg" alt="">
-              عربي
-            </a>
-            <a href="#!" id="englishLanguage" class="dropdownItem">
-              <img src="img/en_flag.svg" alt="">
-              English
-            </a>
+  <body>
+    <!-- ================ Header ================= -->
+    <section class="headerContact">
+      <div class="inner">
+        <a href="#!" class="link location">
+          <img src="img/icons/location.svg" class="icon" alt="" />
+          الرياض - المملكة العربية السعودية
+        </a>
+        <a href="#!" class="link working">
+          <img src="img/icons/clock.svg" class="icon" alt="" />
+          الاحد - الخميس 9:00 - 1800
+        </a>
+        <a href="#!" class="link call">
+          <img src="img/icons/call.svg" class="icon" alt="" />
+          (+996)05000000
+        </a>
+      </div>
+    </section>
+    <header>
+      <nav>
+        <!-- logo -->
+        <a
+          class="logo"
+          href="index.html"
+          style="text-decoration: none; color: #0000"
+        >
+          <img src="img/logo.svg" />
+        </a>
+        <!-- nav menu -->
+        <div class="navMenu">
+          <a class="navLink" href="index.html"> الرئيسية </a>
+          <a class="navLink" href="about.html"> من نحن </a>
+          <a class="navLink" href="allProjects.html"> المشاريع </a>
+          <a class="navLink" href="gallery.html"> معرض الصور </a>
+          <a class="navLink" href="contact.html"> تواصل </a>
+          <div class="dropdown">
+            <img class="icon me-2" src="img/icons/language.svg" alt="" />
+            اللغة
+            <div class="dropdown-content">
+              <a href="#!" id="arabicLanguage" class="dropdownItem">
+                <img src="img/flag.svg" alt="" />
+                عربي
+              </a>
+              <a href="#!" id="englishLanguage" class="dropdownItem">
+                <img src="img/en_flag.svg" alt="" />
+                English
+              </a>
+            </div>
           </div>
         </div>
-      </div>
-      <!-- toggle btn -->
-      <div class="navBtn">
-        <span></span>
-        <span></span>
-        <span></span>
-      </div>
-    </nav>
-  </header>
-  <!-- ================ /Header ================= -->
-  <!--(((((((((((((((((((((((()))))))))))))))))))))))-->
-  <!--((((((((((((((((((( content )))))))))))))))))))-->
-  <!--(((((((((((((((((((((((()))))))))))))))))))))))-->
-  <content>
-    <!-- banner -->
-    <section class="banner">
-      <div class="routeNav">
-        <!-- <button onclick="history.back()" class="Back">
+        <!-- toggle btn -->
+        <div class="navBtn">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </nav>
+    </header>
+    <!-- ================ /Header ================= -->
+    <!--(((((((((((((((((((((((()))))))))))))))))))))))-->
+    <!--((((((((((((((((((( content )))))))))))))))))))-->
+    <!--(((((((((((((((((((((((()))))))))))))))))))))))-->
+    <content>
+      <!-- banner -->
+      <section class="banner">
+        <div class="routeNav">
+          <!-- <button onclick="history.back()" class="Back">
           <img src="img/icons/arrow.svg" alt="">
         </button> -->
-        <div class="navigetor">
-          <h1> تعرف علينا </h1>
-          <div class="links">
-            <a href="index.html">
-              الرئيسية
-            </a>
-            <a href="#!">
-              من نحن
-            </a>
+          <div class="navigetor">
+            <h1>تعرف علينا</h1>
+            <div class="links">
+              <a href="index.html"> الرئيسية </a>
+              <a href="#!"> من نحن </a>
+            </div>
           </div>
         </div>
-      </div>
-    </section>
-    <!-- about -->
-    <section class="about">
-      <div class="col">
-        <!-- Swiper -->
-        <div class="swiper topSlider">
-          <div class="swiper-wrapper">
-            <div class="swiper-slide">
-              <img data-atropos-offset="4" src="img/banner1-1.jpg">
+      </section>
+      <!-- about -->
+      <section class="about">
+        <div class="col">
+          <!-- Swiper -->
+          <div class="swiper topSlider">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <img data-atropos-offset="4" src="img/banner1-1.jpg" />
+              </div>
+              <div class="swiper-slide">
+                <img data-atropos-offset="4" src="img/banner1-2.jpg" />
+              </div>
+              <div class="swiper-slide">
+                <img data-atropos-offset="4" src="img/banner1-3.jpg" />
+              </div>
+              <div class="swiper-slide">
+                <img data-atropos-offset="4" src="img/banner1-4.jpg" />
+              </div>
             </div>
-            <div class="swiper-slide">
-              <img data-atropos-offset="4" src="img/banner1-2.jpg">
+          </div>
+          <div class="experience">
+            <span> 10 </span>
+            اعوام من الخبرة
+          </div>
+        </div>
+        <div class="col">
+          <!-- title -->
+          <div class="title">
+            <div class="side">
+              <p data-aos="fade-up">
+                خبراتنا تمتد لسنوات طويلة نستعرض لك بعض من تاريخنا الملهم .
+              </p>
             </div>
-            <div class="swiper-slide">
-              <img data-atropos-offset="4" src="img/banner1-3.jpg">
+            <span class="distance"></span>
+            <div class="side">
+              <h6 data-aos="fade-up">من نحن</h6>
+              <h1 data-aos="fade-up">تعرف علينا عن كثب</h1>
             </div>
-            <div class="swiper-slide">
-              <img data-atropos-offset="4" src="img/banner1-4.jpg">
-            </div>
+          </div>
+          <p class="moreInfo" data-aos="fade-up" data-aos-delay="100">
+            شركة دار دليل العقارية العقارية ، شركة مساهمة سعودية مقفلة هي واحدة
+            من أكبر شركات التطوير العقاري السكني في المملكة العربية السعودية.
+            باعلى معاير الجودة والخدمة ونتميز عن غيرنا بــ
+          </p>
+          <ul>
+            <li>
+              <div class="special" data-aos="fade-up" data-aos-delay="200">
+                <span> الجودة </span>
+                جودتنا هي سر نجاحنا المستمر .
+              </div>
+            </li>
 
-          </div>
+            <li>
+              <div class="special" data-aos="fade-up" data-aos-delay="300">
+                <span> السرعة </span>
+                السرعة في العمل هي اكثر ما يهم عملاؤنا فلذلك تعتبر من اولوياتنا
+                .
+              </div>
+            </li>
+
+            <li>
+              <div class="special" data-aos="fade-up" data-aos-delay="400">
+                <span> المهارة </span>
+                لدينا افضل الفنيين والمهندسين في مجالتهم في المنطقة العربية .
+              </div>
+            </li>
+
+            <li>
+              <div class="special" data-aos="fade-up" data-aos-delay="500">
+                <span> الدقة </span>
+                خبرة المهندسين تتضح في دقتنا في تنفيذ المعمار بالمواصفات
+                القياسية .
+              </div>
+            </li>
+
+            <li>
+              <div class="special" data-aos="fade-up" data-aos-delay="600">
+                <span> الدعم </span>
+                لدينا افضل دعم لعملاؤنا الكرام .
+              </div>
+            </li>
+          </ul>
         </div>
-        <div class="experience">
-          <span> 10 </span>
-          اعوام من الخبرة
-        </div>
-      </div>
-      <div class="col">
+      </section>
+      <!-- values -->
+      <section class="values">
         <!-- title -->
-        <div class="title">
-          <div class="side">
-            <p data-aos="fade-up"> خبراتنا تمتد لسنوات طويلة نستعرض لك بعض من تاريخنا الملهم . </p>
+        <div class="sectionTitle">
+          <h6 data-aos="fade-up">
+            معا لتوفير بيئة سكنية مستدامة وعالية الجودة .
+          </h6>
+          <h1 data-aos="fade-up">القيم والمبادئ</h1>
+        </div>
+        <div class="inner">
+          <!--value  -->
+          <div class="value">
+            <img src="img/values/safety.svg" alt="" />
+            <div class="info">
+              <h5>السلامة</h5>
+              <p>
+                نحن نهتم بسلامة موظفينا وعملائنا من خلال توفير بيئات آمنة ومريحة
+              </p>
+            </div>
           </div>
-          <span class="distance"></span>
-          <div class="side">
-            <h6 data-aos="fade-up"> من نحن </h6>
-            <h1 data-aos="fade-up"> تعرف علينا عن كثب </h1>
+          <!--value  -->
+          <div class="value">
+            <img src="img/values/quality.svg" alt="" />
+            <div class="info">
+              <h5>الجودة</h5>
+              <p>
+                نتطلع باستمرار إلى تطوير مستوى الجودة وتحسينها في إطار قيامنا
+                باعمالنا من خلال رؤية جادة ومميزة.
+              </p>
+            </div>
+          </div>
+          <!--value  -->
+          <div class="value">
+            <img src="img/values/sustainability.svg" alt="" />
+            <div class="info">
+              <h5>الاستدامة</h5>
+              <p>نقدم منتجات ذات استدامة عالية واستثمار طويل المدى</p>
+            </div>
+          </div>
+          <!--value  -->
+          <div class="value">
+            <img src="img/values/Commitment.svg" alt="" />
+            <div class="info">
+              <h5>الالتزام</h5>
+              <p>ملتزمون بتسليم مشاريعنا لعملائنا في الوقت المحدد</p>
+            </div>
           </div>
         </div>
-        <p class="moreInfo" data-aos="fade-up" data-aos-delay="100">
-          شركة دار دليل العقارية العقارية ، شركة مساهمة سعودية مقفلة هي واحدة من أكبر شركات التطوير العقاري السكني في
-          المملكة العربية
-          السعودية.
+      </section>
+      <!-- Vision -->
+      <section class="vision">
+        <div class="inner">
+          <div class="info">
+            <h1 data-aos="fade-up">
+              <img class="icon" src="img/fav.svg" alt="" /> الرؤية
+            </h1>
+            <p data-aos="fade-up">
+              تسعى شركة دار دليل العقارية إلى تحقيق رؤية واضحة تتمثل في أن تصبح
+              الشركة الرائدة في مجال العقارات على المستوى المحلي والإقليمي، وذلك
+              من خلال توفير خدمات عالية الجودة والمهنية لعملائها. تهدف الشركة
+              أيضاً إلى تحقيق الاستدامة والنمو المستمر من خلال تطوير قدراتها
+              وتحسين خدماتها باستمرار، وتعزيز قدرات فريقها وتطوير مهاراتهم،
+              والتوسع في الأسواق المحلية والإقليمية .
+            </p>
+          </div>
+          <div class="image" data-aos="fade-up">
+            <img src="img/vision.jpg" alt="" />
+          </div>
+        </div>
+      </section>
 
-          باعلى معاير الجودة والخدمة ونتميز عن غيرنا بــ
-
-        </p>
-        <ul>
-          <li>
-            <div class="special" data-aos="fade-up" data-aos-delay="200">
-              <span> الجودة </span>
-              جودتنا هي سر نجاحنا المستمر .
-            </div>
-          </li>
-
-          <li>
-            <div class="special" data-aos="fade-up" data-aos-delay="300">
-              <span> السرعة </span>
-              السرعة في العمل هي اكثر ما يهم عملاؤنا فلذلك تعتبر من اولوياتنا .
-            </div>
-          </li>
-
-          <li>
-            <div class="special" data-aos="fade-up" data-aos-delay="400">
-              <span> المهارة </span>
-              لدينا افضل الفنيين والمهندسين في مجالتهم في المنطقة العربية .
-            </div>
-          </li>
-
-          <li>
-            <div class="special" data-aos="fade-up" data-aos-delay="500">
-              <span> الدقة </span>
-              خبرة المهندسين تتضح في دقتنا في تنفيذ المعمار بالمواصفات القياسية .
-            </div>
-          </li>
-
-          <li>
-            <div class="special" data-aos="fade-up" data-aos-delay="600">
-              <span> الدعم </span>
-              لدينا افضل دعم لعملاؤنا الكرام .
-            </div>
-          </li>
-
-        </ul>
-      </div>
-    </section>
-    <!-- values -->
-    <section class="values">
-
-      <!-- title -->
-      <div class="sectionTitle">
-        <h6 data-aos="fade-up"> معا لتوفير بيئة سكنية مستدامة وعالية الجودة . </h6>
-        <h1 data-aos="fade-up"> القيم والمبادئ </h1>
-      </div>
+      <!-- goals -->
+      <section class="goals">
+        <div class="inner">
+          <div class="image" data-aos="fade-up">
+            <img src="img/goals.jpg" alt="" />
+          </div>
+          <div class="info">
+            <h1 data-aos="fade-up">
+              <img class="icon" src="img/fav.svg" alt="" /> الاهداف
+            </h1>
+            <p data-aos="fade-up">
+              تلك هي أهداف شركة دار دليل العقارية للعقارات التي تسعى الشركة
+              لتحقيقها وتطويرها بشكل مستمر.
+            </p>
+            <ul data-aos="fade-up">
+              <li>تقديم خدمات عقارية مميزة وعالية الجودة لعملائنا.</li>
+              <li>التطوير المستمر والابتكار في الخدمات التي تقدمها الشركة.</li>
+              <li>تحقيق النمو والتوسع في سوق العقارات.</li>
+              <li>
+                تطوير شبكة شركائنا في العمل لتحقيق التعاون والنجاح المشترك.
+              </li>
+              <li>توفير الدعم والتدريب المستمر لفريق العمل.</li>
+              <li>
+                العمل على بناء علاقات قوية ومستدامة مع عملائنا وشركائنا في
+                العمل.
+              </li>
+              <li>تحقيق مستويات عالية من الأمانة والمهنية في كل ما نقوم به.</li>
+              <li>
+                السعي لأن نكون الشريك المفضل للعملاء في جميع أنحاء العالم.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </content>
+    <!--(((((((((((((((((((((((()))))))))))))))))))))))-->
+    <!--((((((((((((((((( / content )))))))))))))))))))-->
+    <!--(((((((((((((((((((((((()))))))))))))))))))))))-->
+    <!-- ================ Footer ================= -->
+    <footer>
       <div class="inner">
-
-        <!--value  -->
-        <div class="value">
-          <img src="img/values/safety.svg" alt="">
-          <div class="info">
-            <h5> السلامة </h5>
-            <p> نحن نهتم بسلامة موظفينا وعملائنا من خلال توفير بيئات آمنة ومريحة </p>
-          </div>
-        </div>
-        <!--value  -->
-        <div class="value">
-          <img src="img/values/quality.svg" alt="">
-          <div class="info">
-            <h5> الجودة </h5>
-            <p> نتطلع باستمرار إلى تطوير مستوى الجودة وتحسينها في إطار قيامنا باعمالنا من خلال رؤية جادة ومميزة. </p>
-          </div>
-        </div>
-        <!--value  -->
-        <div class="value">
-          <img src="img/values/sustainability.svg" alt="">
-          <div class="info">
-            <h5> الاستدامة </h5>
-            <p> نقدم منتجات ذات استدامة عالية واستثمار طويل المدى </p>
-          </div>
-        </div>
-        <!--value  -->
-        <div class="value">
-          <img src="img/values/Commitment.svg" alt="">
-          <div class="info">
-            <h5> الالتزام </h5>
-            <p> ملتزمون بتسليم مشاريعنا لعملائنا في الوقت المحدد </p>
-          </div>
-        </div>
-
-      </div>
-    </section>
-  </content>
-  <!--(((((((((((((((((((((((()))))))))))))))))))))))-->
-  <!--((((((((((((((((( / content )))))))))))))))))))-->
-  <!--(((((((((((((((((((((((()))))))))))))))))))))))-->
-  <!-- ================ Footer ================= -->
-  <footer>
-    <div class="inner">
-      <!-- col -->
-      <div class="col info">
-        <img src="img/logo.svg" alt="">
-        <p>
-          شركة دار دليل العقارية للعقارات شركة مساهمة سعودية مقفلة هي واحدة من أكبر شركات التطوير العقاري السكني في
-          المملكة العربية
-          السعودية. </p>
-        <div class="social ">
-          <!-- link -->
-          <a target="_blank" href="#!">
-            <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink"
-              xmlns:svgjs="http://svgjs.com/svgjs" width="20" height="20" x="0" y="0" viewBox="0 0 512 512"
-              style="enable-background:new 0 0 512 512" xml:space="preserve">
-              <path d="M512,97.248c-19.04,8.352-39.328,13.888-60.48,16.576c21.76-12.992,38.368-33.408,46.176-58.016
+        <!-- col -->
+        <div class="col info">
+          <img src="img/logo.svg" alt="" />
+          <p>
+            شركة دار دليل العقارية للعقارات شركة مساهمة سعودية مقفلة هي واحدة من
+            أكبر شركات التطوير العقاري السكني في المملكة العربية السعودية.
+          </p>
+          <div class="social">
+            <!-- link -->
+            <a target="_blank" href="#!">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                version="1.1"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+                xmlns:svgjs="http://svgjs.com/svgjs"
+                width="20"
+                height="20"
+                x="0"
+                y="0"
+                viewBox="0 0 512 512"
+                style="enable-background: new 0 0 512 512"
+                xml:space="preserve"
+              >
+                <path
+                  d="M512,97.248c-19.04,8.352-39.328,13.888-60.48,16.576c21.76-12.992,38.368-33.408,46.176-58.016
                       c-20.288,12.096-42.688,20.64-66.56,25.408C411.872,60.704,384.416,48,354.464,48c-58.112,0-104.896,47.168-104.896,104.992
                       c0,8.32,0.704,16.32,2.432,23.936c-87.264-4.256-164.48-46.08-216.352-109.792c-9.056,15.712-14.368,33.696-14.368,53.056
                       c0,36.352,18.72,68.576,46.624,87.232c-16.864-0.32-33.408-5.216-47.424-12.928c0,0.32,0,0.736,0,1.152
                       c0,51.008,36.384,93.376,84.096,103.136c-8.544,2.336-17.856,3.456-27.52,3.456c-6.72,0-13.504-0.384-19.872-1.792
                       c13.6,41.568,52.192,72.128,98.08,73.12c-35.712,27.936-81.056,44.768-130.144,44.768c-8.608,0-16.864-0.384-25.12-1.44
                       C46.496,446.88,101.6,464,161.024,464c193.152,0,298.752-160,298.752-298.688c0-4.64-0.16-9.12-0.384-13.568
-                      C480.224,136.96,497.728,118.496,512,97.248z" data-original="#000000"></path>
-            </svg>
-          </a>
-          <!-- link -->
-          <a target="_blank" href="#!">
-            <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink"
-              xmlns:svgjs="http://svgjs.com/svgjs" width="20" height="20" x="0" y="0" viewBox="0 0 155.139 155.139"
-              style="enable-background:new 0 0 512 512" xml:space="preserve">
-              <path id="f_1_" d="M89.584,155.139V84.378h23.742l3.562-27.585H89.584V39.184
+                      C480.224,136.96,497.728,118.496,512,97.248z"
+                  data-original="#000000"
+                ></path>
+              </svg>
+            </a>
+            <!-- link -->
+            <a target="_blank" href="#!">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                version="1.1"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+                xmlns:svgjs="http://svgjs.com/svgjs"
+                width="20"
+                height="20"
+                x="0"
+                y="0"
+                viewBox="0 0 155.139 155.139"
+                style="enable-background: new 0 0 512 512"
+                xml:space="preserve"
+              >
+                <path
+                  id="f_1_"
+                  d="M89.584,155.139V84.378h23.742l3.562-27.585H89.584V39.184
                           c0-7.984,2.208-13.425,13.67-13.425l14.595-0.006V1.08C115.325,0.752,106.661,0,96.577,0C75.52,0,61.104,12.853,61.104,36.452
-                          v20.341H37.29v27.585h23.814v70.761H89.584z" data-original="#010002">
-              </path>
-            </svg>
-          </a>
-          <!-- link -->
-          <a target="_blank" href="#!">
-            <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink"
-              xmlns:svgjs="http://svgjs.com/svgjs" width="512" height="512" x="0" y="0" viewBox="0 0 512 512"
-              style="enable-background:new 0 0 512 512" xml:space="preserve">
-              <g>
+                          v20.341H37.29v27.585h23.814v70.761H89.584z"
+                  data-original="#010002"
+                ></path>
+              </svg>
+            </a>
+            <!-- link -->
+            <a target="_blank" href="#!">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                version="1.1"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+                xmlns:svgjs="http://svgjs.com/svgjs"
+                width="512"
+                height="512"
+                x="0"
+                y="0"
+                viewBox="0 0 512 512"
+                style="enable-background: new 0 0 512 512"
+                xml:space="preserve"
+              >
                 <g>
                   <g>
-                    <path d="M404.831,94.739c-6.853,0-12.43,5.577-12.43,12.43s5.577,12.43,12.43,12.43c6.854,0,12.43-5.576,12.43-12.43
-                                      S411.685,94.739,404.831,94.739z" fill="#000000" data-original="#000000"></path>
+                    <g>
+                      <path
+                        d="M404.831,94.739c-6.853,0-12.43,5.577-12.43,12.43s5.577,12.43,12.43,12.43c6.854,0,12.43-5.576,12.43-12.43
+                                      S411.685,94.739,404.831,94.739z"
+                        fill="#000000"
+                        data-original="#000000"
+                      ></path>
+                    </g>
                   </g>
-                </g>
-                <g>
                   <g>
-                    <path
-                      d="M256,145.804c-60.762,0-110.196,49.434-110.196,110.196c0,60.762,49.434,110.197,110.196,110.197
+                    <g>
+                      <path
+                        d="M256,145.804c-60.762,0-110.196,49.434-110.196,110.196c0,60.762,49.434,110.197,110.196,110.197
                                       c60.763,0,110.197-49.434,110.197-110.196C366.197,195.239,316.763,145.804,256,145.804z"
-                      fill="#000000" data-original="#000000"></path>
+                        fill="#000000"
+                        data-original="#000000"
+                      ></path>
+                    </g>
                   </g>
-                </g>
-                <g>
                   <g>
-                    <path d="M371.643,0H140.357C62.964,0,0,62.964,0,140.358v231.285C0,449.037,62.964,512,140.357,512h231.286
+                    <g>
+                      <path
+                        d="M371.643,0H140.357C62.964,0,0,62.964,0,140.358v231.285C0,449.037,62.964,512,140.357,512h231.286
                                       C449.037,512,512,449.036,512,371.643V140.358C512,62.964,449.037,0,371.643,0z M256,396.432
                                       c-77.435,0-140.431-62.997-140.431-140.432S178.566,115.57,256,115.57S396.432,178.566,396.432,256S333.434,396.432,256,396.432z
                                        M404.831,149.836c-23.526,0-42.666-19.14-42.666-42.666c0-23.526,19.14-42.667,42.666-42.667
                                       c23.526,0,42.666,19.14,42.666,42.666S428.357,149.836,404.831,149.836z"
-                      fill="#000000" data-original="#000000"></path>
+                        fill="#000000"
+                        data-original="#000000"
+                      ></path>
+                    </g>
                   </g>
+                  <g></g>
+                  <g></g>
+                  <g></g>
+                  <g></g>
+                  <g></g>
+                  <g></g>
+                  <g></g>
+                  <g></g>
+                  <g></g>
+                  <g></g>
+                  <g></g>
+                  <g></g>
+                  <g></g>
+                  <g></g>
+                  <g></g>
                 </g>
-                <g>
-                </g>
-                <g>
-                </g>
-                <g>
-                </g>
-                <g>
-                </g>
-                <g>
-                </g>
-                <g>
-                </g>
-                <g>
-                </g>
-                <g>
-                </g>
-                <g>
-                </g>
-                <g>
-                </g>
-                <g>
-                </g>
-                <g>
-                </g>
-                <g>
-                </g>
-                <g>
-                </g>
-                <g>
-                </g>
-              </g>
-            </svg>
-          </a>
-          <!-- link -->
-          <a target="_blank" href="#!">
-            <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink"
-              xmlns:svgjs="http://svgjs.com/svgjs" width="512" height="512" x="0" y="0" viewBox="0 0 511.976 511.976"
-              style="enable-background:new 0 0 512 512" xml:space="preserve">
-              <g>
+              </svg>
+            </a>
+            <!-- link -->
+            <a target="_blank" href="#!">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                version="1.1"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+                xmlns:svgjs="http://svgjs.com/svgjs"
+                width="512"
+                height="512"
+                x="0"
+                y="0"
+                viewBox="0 0 511.976 511.976"
+                style="enable-background: new 0 0 512 512"
+                xml:space="preserve"
+              >
                 <g>
                   <g>
-                    <path d="M501.94,374.42c-68.448-11.264-99.296-81.376-100.544-84.352c-0.096-0.192-0.16-0.384-0.288-0.576
+                    <g>
+                      <path
+                        d="M501.94,374.42c-68.448-11.264-99.296-81.376-100.544-84.352c-0.096-0.192-0.16-0.384-0.288-0.576
                                       c-3.488-7.104-4.32-12.96-2.4-17.408c3.744-8.768,18.08-13.312,27.552-16.32c2.752-0.864,5.344-1.696,7.488-2.528
                                       c9.344-3.68,16-7.68,20.416-12.192c5.248-5.408,6.272-10.592,6.208-13.952c-0.16-8.192-6.432-15.488-16.448-19.04
                                       c-3.36-1.376-7.232-2.112-11.136-2.112c-2.656,0-6.624,0.352-10.368,2.112c-8,3.744-15.168,5.792-21.344,6.08
@@ -368,139 +472,131 @@
                                       c4.96,0.96,8.8,1.44,11.776,1.44h0.288h0.288c6.528,0,11.328-3.584,13.152-9.824c1.216-4.128,2.08-7.968,2.944-11.904
                                       c0.736-3.392,1.952-8.832,3.04-10.944c21.984-3.456,38.816-7.808,50.08-13.024c9.184-4.256,14.848-9.088,17.312-14.784
                                       c0.736-1.696,1.184-3.456,1.28-5.28C512.308,380.788,507.988,375.38,501.94,374.42z"
-                      fill="#000000" data-original="#000000"></path>
+                        fill="#000000"
+                        data-original="#000000"
+                      ></path>
+                    </g>
                   </g>
+                  <g></g>
+                  <g></g>
+                  <g></g>
+                  <g></g>
+                  <g></g>
+                  <g></g>
+                  <g></g>
+                  <g></g>
+                  <g></g>
+                  <g></g>
+                  <g></g>
+                  <g></g>
+                  <g></g>
+                  <g></g>
+                  <g></g>
                 </g>
-                <g>
-                </g>
-                <g>
-                </g>
-                <g>
-                </g>
-                <g>
-                </g>
-                <g>
-                </g>
-                <g>
-                </g>
-                <g>
-                </g>
-                <g>
-                </g>
-                <g>
-                </g>
-                <g>
-                </g>
-                <g>
-                </g>
-                <g>
-                </g>
-                <g>
-                </g>
-                <g>
-                </g>
-                <g>
-                </g>
-              </g>
-            </svg>
-          </a>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <!-- col -->
+        <div class="col hotLinks">
+          <h4 class="footerTitle">روابط سريعة</h4>
+          <div class="links">
+            <a href="index.html"> الرئيسية </a>
+            <a href="about.html"> من نحن </a>
+            <a href="allProjects.html"> المشاريع </a>
+            <a href="gallery.html"> معرض الصور </a>
+            <a href="maintenanceRequests.html"> طلبات الصيانة </a>
+            <a href="contact.html"> تواصل </a>
+          </div>
+        </div>
+        <!-- col -->
+        <div class="col contactFooter">
+          <h4 class="footerTitle">تواصل معنا</h4>
+          <div class="contactData">
+            <a href="#!" class="contactLink location">
+              <img src="img/icons/location.svg" class="icon" alt="" />
+              الرياض - المملكة العربية السعودية
+            </a>
+            <a href="#!" class="contactLink working">
+              <img src="img/icons/clock.svg" class="icon" alt="" />
+              الاحد - الخميس 9:00 - 1800
+            </a>
+            <a href="#!" class="contactLink call">
+              <img src="img/icons/call.svg" class="icon" alt="" />
+              (+996)05000000
+            </a>
+            <a href="#!" class="contactLink call">
+              <img src="img/icons/email.svg" class="icon" alt="" />
+              mail@mail.com
+            </a>
+          </div>
+        </div>
+        <!-- col -->
+        <div class="col gallery">
+          <h4 class="footerTitle">معرض الصور</h4>
+          <div class="photos">
+            <a data-fancybox="footerImg" href="img/banner1-1.jpg">
+              <img src="img/banner1-1.jpg" alt="" />
+            </a>
+            <a data-fancybox="footerImg" href="img/banner1-2.jpg">
+              <img src="img/banner1-2.jpg" alt="" />
+            </a>
+            <a data-fancybox="footerImg" href="img/banner1-3.jpg">
+              <img src="img/banner1-3.jpg" alt="" />
+            </a>
+            <a data-fancybox="footerImg" href="img/banner1-4.jpg">
+              <img src="img/banner1-4.jpg" alt="" />
+            </a>
+            <a data-fancybox="footerImg" href="img/banner1-1.jpg">
+              <img src="img/banner1-1.jpg" alt="" />
+            </a>
+            <a data-fancybox="footerImg" href="img/banner1-2.jpg">
+              <img src="img/banner1-2.jpg" alt="" />
+            </a>
+          </div>
         </div>
       </div>
-      <!-- col -->
-      <div class="col hotLinks">
-        <h4 class="footerTitle"> روابط سريعة </h4>
-        <div class="links">
-          <a href="index.html"> الرئيسية </a>
-          <a href="about.html"> من نحن </a>
-          <a href="allProjects.html"> المشاريع </a>
-          <a href="gallery.html"> معرض الصور </a>
-          <a href="maintenanceRequests.html"> طلبات الصيانة </a>
-          <a href="contact.html"> تواصل </a>
-        </div>
+      <div class="copyR">
+        كل الحقوق محفوظة
+        <a class="company" href="#!" target="_blank">
+          <!-- <img src="img/romoz_logo.png" alt=""> -->
+          دار دليل العقارية
+        </a>
+        <script>
+          document.write(new Date().getFullYear());
+        </script>
+        &copy;
       </div>
-      <!-- col -->
-      <div class="col contactFooter">
-        <h4 class="footerTitle"> تواصل معنا </h4>
-        <div class="contactData">
-          <a href="#!" class="contactLink location">
-            <img src="img/icons/location.svg" class="icon" alt="">
-            الرياض - المملكة العربية السعودية
-          </a>
-          <a href="#!" class="contactLink working">
-            <img src="img/icons/clock.svg" class="icon" alt="">
-            الاحد - الخميس 9:00 - 1800
-          </a>
-          <a href="#!" class="contactLink call">
-            <img src="img/icons/call.svg" class="icon" alt="">
-            (+996)05000000
-          </a>
-          <a href="#!" class="contactLink call">
-            <img src="img/icons/email.svg" class="icon" alt="">
-            mail@mail.com
-          </a>
-        </div>
-      </div>
-      <!-- col -->
-      <div class="col gallery">
-        <h4 class="footerTitle"> معرض الصور </h4>
-        <div class="photos">
-          <a data-fancybox="footerImg" href="img/banner1-1.jpg">
-            <img src="img/banner1-1.jpg" alt="">
-          </a>
-          <a data-fancybox="footerImg" href="img/banner1-2.jpg">
-            <img src="img/banner1-2.jpg" alt="">
-          </a>
-          <a data-fancybox="footerImg" href="img/banner1-3.jpg">
-            <img src="img/banner1-3.jpg" alt="">
-          </a>
-          <a data-fancybox="footerImg" href="img/banner1-4.jpg">
-            <img src="img/banner1-4.jpg" alt="">
-          </a>
-          <a data-fancybox="footerImg" href="img/banner1-1.jpg">
-            <img src="img/banner1-1.jpg" alt="">
-          </a>
-          <a data-fancybox="footerImg" href="img/banner1-2.jpg">
-            <img src="img/banner1-2.jpg" alt="">
-          </a>
-        </div>
-      </div>
-    </div>
-    <div class="copyR">
-      كل الحقوق محفوظة
-      <a class="company" href="#!" target="_blank">
-        <!-- <img src="img/romoz_logo.png" alt=""> -->
-        دار دليل العقارية
-      </a>
-      <script>
-        document.write(new Date().getFullYear())
-      </script>
-      &copy;
-    </div>
-  </footer>
-  <!-- ================ /Footer ================= -->
-  <!--////////////////////////////////////////////////////////////////////////////////-->
-  <!--////////////////////////////////////////////////////////////////////////////////-->
-  <!--////////////////////////////////////////////////////////////////////////////////-->
-  <!--/////////////////////////////JavaScript/////////////////////////////////////////-->
-  <!--////////////////////////////////////////////////////////////////////////////////-->
-  <!--////////////////////////////////////////////////////////////////////////////////-->
-  <!--////////////////////////////////////////////////////////////////////////////////-->
-  <!-- jquery -->
-  <script src="js/jquery.min.js"></script>
-  <!-- apper -->
-  <script src="js/jquery.appear.js"></script>
-  <!-- animation on scroll -->
-  <script src="js/aos.js"></script>
-  <!-- odometer counterUp  -->
-  <script src="js/odometer.min.js"></script>
-  <!-- select2  -->
-  <script src="js/select2.min.js"></script>
-  <!-- Swiper JS -->
-  <script src="js/swiper-bundle.min.js"></script>
-  <!-- fancybox JS -->
-  <script src="js/jquery.fancybox.min.js"></script>
-  <!-- custom -->
-  <script src="js/custom.js"></script>
-</body>
+    </footer>
+    <!-- ================ /Footer ================= -->
+    <!--////////////////////////////////////////////////////////////////////////////////-->
+    <!--////////////////////////////////////////////////////////////////////////////////-->
+    <!--////////////////////////////////////////////////////////////////////////////////-->
+    <!--/////////////////////////////JavaScript/////////////////////////////////////////-->
+    <!--////////////////////////////////////////////////////////////////////////////////-->
+    <!--////////////////////////////////////////////////////////////////////////////////-->
+    <!--////////////////////////////////////////////////////////////////////////////////-->
+    <!-- jquery -->
+    <script src="js/jquery.min.js"></script>
+    <!-- apper -->
+    <script src="js/jquery.appear.js"></script>
+    <!-- animation on scroll -->
+    <script src="js/aos.js"></script>
+    <!-- odometer counterUp  -->
+    <script src="js/odometer.min.js"></script>
+    <!-- select2  -->
+    <script src="js/select2.min.js"></script>
+    <!-- Swiper JS -->
+    <script src="js/swiper-bundle.min.js"></script>
+    <!-- fancybox JS -->
+    <script src="js/jquery.fancybox.min.js"></script>
+    <!-- custom -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/js/bootstrap.min.js"
+      integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl"
+      crossorigin="anonymous"
+    ></script>
 
+    <script src="js/custom.js"></script>
+  </body>
 </html>
