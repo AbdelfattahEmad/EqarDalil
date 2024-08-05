@@ -620,9 +620,8 @@ header {
     cursor: pointer;
   }
   input[type="checkbox"] {
-    width: 20px;
-    height: 20px;
-    border-radius: 8px;
+    width: 35px;
+    height: 35px;
     cursor: pointer;
   }
 }
@@ -998,6 +997,7 @@ textarea.inputForm {
     }
   }
 }
+
 .tooltip {
   transition: var(--transition);
   position: absolute;
@@ -2716,6 +2716,7 @@ footer {
         color: var(--textColor);
       }
       ul {
+        text-align: start;
         list-style: inside;
         padding: 0;
         margin: 0;
@@ -2902,5 +2903,29 @@ footer {
   #map {
     height: 400px;
     width: 100%;
+  }
+}
+.brand_swiper {
+  .swiper {
+    width: 100%;
+    height: 100%;
+  }
+
+  .swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .swiper-slide {
+    img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
   }
 }

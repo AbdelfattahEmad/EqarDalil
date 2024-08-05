@@ -670,9 +670,8 @@ header .dropdown:hover .dropdown-content {
   cursor: pointer;
 }
 .checkBoxField input[type=checkbox] {
-  width: 20px;
-  height: 20px;
-  border-radius: 8px;
+  width: 35px;
+  height: 35px;
   cursor: pointer;
 }
 
@@ -2852,6 +2851,7 @@ footer .copyR img {
   color: var(--textColor);
 }
 .goals .inner .info ul {
+  text-align: start;
   list-style: inside;
   padding: 0;
   margin: 0;
@@ -3016,4 +3016,24 @@ footer .copyR img {
 .Map #map {
   height: 400px;
   width: 100%;
+}
+
+.brand_swiper .swiper {
+  width: 100%;
+  height: 100%;
+}
+.brand_swiper .swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.brand_swiper .swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
 }/*# sourceMappingURL=style.css.map */

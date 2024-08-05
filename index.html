@@ -179,41 +179,56 @@
               <!-- input -->
               <div class="inputField">
                 <label class="form-label"> نوع الوحده </label>
-                <input
-                  type="text"
-                  class="inputForm"
-                  placeholder=" نوع الوحده ... "
-                />
+                <select name="" id="" class="select2">
+                  <option value="" selected disabled>اختر</option>
+                  <option value="">بيع</option>
+                  <option value="">ايجار</option>
+                </select>
               </div>
               <!-- input -->
               <div class="inputField">
                 <label class="form-label"> المساحه </label>
-                <input
-                  type="text"
-                  class="inputForm"
-                  placeholder=" المساحه ... "
-                />
+                <select name="" id="" class="select2">
+                  <option value="" selected disabled>اختر</option>
+                  <option value="">سكني</option>
+                  <option value="">تجاري</option>
+                  <option value="">زراعي</option>
+                  <option value="">صناعي</option>
+                </select>
               </div>
               <!-- input -->
               <div class="inputField">
                 <label class="form-label"> العمر </label>
-                <input
-                  type="text"
-                  class="inputForm"
-                  placeholder=" العمر ... "
-                />
+                <select name="" id="" class="select2">
+                  <option value="" selected disabled>اختر</option>
+                  <option value="">سكني</option>
+                  <option value="">تجاري</option>
+                  <option value="">زراعي</option>
+                  <option value="">صناعي</option>
+                </select>
               </div>
-
               <!-- input -->
               <div class="inputField">
                 <label class="form-label"> عدد الغرف </label>
-                <input
-                  type="text"
-                  class="inputForm"
-                  placeholder=" عدد الغرف ... "
-                />
+                <select name="" id="" class="select2">
+                  <option value="" selected disabled>اختر</option>
+                  <option value="">سكني</option>
+                  <option value="">تجاري</option>
+                  <option value="">زراعي</option>
+                  <option value="">صناعي</option>
+                </select>
               </div>
             </div>
+
+            <div class="defaultInputs">
+              <!-- input 
+              <div class="inputField">
+                <label class="form-label"> بحث بالاسم </label>
+                <input type="text" class="inputForm" placeholder=" بحث ... " />
+              </div>
+              -->
+            </div>
+
             <button type="button" class="moreFeaturesBtn">
               <img src="img/icons/plus.svg" alt="" /> ميزات أخرى
             </button>
@@ -221,30 +236,35 @@
             <div class="moreFeatures">
               <!-- input -->
               <div class="checkBoxField">
-                <input type="checkbox" id="Feature1" name="" value="" />
+                <input type="radio" id="Feature1" name="" value="" />
                 <label class="form-label" for="Feature1"> مدخل مشترك </label>
               </div>
               <!-- input -->
               <div class="checkBoxField">
-                <input type="checkbox" id="Feature1" name="" value="" />
-                <label class="form-label" for="Feature1"> مدخل مستقل </label>
+                <input type="radio" id="Feature2" name="" value="" />
+                <label class="form-label" for="Feature2"> مدخل مستقل </label>
               </div>
 
               <!-- input -->
               <div class="checkBoxField">
-                <input type="checkbox" id="Feature2" name="" value="" />
-                <label class="form-label" for="Feature2"> راكب مطبخ </label>
+                <input type="radio" id="Feature3" name="" value="" />
+                <label class="form-label" for="Feature3"> راكب مطبخ </label>
               </div>
               <!-- input -->
               <div class="checkBoxField">
-                <input type="checkbox" id="Feature2" name="" value="" />
-                <label class="form-label" for="Feature2"> راكب مكيف </label>
+                <input type="radio" id="Feature4" name="" value="" />
+                <label class="form-label" for="Feature4"> راكب مكيف </label>
               </div>
 
               <!-- input -->
               <div class="checkBoxField">
-                <input type="checkbox" id="Feature4" name="" value="" />
-                <label class="form-label" for="Feature4"> بلكونة </label>
+                <input type="radio" id="Feature5" name="" value="" />
+                <label class="form-label" for="Feature5"> بلكونة </label>
+              </div>
+              <!-- input -->
+              <div class="checkBoxField">
+                <input type="radio" id="Feature6" name="" value="" />
+                <label class="form-label" for="Feature6"> بلكونة </label>
               </div>
             </div>
           </div>
@@ -272,6 +292,7 @@
             <h1 data-aos="fade-up">احدث المشاريع المضافة</h1>
           </div>
         </div>
+
         <div class="swiperContainer" data-aos="fade-up">
           <!-- siper conrtol -->
           <div class="swiperBtns">
@@ -450,9 +471,99 @@
           </div>
         </div>
       </section>
+      <!-- map -->
+
       <section class="Map">
         <!--The div element for the map -->
         <div id="map"></div>
+      </section>
+      <!-- brand project -->
+
+      <section class="latestProjects" data-aos="fade-up">
+        <!-- title -->
+        <div class="title" style="margin: 0 auto">
+          <div class="side">
+            <h1 data-aos="fade-up">شركاء النجاح</h1>
+          </div>
+        </div>
+
+        <div class="swiperContainer" data-aos="fade-up">
+          <!-- siper conrtol -->
+          <div class="swiperBtns">
+            <div class="latestProjectsSliderPrev swiper-button-prev"></div>
+            <div class="latestProjectsSliderPagination swiper-pagination"></div>
+            <div class="latestProjectsSliderNext swiper-button-next"></div>
+          </div>
+          <!-- slider -->
+          <div class="swiper latestProjectsSlider">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <!-- project -->
+                <div class="projects" data-aos="fade-up">
+                  <a href="projectDetails.html">
+                    <img src="img/br1.png" alt="" />
+                  </a>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <!-- project -->
+                <div class="projects" data-aos="fade-up">
+                  <a href="projectDetails.html">
+                    <img src="img/br2.png" alt="" />
+                  </a>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <!-- project -->
+                <div class="projects" data-aos="fade-up">
+                  <a href="projectDetails.html">
+                    <img src="img/br3.png" alt="" />
+                  </a>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <!-- project -->
+                <div class="projects" data-aos="fade-up">
+                  <a href="projectDetails.html">
+                    <img src="img/br4.png" alt="" />
+                  </a>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <!-- project -->
+                <div class="projects" data-aos="fade-up">
+                  <a href="projectDetails.html">
+                    <img src="img/br5.png" alt="" />
+                  </a>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <!-- project -->
+                <div class="projects" data-aos="fade-up">
+                  <a href="projectDetails.html">
+                    <img src="img/br6.png" alt="" />
+                  </a>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <!-- project -->
+                <div class="projects" data-aos="fade-up">
+                  <a href="projectDetails.html">
+                    <img src="img/br7.png" alt="" />
+                  </a>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <!-- project -->
+                <div class="projects" data-aos="fade-up">
+                  <a href="projectDetails.html">
+                    <img src="img/br8.png" alt="" />
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </section>
     </content>
     <!--(((((((((((((((((((((((()))))))))))))))))))))))-->
