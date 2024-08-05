@@ -56,7 +56,7 @@ $(document).ready(function () {
     },
     breakpoints: {
       0: {
-        slidesPerView: 1,
+        slidesPerView: 2,
       },
       576: {
         slidesPerView: 2,
@@ -153,7 +153,7 @@ $(document).ready(function () {
 // ////////////////////////////////////////
 $(document).ready(function () {
   //spinner
-  $(".spinerLoader").delay(500).fadeOut(300);  // odometer
+  $(".spinerLoader").delay(500).fadeOut(300); // odometer
   $(".odometer").appear(function (e) {
     var odo = $(".odometer");
     odo.each(function () {
