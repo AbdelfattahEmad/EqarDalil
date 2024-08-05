@@ -670,8 +670,8 @@ header .dropdown:hover .dropdown-content {
   cursor: pointer;
 }
 .checkBoxField input[type=checkbox] {
-  width: 35px;
-  height: 35px;
+  width: 15px;
+  height: 15px;
   cursor: pointer;
 }
 
