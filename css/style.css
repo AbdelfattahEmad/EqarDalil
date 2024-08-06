@@ -3031,11 +3031,11 @@ footer .copyR img {
   bottom: 2%;
   left: 50%;
   translate: -50%;
-  background: rgba(205, 217, 234, 0.3);
-  transition: 0.5s;
+  background-color: rgba(205, 217, 234, 0.3);
+  transition: 0.3s ease !important;
 }
 .fullSearchMap:hover {
-  background: rgba(0, 38, 91, 0.3);
+  background-color: #eee;
 }
 .fullSearchMap form {
   display: flex;
@@ -3162,7 +3162,7 @@ footer .copyR img {
  * Property styles in highlighted state.
  */
 .property.highlight {
-  background-color: #f80c0c;
+  background-color: #fff;
   border-radius: 8px;
   box-shadow: 10px 10px 5px rgba(0, 0, 0, 0.2);
   height: 150px;
