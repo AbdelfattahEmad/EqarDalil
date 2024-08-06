@@ -3017,7 +3017,7 @@ footer .copyR img {
   position: relative;
 }
 .Map #map {
-  height: 700px;
+  min-height: 80vh;
   width: 100%;
 }
 

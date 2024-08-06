@@ -542,9 +542,10 @@
       }
 
       function buildContent(property) {
-        const content = document.createElement("a");
+        const content = document.createElement("div");
         content.classList.add("property");
         content.innerHTML = `
+        <a href="projectDetails.html"> 
       <div class="icon">
           <i aria-hidden="true" class="fa fa-icon fa-${property.type}" title="${property.type}"></i>
       </div>
@@ -561,6 +562,7 @@
             </div>
 
         </div>
+        </a>
         `;
         return content;
       }
