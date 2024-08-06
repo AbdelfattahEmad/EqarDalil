@@ -22,6 +22,7 @@
     <link rel="stylesheet" href="css/select2.min.css" />
     <!-- Custom style  -->
     <link rel="stylesheet" id="styleLink" href="css/style.css" />
+
     <script>
       ((g) => {
         var h,
@@ -69,7 +70,7 @@
     <div class="spinerLoader">
       <div class="spinerLoaderImg"></div>
     </div>
-    <!-- ================ Header ================= -->
+    <!-- ================ Header ================ -->
     <section class="headerContact">
       <div class="inner">
         <a href="#!" class="link location">
@@ -138,10 +139,6 @@
       <section class="Map">
         <!--The div element for the map -->
         <div id="map"></div>
-        <div id="details">
-          <h3>Details</h3>
-          <p id="details-content"></p>
-        </div>
 
         <section class="fullSearchMap" data-aos="fade-up">
           <form action="">
@@ -505,86 +502,6 @@
     <!-- custom -->
     <script src="js/custom.js"></script>
 
-    <!-- map 
-
-    <script>
-      let map;
-      async function initMap() {
-        const centerPosition = { lat: 24.7136, lng: 46.6753 }; // Riyadh, KSA
-
-        //@ts-ignore
-        const { Map } = await google.maps.importLibrary("maps");
-
-        const { AdvancedMarkerElement, InfoWindow } =
-          await google.maps.importLibrary("marker");
-
-        map = new Map(document.getElementById("map"), {
-          zoom: 6,
-          center: centerPosition,
-          mapId: "DEMO_MAP_ID",
-        });
-
-        //content position
-
-        const priceTag = document.createElement("div");
-        priceTag.className = "price-tag";
-        priceTag.textContent = "$2.5M";
-
-        const pins = [
-          {
-            position: { lat: 21.3891, lng: 39.8579 }, // Jeddah
-            title: "Jeddah",
-            description: "A major city in Saudi Arabia, known for its port.",
-            url: "https://example.com/jeddah",
-            icon: "https://developers.google.com/maps/documentation/javascript/examples/full/images/beachflag.png",
-            content: priceTag,
-          },
-          {
-            position: { lat: 26.4207, lng: 50.0888 },
-            title: "Dammam",
-            description: "A city in the Eastern Province of Saudi Arabia.",
-            url: "https://example.com/dammam",
-            icon: "https://developers.google.com/maps/documentation/javascript/examples/full/images/library_map.png",
-            content: priceTag,
-          },
-        ];
-
-        pins.forEach((pin) => {
-          const marker = new AdvancedMarkerElement({
-            map: map,
-            position: pin.position,
-            title: pin.title,
-            icon: pin.icon,
-            content: pin.content,
-          });
-
-          marker.addListener("mouseover", () => {
-            infoWindow.setContent(`
-                <div>
-                  <h3>${pin.title}</h3>
-                  <p>${pin.description}</p>
-                  <a href="${pin.url}" target="_blank">More Details</a>
-
-
-                </div>
-              `);
-            infoWindow.open(map, marker);
-          });
-
-          marker.addListener("mouseout", () => {
-            infoWindow.close();
-          });
-
-          marker.addListener("click", () => {
-            window.location.href = pin.url;
-          });
-        });
-      }
-
-      initMap();
-    </script>
-    -->
-
     <script>
       async function initMap() {
         // Request needed libraries.
@@ -630,13 +547,20 @@
         content.innerHTML = `
     <div class="icon">
         <i aria-hidden="true" class="fa fa-icon fa-${property.type}" title="${property.type}"></i>
-        <span class="fa-sr-only">${property.type}</span>
+        <span class="cyrcle"></span>
     </div>
 
       <div class="details">
+          <div class="image">
+            <img src="img/map-marker-svgrepo-com.svg" alt="dd" />
+          </div>
+
+        <div class="content">
           <div class="address">${property.address}</div>
           <div class="price">${property.description}</div>
-            <a class="link"> ${property.url}</a>
+          <a class="link"> ${property.url}</a>
+          </div>
+
       </div>
       `;
         return content;
@@ -645,7 +569,7 @@
       const properties = [
         {
           address: "Ksa jaddah",
-          type: "home",
+          type: "",
           price: "$ 3,889,000",
           description: "Single family house with modern design",
           position: {
@@ -654,15 +578,46 @@
           },
           url: "view in Googel map",
         },
+
         {
           address: "ksa Dmam",
+          type: "",
           description: "Townhouse with friendly neighbors",
           position: {
             lat: 26.4207,
             lng: 50.0888,
           },
           url: "view in Googel map",
-          icon: "https://developers.google.com/maps/documentation/javascript/examples/full/images/library_map.png",
+        },
+        {
+          address: "ksa Dmam",
+          type: "",
+          description: "Townhouse with friendly neighbors",
+          position: {
+            lat: 21.4241,
+            lng: 39.8173,
+          },
+          url: "view in Googel map",
+        },
+        {
+          address: "ksa Madinah",
+          type: "",
+          description: "Townhouse with friendly neighbors",
+          position: {
+            lat: 24.4672,
+            lng: 24.4672,
+          },
+          url: "view in Googel map",
+        },
+        {
+          address: "ksa FF",
+          type: "",
+          description: "Townhouse with friendly neighbors",
+          position: {
+            lat: 28.4207,
+            lng: 70.0888,
+          },
+          url: "view in Googel map",
         },
       ];
 
