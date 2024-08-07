@@ -3035,6 +3035,12 @@ footer {
     display: none;
     flex-direction: column;
     flex: 1;
+    .images {
+      .img {
+        width: 40px !important;
+        height: 35px !important;
+      }
+    }
   }
   .address {
     color: #9e9e9e;

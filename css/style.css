@@ -3151,6 +3151,10 @@ footer .copyR img {
   flex-direction: column;
   flex: 1;
 }
+.property .details .images .img {
+  width: 40px !important;
+  height: 35px !important;
+}
 .property .address {
   color: #9e9e9e;
   font-size: 14px;
