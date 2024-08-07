@@ -3010,4 +3010,172 @@ footer .copyR img {
   to {
     transform: translateY(0%);
   }
+}
+
+.Map {
+  position: relative;
+}
+.Map #map {
+  min-height: 80vh;
+  width: 100%;
+}
+
+.fullSearchMap {
+  width: min(100% - 24px, 1320px);
+  margin: 0 auto;
+  padding: 20px;
+  box-shadow: var(--BigShadow);
+  border-radius: 12px;
+  position: absolute;
+  bottom: 2%;
+  left: 50%;
+  translate: -50%;
+  background-color: rgba(205, 217, 234, 0.3);
+  transition: 0.3s ease !important;
+}
+.fullSearchMap:hover {
+  background-color: #eee;
+}
+.fullSearchMap form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+@media (max-width: 992px) {
+  .fullSearchMap form {
+    flex-direction: column;
+  }
+}
+.fullSearchMap form .mainInputs {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.fullSearchMap form .mainInputs .defaultInputs {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.fullSearchMap form .mainInputs .defaultInputs .inputField {
+  flex: 1;
+}
+.fullSearchMap form .btnGroup {
+  margin-top: 24px;
+  height: -moz-fit-content;
+  height: fit-content;
+  flex-wrap: wrap;
+}
+.fullSearchMap form .btnGroup .btn {
+  height: -moz-fit-content;
+  height: fit-content;
+  background-color: #fff;
+  color: var(--secondColor);
+  border-color: var(--secondColor30);
+  justify-content: center;
+  white-space: nowrap;
+  min-width: 120px;
+  flex: 1;
+  max-width: 240px;
+}
+.fullSearchMap form .btnGroup .btn:hover {
+  background-color: rgba(0, 38, 91, 0.3);
+  color: #fff;
+}
+@media (min-width: 992px) {
+  .fullSearchMap form .btnGroup .btn {
+    min-width: 160px;
+  }
+}
+.fullSearchMap form .btnGroup .btn:nth-child(2n) {
+  background-color: var(--mainColor);
+  color: var(--whiteColor);
+  border-color: var(--mainColor);
+}
+
+/*
+ * Property styles in unhighlighted state.
+ */
+.property {
+  align-items: center;
+  background-color: #f80c0c;
+  border-radius: 100px 100px 70px 70px;
+  color: #263238;
+  display: flex;
+  font-size: 14px;
+  gap: 15px;
+  height: 30px;
+  justify-content: center;
+  padding: 5px;
+  position: relative;
+  transition: all 0.3s ease-out;
+  width: 30px;
+  cursor: default;
+}
+.property::after {
+  border-left: 9px solid transparent;
+  border-right: 9px solid transparent;
+  border-top: 9px solid #f80c0c;
+  content: "";
+  height: 0;
+  left: 50%;
+  position: absolute;
+  top: calc(100% - 1px);
+  transform: translate(-50%, 0);
+  transition: all 0.3s ease-out;
+  width: 0;
+  z-index: 1;
+}
+.property a {
+  display: inline-flex;
+  justify-content: center;
+  text-decoration: underline;
+  width: -moz-fit-content;
+  width: fit-content;
+  align-self: center;
+}
+.property a.image {
+  display: flex;
+  width: 100%;
+}
+.property .details {
+  display: none;
+  flex-direction: column;
+  flex: 1;
+}
+.property .details .img {
+  width: 100%;
+  aspect-ratio: 3/2;
+  border-radius: 8px;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.property .content {
+  display: flex;
+  padding: 16px;
+  flex-direction: column;
+  gap: 4px;
+}
+.property .content .address {
+  color: #777;
+  font-size: 14px;
+}
+.property .content .price {
+  font-weight: bold;
+  font-family: "fontBold", sans-serif;
+  font-size: 20px;
+}
+.property.highlight {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 10px 10px 5px rgba(0, 0, 0, 0.2);
+  height: auto;
+  width: auto;
+}
+.property.highlight::after {
+  border-top: 9px solid #ffffff;
+}
+.property.highlight .details {
+  display: flex;
 }/*# sourceMappingURL=styleEN.css.map */
