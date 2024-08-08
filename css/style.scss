@@ -3078,14 +3078,19 @@ footer {
 //////////////////////////////////////////
 ///counteer
 ///
+.counters {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+}
 .counter {
   border: 1px solid rgb(234, 231, 223);
   background-color: #ffffff;
-  border-inline-start: none;
-  padding: 40px 25px;
   border-radius: 12px;
   box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
   margin: 10px 0;
+  padding: 10px 80px;
 
   .count_name {
     display: flex;
@@ -3135,20 +3140,38 @@ footer {
 /// Courses
 .Courses {
   margin: 28px 0;
-  .course_card {
-    text-align: center;
-    background-color: rgb(235, 235, 235);
-    padding: 10px;
+  background-color: #eee;
+
+  .Course_container {
+    width: min(100% - 24px, 1320px);
+    margin: auto;
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
+    flex-wrap: wrap;
     gap: 10px;
-    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
-    border-radius: 8px;
+  }
+
+  .course_card {
+    flex: 1;
+    border-radius: 12px;
+    background-color: #696969;
+    color: #efefee;
+    filter: grayscale(0.5);
+    min-width: 200px;
+    padding: 30px 20px 20px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+    transition: var(--transition);
+    position: relative;
     transition: all 0.3s ease-out;
-    margin: 10px 0px;
+    margin: 10px 5px;
     &:hover {
-      background-color: rgb(205, 201, 201);
+      background-color: #808080;
       transform: scale(1.1);
+      filter: grayscale(0);
     }
   }
 }
