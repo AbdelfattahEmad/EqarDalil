@@ -118,6 +118,7 @@ img {
 body {
   background-color: var(--backgroundColor);
   overflow-x: hidden;
+  text-align: start !important;
 }
 
 input {
@@ -1634,6 +1635,7 @@ footer .copyR img {
 }
 .projectDetails .inner .mainInfo .info p {
   color: var(--textColor);
+  text-align: start;
 }
 .projectDetails .inner .mainInfo .info .tags {
   display: inline-flex;
@@ -1695,7 +1697,7 @@ footer .copyR img {
   margin-top: auto;
 }
 .projectDetails .inner .mainInfo .info .btnGroup .btn {
-  padding: 10px 30px;
+  padding: 10px 30px !important;
   min-height: auto;
 }
 .projectDetails .inner .reservation {
@@ -2152,12 +2154,10 @@ footer .copyR img {
   text-align: start;
 }
 .about .title .side {
-  text-align: start !important;
   align-items: flex-start !important;
 }
 .about .title .side p {
   max-width: unset;
-  text-align: start;
 }
 .about .title .distance {
   width: unset;
@@ -2167,7 +2167,6 @@ footer .copyR img {
   padding: 10px;
   margin: 0;
   list-style: decimal;
-  text-align: start;
 }
 .about ul .special {
   padding: 8px;
@@ -2449,6 +2448,7 @@ footer .copyR img {
   align-items: center;
   gap: 8px;
   flex-wrap: wrap;
+  text-align: start;
 }
 .contactUs .contact .col .data .info a {
   display: flex;
@@ -3120,8 +3120,8 @@ footer .copyR img {
   cursor: default;
 }
 .property::after {
-  border-left: 9px solid transparent;
-  border-right: 9px solid transparent;
+  border-inline-start: 9px solid transparent;
+  border-inline-end: 9px solid transparent;
   border-top: 9px solid #f80c0c;
   content: "";
   height: 0;

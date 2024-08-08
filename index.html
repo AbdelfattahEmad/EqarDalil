@@ -22,13 +22,12 @@
     <link rel="stylesheet" href="css/select2.min.css" />
     <!-- Custom style  -->
     <link rel="stylesheet" id="styleLink" href="css/style.css" />
+    <!--botstrap-->
     <link
       href="//maxcdn.bootstrapcdn.com/bootstrap/4.1.1/css/bootstrap.min.css"
       rel="stylesheet"
       id="bootstrap-css"
     />
-    <script src="//maxcdn.bootstrapcdn.com/bootstrap/4.1.1/js/bootstrap.min.js"></script>
-    <script src="//cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
   </head>
 
   <body>
@@ -372,12 +371,12 @@
         <div class="swiperContainer" data-aos="fade-up">
           <!-- siper conrtol -->
           <div class="swiperBtns">
-            <div class="latestProjectsSliderPrev swiper-button-prev"></div>
-            <div class="latestProjectsSliderPagination swiper-pagination"></div>
-            <div class="latestProjectsSliderNext swiper-button-next"></div>
+            <div class="featureSliderPrev swiper-button-prev"></div>
+            <div class="featureSliderPrevPagination swiper-pagination"></div>
+            <div class="featureSliderPrevNext swiper-button-next"></div>
           </div>
           <!-- slider -->
-          <div class="swiper latestProjectsSlider" id="">
+          <div class="swiper projectFeaturesSlider" id="">
             <div class="swiper-wrapper">
               <div class="swiper-slide">
                 <!-- project -->
@@ -756,9 +755,9 @@
           <!-- siper conrtol -->
 
           <div class="swiperBtns">
-            <div class="latestProjectsSliderPrev swiper-button-prev"></div>
-            <div class="latestProjectsSliderPagination swiper-pagination"></div>
-            <div class="latestProjectsSliderNext swiper-button-next"></div>
+            <div class="BrandProjectsSliderPrev swiper-button-prev"></div>
+            <div class="BrandProjectsSliderPagination swiper-pagination"></div>
+            <div class="BrandProjectsSliderNext swiper-button-next"></div>
           </div>
           <!-- slider -->
           <div class="swiper mySwiper">
@@ -1173,8 +1172,6 @@
     <!-- Swiper JS -->
     <script src="js/swiper-bundle.min.js"></script>
 
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-
     <!-- fancybox JS -->
     <script src="js/jquery.fancybox.min.js"></script>
     <!-- custom -->
@@ -1184,43 +1181,17 @@
     <script>
       var swiper = new Swiper(".mySwiper", {
         navigation: {
-          nextEl: ".swiper-button-next",
-          prevEl: ".swiper-button-prev",
+          nextEl: ".BrandProjectsSliderNext",
+          prevEl: ".BrandProjectsSliderPrev",
         },
-        loop: true,
-        spaceBetween: 20,
-        speed: 2000,
-        autoplay: {
-          delay: 2500,
-          disableOnInteraction: false,
+        pagination: {
+          el: ".BrandProjectsSliderPagination",
+          clickable: true,
         },
-        breakpoints: {
-          0: {
-            slidesPerView: 2,
-          },
-          576: {
-            slidesPerView: 2,
-          },
-          768: {
-            slidesPerView: 3,
-          },
-          1600: {
-            slidesPerView: 4,
-          },
-        },
-      });
-    </script>
 
-    <!--swiper  2-->
-    <script>
-      var swiper2 = new Swiper(".mySwiper2", {
-        navigation: {
-          nextEl: ".swiper-button-next",
-          prevEl: ".swiper-button-prev",
-        },
         loop: true,
-        spaceBetween: 20,
-        speed: 2000,
+        spaceBetween: 24,
+        speed: 1000,
         autoplay: {
           delay: 2500,
           disableOnInteraction: false,
@@ -1243,7 +1214,6 @@
     </script>
 
     <!-- counter -->
-
     <script>
       (function ($) {
         $.fn.countTo = function (options) {

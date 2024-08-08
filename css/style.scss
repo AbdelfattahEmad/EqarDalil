@@ -103,6 +103,7 @@ img {
 body {
   background-color: var(--backgroundColor);
   overflow-x: hidden;
+  text-align: start !important;
 }
 input {
   accent-color: var(--mainColor) !important;
@@ -1517,12 +1518,14 @@ footer {
         padding: 20px;
         display: flex;
         flex-direction: column;
+
         gap: 16px;
         h1 {
           color: var(--secondColor);
         }
         p {
           color: var(--textColor);
+          text-align: start;
         }
         .tags {
           display: inline-flex;
@@ -1582,7 +1585,7 @@ footer {
         .btnGroup {
           margin-top: auto;
           .btn {
-            padding: 10px 30px;
+            padding: 10px 30px !important;
             min-height: auto;
           }
         }
@@ -2052,11 +2055,9 @@ footer {
     text-align: start;
 
     .side {
-      text-align: start !important;
       align-items: flex-start !important;
       p {
         max-width: unset;
-        text-align: start;
       }
     }
     .distance {
@@ -2068,7 +2069,6 @@ footer {
     padding: 10px;
     margin: 0;
     list-style: decimal;
-    text-align: start;
 
     .special {
       padding: 8px;
@@ -2332,6 +2332,8 @@ footer {
           align-items: center;
           gap: 8px;
           flex-wrap: wrap;
+          text-align: start;
+
           a {
             display: flex;
             align-items: center;
@@ -2959,7 +2961,6 @@ footer {
     .btnGroup {
       margin-top: 24px;
 
-      
       height: fit-content;
       flex-wrap: wrap;
       .btn {
@@ -3007,8 +3008,8 @@ footer {
   width: 30px;
   cursor: default;
   &::after {
-    border-left: 9px solid transparent;
-    border-right: 9px solid transparent;
+    border-inline-start: 9px solid transparent;
+    border-inline-end: 9px solid transparent;
     border-top: 9px solid #f80c0c;
     content: "";
     height: 0;
@@ -3036,7 +3037,6 @@ footer {
     display: none;
     flex-direction: column;
     flex: 1;
-
     .img {
       width: 100%;
       aspect-ratio: 3/2;
@@ -3108,7 +3108,6 @@ footer {
   margin-bottom: 0;
   text-align: center;
 }
-
 .bold {
   font-size: 18px;
   font-weight: 700;

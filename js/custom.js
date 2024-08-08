@@ -19,10 +19,48 @@ $(document).ready(function () {
       prevEl: ".mainSwiperPrev",
     },
   });
+
+  //features  project Slider
+  var projectFeaturesSlider = new Swiper(".projectFeaturesSlider", {
+    spaceBetween: 24,
+    loop: true,
+    // effect: "fade",
+    speed: 500,
+    autoplay: {
+      delay: 4000,
+      disableOnInteraction: false,
+    },
+    pagination: {
+      el: ".featureSliderPrevPagination",
+      clickable: true,
+    },
+    navigation: {
+      nextEl: ".featureSliderPrevNext",
+      prevEl: ".featureSliderPrev",
+    },
+    breakpoints: {
+      0: {
+        slidesPerView: 2,
+      },
+
+      576: {
+        slidesPerView: 2,
+      },
+
+      768: {
+        slidesPerView: 3,
+      },
+
+      1600: {
+        slidesPerView: 4,
+      },
+    },
+  });
+
   //project Details Slider
   var projectDetailsSlider = new Swiper(".projectDetailsSlider", {
     spaceBetween: 0,
-    loop: false,
+    loop: true,
     // effect: "fade",
     speed: 500,
     autoplay: {
