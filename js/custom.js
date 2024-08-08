@@ -38,6 +38,7 @@ $(document).ready(function () {
       prevEl: ".projectDetailsSliderPrev",
     },
   });
+
   // services slider
   var latestProjectsSlider = new Swiper(".latestProjectsSlider", {
     navigation: {
@@ -69,10 +70,12 @@ $(document).ready(function () {
       },
     },
   });
+
   $(".latestProjectsSlider").hover(
     function () {
       this.swiper.autoplay.stop();
     },
+
     function () {
       this.swiper.autoplay.start();
     }
@@ -90,11 +93,13 @@ $(document).ready(function () {
       clickable: true,
     },
   });
+
   // nav menu
   $(".navBtn").click(function () {
     $(this).toggleClass("active");
     $(".navMenu").toggleClass("active");
   });
+
   //navbar ainmation
   $(window).scroll(function () {
     var appScroll = $(document).scrollTop();
@@ -151,6 +156,7 @@ $(document).ready(function () {
 // ////////////////////////////////////////
 // ////////////////////////////////////////
 // ////////////////////////////////////////
+
 $(document).ready(function () {
   //spinner
   $(".spinerLoader").delay(500).fadeOut(300); // odometer

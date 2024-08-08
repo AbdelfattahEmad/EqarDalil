@@ -884,6 +884,7 @@ textarea.inputForm {
   display: flex;
   flex-direction: column;
   gap: 32px;
+  text-align: start;
   .swiperContainer {
     width: min(100% - 24px, 1320px);
     margin: auto;
@@ -2048,11 +2049,14 @@ footer {
   }
   .title {
     flex-direction: column-reverse;
+    text-align: start;
+
     .side {
       text-align: start !important;
       align-items: flex-start !important;
       p {
         max-width: unset;
+        text-align: start;
       }
     }
     .distance {
@@ -2064,6 +2068,8 @@ footer {
     padding: 10px;
     margin: 0;
     list-style: decimal;
+    text-align: start;
+
     .special {
       padding: 8px;
       display: flex;
@@ -2079,6 +2085,7 @@ footer {
   .moreInfo {
     font-style: italic;
     color: #777;
+    text-align: start;
   }
 }
 .values {
@@ -2951,6 +2958,8 @@ footer {
     }
     .btnGroup {
       margin-top: 24px;
+
+      
       height: fit-content;
       flex-wrap: wrap;
       .btn {
@@ -3076,6 +3085,7 @@ footer {
   padding: 40px 25px;
   border-radius: 12px;
   box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
+  margin: 10px 0;
 
   .count_name {
     display: flex;
@@ -3136,6 +3146,7 @@ footer {
     box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
     border-radius: 8px;
     transition: all 0.3s ease-out;
+    margin: 10px 0px;
     &:hover {
       background-color: rgb(205, 201, 201);
       transform: scale(1.1);

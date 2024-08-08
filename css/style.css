@@ -961,6 +961,7 @@ textarea.inputForm {
   display: flex;
   flex-direction: column;
   gap: 32px;
+  text-align: start;
 }
 .latestProjects .swiperContainer {
   width: min(100% - 24px, 1320px);
@@ -2148,6 +2149,7 @@ footer .copyR img {
 }
 .about .title {
   flex-direction: column-reverse;
+  text-align: start;
 }
 .about .title .side {
   text-align: start !important;
@@ -2155,6 +2157,7 @@ footer .copyR img {
 }
 .about .title .side p {
   max-width: unset;
+  text-align: start;
 }
 .about .title .distance {
   width: unset;
@@ -2164,6 +2167,7 @@ footer .copyR img {
   padding: 10px;
   margin: 0;
   list-style: decimal;
+  text-align: start;
 }
 .about ul .special {
   padding: 8px;
@@ -2179,6 +2183,7 @@ footer .copyR img {
 .about .moreInfo {
   font-style: italic;
   color: #777;
+  text-align: start;
 }
 
 .values {
@@ -3188,6 +3193,7 @@ footer .copyR img {
   padding: 40px 25px;
   border-radius: 12px;
   box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
+  margin: 10px 0;
 }
 .counter .count_name {
   display: flex;
@@ -3247,6 +3253,7 @@ footer .copyR img {
   box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
   border-radius: 8px;
   transition: all 0.3s ease-out;
+  margin: 10px 0px;
 }
 .Courses .course_card:hover {
   background-color: rgb(205, 201, 201);
