@@ -3317,19 +3317,29 @@ body {
   position: relative;
 }
 body .whatssap {
+  background-color: #00d756;
+  padding: 8px;
+  border-radius: 50%;
   position: fixed;
-  width: 50px;
+  width: 55px;
+  height: 55px;
   left: 1%;
   top: 90%;
+  z-index: 2000;
 }
 body .whatssap img {
   width: 45px;
 }
 body .call_phone {
+  background-color: #1e90ff;
+  padding: 8px;
+  border-radius: 50%;
   position: fixed;
-  width: 50px;
+  width: 55px;
+  height: 55px;
   left: 1%;
   top: 80%;
+  z-index: 2000;
 }
 body .call_phone img {
   width: 45px;
