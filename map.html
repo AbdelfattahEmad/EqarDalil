@@ -552,21 +552,21 @@
         content.classList.add("property");
 
         content.innerHTML = `
-          <div class="propertyLink" >
+             <div class="propertyLink" >
                     <p class="show_price">${property.price}</p>
 
+                    <div class="details" >
+                          <div class="content" >
+                            <div class="address">${property.address}</div>
+                            <div class="description_home">${property.description}</div>
+                            <div class="type">${property.type}</div>
+                            <div class="price">${property.price}</div>
 
-            <div class="details" >
-                  <div class="content" >
-                    <div class="address">${property.address}</div>
-                    <div class="description">${property.description}</div>
-                    <div class="type">${property.type}</div>
-                    <div class="price">${property.price}</div>
-                    <a href="projectDetails.html">
-                     عرض المزيد
-                  </a>
+                            <a href="projectDetails.html">
+                            عرض المزيد
+                            </a>
 
-                  </div>
+                          </div>
                     <a class="image" href="projectDetails.html">
                     <img src=${property.image} alt="" class="img"/>
                   </a>

@@ -3278,4 +3278,11 @@ footer .copyR img {
   background-color: #808080;
   transform: scale(1.1);
   filter: grayscale(0);
+}
+
+.info_container_details {
+  display: flex !important;
+  align-items: center !important;
+  flex-wrap: wrap !important;
+  gap: 9px;
 }/*# sourceMappingURL=styleEN.css.map */

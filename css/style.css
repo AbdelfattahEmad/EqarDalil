@@ -3108,13 +3108,13 @@ footer .copyR img {
 .property {
   align-items: center;
   background-color: #03b738;
+  padding: 5px;
   color: #fff;
   display: flex;
   font-size: 15px;
   gap: 15px;
   height: 20px;
   justify-content: center;
-  padding: 2px 18px;
   position: relative;
   transition: all 0.3s ease-out;
   border-radius: 5px;
@@ -3146,7 +3146,10 @@ footer .copyR img {
   display: flex;
 }
 .property .show_price {
-  font-size: 12px;
+  font-size: 14px;
+}
+.property.highlight .show_price {
+  display: none;
 }
 .property .details {
   display: none;
@@ -3154,18 +3157,19 @@ footer .copyR img {
 }
 .property .details .img {
   width: 100%;
-  aspect-ratio: 3/2;
+  aspect-ratio: 1/1;
   border-radius: 8px;
   -o-object-fit: cover;
      object-fit: cover;
 }
 .property .content {
   display: flex;
-  padding: 16px;
+  align-items: start;
+  padding: 5px 10px;
   flex-direction: column;
   color: black;
-  margin-inline-end: 25px;
-  gap: 4px;
+  gap: 5px;
+  flex: 2;
 }
 .property .content .address {
   font-size: 11px;
@@ -3173,10 +3177,14 @@ footer .copyR img {
 .property .content .price {
   font-weight: bold;
   font-family: "fontBold", sans-serif;
-  font-size: 11px;
+  font-size: 14px;
 }
-.property .content .descreption {
-  font-size: 11px;
+.property .content .description_home {
+  font-size: 15px;
+  font-weight: 700;
+}
+.property .content .type {
+  font-size: 12px;
 }
 .property.highlight {
   background-color: #fff;
@@ -3190,6 +3198,7 @@ footer .copyR img {
 }
 .property.highlight .details {
   display: flex;
+  gap: 8px;
 }
 
 .counters {
@@ -3292,5 +3301,5 @@ footer .copyR img {
   display: flex !important;
   align-items: center !important;
   flex-wrap: wrap !important;
-  gap: 15px;
+  gap: 9px;
 }/*# sourceMappingURL=style.css.map */
