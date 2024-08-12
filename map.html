@@ -136,7 +136,7 @@
       <section class="Map">
         <!--The div element for the map -->
         <div id="map"></div>
-        
+
         <section class="fullSearchMap" data-aos="fade-up">
           <form action="">
             <!-- main Inputs -->
@@ -553,19 +553,24 @@
 
         content.innerHTML = `
           <div class="propertyLink" >
+                    <p class="show_price">${property.price}</p>
+
+
             <div class="details" >
-                  <a class="image" href="projectDetails.html">
-                    <img src=${property.image} alt="" class="img"/>
-                  </a>
                   <div class="content" >
                     <div class="address">${property.address}</div>
                     <div class="description">${property.description}</div>
                     <div class="type">${property.type}</div>
                     <div class="price">${property.price}</div>
-                  </div>
-                   <a href="projectDetails.html">
+                    <a href="projectDetails.html">
                      عرض المزيد
                   </a>
+
+                  </div>
+                    <a class="image" href="projectDetails.html">
+                    <img src=${property.image} alt="" class="img"/>
+                  </a>
+
             </div>
           </div>
         `;
@@ -576,7 +581,7 @@
           address: "مدينه جده",
           type: " تجاري ",
           description: "محل تجاري  ",
-          price: "$ 3,889,000",
+          price: "$ 3,889",
           position: {
             lat: 24.7136,
             lng: 46.6753,
@@ -588,7 +593,7 @@
           address: "قطر",
           type: " سكني ",
           description: "منزل سكني مكون من   ثلاث طوابق",
-          price: "$ 3,889,000",
+          price: "$ 5,889",
           position: {
             lat: 25.3548,
             lng: 51.1839,
@@ -612,7 +617,7 @@
           address: "البحرين",
           type: " سكني ",
           description: "منزل سكني يحتوي علي طابقين",
-          price: "$ 3,889,000",
+          price: "$ 6,889",
           position: {
             lat: 26.0667,
             lng: 50.5577,
@@ -672,7 +677,7 @@
           address: "المملكه العربيه السعوديه",
           type: " سكني ",
           description: "منزل سكني يحتوي علي طابقين",
-          price: "$ 3,889,000",
+          price: "$ 3,889",
           position: {
             lat: 23.8859,
             lng: 45.0792,
