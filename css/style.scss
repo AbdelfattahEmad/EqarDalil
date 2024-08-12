@@ -246,6 +246,9 @@ input {
 }
 .select2 {
   min-width: 100px;
+  @media only screen and (max-width: 385px) {
+    min-width: 85px;
+  }
 }
 .select2-container--default
   .select2-selection--single
@@ -3076,6 +3079,7 @@ footer {
     .description_home {
       font-size: 15px;
       font-weight: 700;
+      min-width: 90px;
     }
     .type {
       font-size: 12px;
@@ -3134,7 +3138,7 @@ footer {
 
 .count-title {
   font-size: 40px;
-  font-weight: normal;
+  font-weight: 700;
   margin-top: 10px;
   margin-bottom: 0;
   text-align: center;
@@ -3180,7 +3184,8 @@ footer {
   .course_card {
     flex: 1;
     border-radius: 12px;
-    background-color: #b8b8b8;
+    background-color: #3b4c4f;
+
     color: #efefee;
     filter: grayscale(0.5);
     min-width: 200px;
@@ -3196,7 +3201,7 @@ footer {
     margin: 10px 5px;
     &:hover {
       background-color: #808080;
-      transform: scale(1.1);
+      transform: scale(1.05);
       filter: grayscale(0);
     }
   }
@@ -3216,5 +3221,17 @@ body {
     width: 50px;
     left: 1%;
     top: 90%;
+    img {
+      width: 45px;
+    }
+  }
+  .call_phone {
+    position: fixed;
+    width: 50px;
+    left: 1%;
+    top: 80%;
+    img {
+      width: 45px;
+    }
   }
 }
