@@ -40,7 +40,7 @@ $(document).ready(function () {
     },
     breakpoints: {
       0: {
-        slidesPerView: 2,
+        slidesPerView: 1,
       },
 
       576: {
@@ -95,7 +95,7 @@ $(document).ready(function () {
     },
     breakpoints: {
       0: {
-        slidesPerView: 2,
+        slidesPerView: 1,
       },
       576: {
         slidesPerView: 2,

@@ -2970,17 +2970,17 @@ footer {
       flex-wrap: wrap;
       .btn {
         height: fit-content;
-        background-color: #fff;
-        color: var(--secondColor);
-        border-color: var(--secondColor30);
+        background-color: var(--mainColor);
+        color: #fff;
+        border-color: var(--mainColor);
         justify-content: center;
         white-space: nowrap;
         min-width: 120px;
         flex: 1;
         max-width: 240px;
         &:hover {
-          background-color: rgba(0, 38, 91, 0.3);
-          color: #fff;
+          background-color: #fff;
+          color: var(--mainColor);
         }
         @media (min-width: 992px) {
           min-width: 160px;
@@ -3084,10 +3084,11 @@ footer {
 
   &.highlight {
     background-color: #fff;
+
     border-radius: 8px;
     box-shadow: 10px 10px 5px rgba(0, 0, 0, 0.2);
     height: auto;
-    width: auto;
+    max-width: 70vw;
     &::after {
       border-top: 9px solid #ffffff;
     }
@@ -3206,4 +3207,14 @@ footer {
   align-items: center !important;
   flex-wrap: wrap !important;
   gap: 9px;
+}
+
+body {
+  position: relative;
+  .whatssap {
+    position: fixed;
+    width: 50px;
+    left: 1%;
+    top: 90%;
+  }
 }
