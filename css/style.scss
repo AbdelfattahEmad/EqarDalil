@@ -3219,31 +3219,40 @@ body {
 
   .whatssap {
     background-color: #00d756;
-    padding: 8px;
+    padding: 10px;
     border-radius: 50%;
     position: fixed;
-    width: 55px;
-    height: 55px;
-    left: 1%;
-    top: 90%;
+    width: 54px;
+    height: 54px;
+    left: 20px;
+    display: flex;
+    align-items: center;
+    bottom: 20px;
     z-index: 2000;
-    img {
-      width: 45px;
+    svg {
+      width: 35px;
+      path {
+        fill: #fff;
+      }
     }
   }
   .call_phone {
     background-color: #1e90ff;
-    padding: 8px;
+    padding: 10px;
     border-radius: 50%;
     position: fixed;
-    width: 55px;
-    height: 55px;
-    left: 1%;
-    top: 80%;
+    width: 54px;
+    height: 54px;
+    left: 20px;
+    bottom: 84px;
     z-index: 2000;
-
-    img {
-      width: 45px;
+    display: flex;
+    align-items: center;
+    svg {
+      width: 35px;
+      path {
+        fill: #fff;
+      }
     }
   }
 }

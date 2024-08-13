@@ -3300,29 +3300,39 @@ body {
 }
 body .whatssap {
   background-color: #00d756;
-  padding: 8px;
+  padding: 10px;
   border-radius: 50%;
   position: fixed;
-  width: 55px;
-  height: 55px;
-  left: 1%;
-  top: 90%;
+  width: 54px;
+  height: 54px;
+  left: 20px;
+  display: flex;
+  align-items: center;
+  bottom: 20px;
   z-index: 2000;
 }
-body .whatssap img {
-  width: 45px;
+body .whatssap svg {
+  width: 35px;
+}
+body .whatssap svg path {
+  fill: #fff;
 }
 body .call_phone {
   background-color: #1e90ff;
-  padding: 8px;
+  padding: 10px;
   border-radius: 50%;
   position: fixed;
-  width: 55px;
-  height: 55px;
-  left: 1%;
-  top: 80%;
+  width: 54px;
+  height: 54px;
+  left: 20px;
+  bottom: 84px;
   z-index: 2000;
+  display: flex;
+  align-items: center;
 }
-body .call_phone img {
-  width: 45px;
+body .call_phone svg {
+  width: 35px;
+}
+body .call_phone svg path {
+  fill: #fff;
 }/*# sourceMappingURL=styleEN.css.map */
