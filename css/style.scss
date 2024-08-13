@@ -3227,10 +3227,11 @@ body {
     left: 20px;
     display: flex;
     align-items: center;
+    justify-content: center;
     bottom: 20px;
     z-index: 2000;
     svg {
-      width: 35px;
+      width: 28px;
       path {
         fill: #fff;
       }
@@ -3248,8 +3249,10 @@ body {
     z-index: 2000;
     display: flex;
     align-items: center;
+    justify-content: center;
+
     svg {
-      width: 35px;
+      width: 28px;
       path {
         fill: #fff;
       }

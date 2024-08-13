@@ -3326,11 +3326,12 @@ body .whatssap {
   left: 20px;
   display: flex;
   align-items: center;
+  justify-content: center;
   bottom: 20px;
   z-index: 2000;
 }
 body .whatssap svg {
-  width: 35px;
+  width: 28px;
 }
 body .whatssap svg path {
   fill: #fff;
@@ -3347,9 +3348,10 @@ body .call_phone {
   z-index: 2000;
   display: flex;
   align-items: center;
+  justify-content: center;
 }
 body .call_phone svg {
-  width: 35px;
+  width: 28px;
 }
 body .call_phone svg path {
   fill: #fff;

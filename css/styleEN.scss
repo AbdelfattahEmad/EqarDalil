@@ -3081,16 +3081,18 @@ footer {
 .counters {
   display: flex;
   align-items: center;
-  justify-content: space-evenly;
+  gap: 25px;
   flex-wrap: wrap;
+  margin: 0 auto;
+  width: min(100% - 24px, 1320px);
 }
 .counter {
   border: 1px solid rgb(234, 231, 223);
   background-color: #ffffff;
   border-radius: 12px;
   box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
-  margin: 10px 0;
   padding: 10px 80px;
+  flex: 1;
 
   .count_name {
     display: flex;
@@ -3105,6 +3107,7 @@ footer {
     }
   }
 }
+
 .count-title {
   font-size: 40px;
   font-weight: 700;
@@ -3119,20 +3122,6 @@ footer {
   margin-bottom: 0;
   text-align: center;
   color: rgb(46, 46, 46);
-}
-
-.count-text {
-  font-size: 16px;
-  font-weight: normal;
-  margin-top: 10px;
-  margin-bottom: 0;
-  text-align: center;
-}
-.fa-2x {
-  margin: 0 auto;
-  float: none;
-  display: table;
-  color: #4ad1e5;
 }
 //////////////
 /// //////////////////////////
@@ -3193,13 +3182,15 @@ body {
     position: fixed;
     width: 54px;
     height: 54px;
-    left: 20px;
+    right: 20px;
     display: flex;
     align-items: center;
+    justify-content: center;
+
     bottom: 20px;
     z-index: 2000;
     svg {
-      width: 35px;
+      width: 28px;
       path {
         fill: #fff;
       }
@@ -3212,13 +3203,15 @@ body {
     position: fixed;
     width: 54px;
     height: 54px;
-    left: 20px;
+    right: 20px;
     bottom: 84px;
     z-index: 2000;
     display: flex;
     align-items: center;
+    justify-content: center;
+
     svg {
-      width: 35px;
+      width: 28px;
       path {
         fill: #fff;
       }
