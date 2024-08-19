@@ -719,7 +719,7 @@ textarea.inputForm {
   -o-object-fit: contain;
      object-fit: contain;
 }
-.btn:nth-child(2n) {
+.btn:nth-child(3n) {
   background-color: var(--mainColor);
   color: var(--whiteColor);
 }
@@ -1549,6 +1549,7 @@ footer .copyR img {
 .projectDetails .inner .mainInfo {
   display: flex;
   flex-wrap: wrap;
+  padding-bottom: 16px;
   background-color: var(--mainColor10);
 }
 @media (max-width: 576px) {
@@ -1637,6 +1638,7 @@ footer .copyR img {
   padding: 20px;
   display: flex;
   flex-direction: column;
+  width: 100%;
   gap: 16px;
 }
 .projectDetails .inner .mainInfo .info h1 {
@@ -1663,6 +1665,24 @@ footer .copyR img {
   align-items: center;
   justify-content: center;
   font-size: 10px;
+}
+.projectDetails .inner .mainInfo .info .tags .media {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.projectDetails .inner .mainInfo .info .tags .media a {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--mainColor30);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.projectDetails .inner .mainInfo .info .tags .media a svg {
+  height: 16px;
+  stroke: #1f3236;
 }
 .projectDetails .inner .mainInfo .info .location {
   display: flex;
@@ -1705,6 +1725,7 @@ footer .copyR img {
 }
 .projectDetails .inner .mainInfo .info .btnGroup {
   margin-top: auto;
+  flex-wrap: wrap;
 }
 .projectDetails .inner .mainInfo .info .btnGroup .btn {
   padding: 10px 30px !important;

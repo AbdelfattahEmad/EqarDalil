@@ -657,7 +657,7 @@ textarea.inputForm {
     height: 24px;
     object-fit: contain;
   }
-  &:nth-child(2n) {
+  &:nth-child(3n) {
     background-color: var(--mainColor);
     color: var(--whiteColor);
   }
@@ -1453,6 +1453,7 @@ footer {
     .mainInfo {
       display: flex;
       flex-wrap: wrap;
+      padding-bottom: 16px;
       background-color: var(--mainColor10);
       @media (max-width: 576px) {
         flex-direction: column;
@@ -1529,7 +1530,7 @@ footer {
         padding: 20px;
         display: flex;
         flex-direction: column;
-
+        width: 100%;
         gap: 16px;
         h1 {
           color: var(--secondColor);
@@ -1553,6 +1554,24 @@ footer {
             align-items: center;
             justify-content: center;
             font-size: 10px;
+          }
+          .media {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            a {
+              width: 42px;
+              height: 42px;
+              border-radius: 50%;
+              background: var(--mainColor30);
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              svg {
+                height: 16px;
+                stroke: #1f3236;
+              }
+            }
           }
         }
         .location {
@@ -1596,6 +1615,7 @@ footer {
         }
         .btnGroup {
           margin-top: auto;
+          flex-wrap: wrap;
           .btn {
             padding: 10px 30px !important;
             min-height: auto;
