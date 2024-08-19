@@ -137,7 +137,7 @@ input {
 }
 ::placeholder {
   font-size: 12px;
-  color: #bababa !important ;
+  color: #bababa !important;
   font-weight: normal !important;
 }
 [type="email"],
@@ -818,6 +818,11 @@ textarea.inputForm {
   padding: 20px;
   box-shadow: var(--BigShadow);
   border-radius: 12px;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  position: absolute;
+
   form {
     display: flex;
     flex-wrap: wrap;
@@ -2911,7 +2916,7 @@ footer {
 .Map {
   position: relative;
   #map {
-    min-height: 80vh;
+    min-height: calc(100vh - 76px);
     width: 100%;
   }
 }
@@ -2925,10 +2930,10 @@ footer {
   bottom: 2%;
   left: 50%;
   translate: -50%;
-  background-color: rgba(205, 217, 234, 0.3);
+  background-color: #fff;
   transition: 0.3s ease !important;
   &:hover {
-    background-color: #eee;
+    background-color: #ffffff;
   }
   form {
     display: flex;
@@ -2954,21 +2959,22 @@ footer {
     }
     .btnGroup {
       margin-top: 24px;
+
       height: fit-content;
       flex-wrap: wrap;
       .btn {
         height: fit-content;
-        background-color: #fff;
-        color: var(--secondColor);
-        border-color: var(--secondColor30);
+        background-color: var(--mainColor);
+        color: #fff;
+        border-color: var(--mainColor);
         justify-content: center;
         white-space: nowrap;
         min-width: 120px;
         flex: 1;
         max-width: 240px;
         &:hover {
-          background-color: rgba(0, 38, 91, 0.3);
-          color: #fff;
+          background-color: #fff;
+          color: var(--mainColor);
         }
         @media (min-width: 992px) {
           min-width: 160px;
@@ -2983,23 +2989,23 @@ footer {
   }
 }
 /*
-* Property styles in unhighlighted state.
-*/
+ * Property styles in unhighlighted state.
+ */
 .property {
   align-items: center;
   background-color: #03b738;
+  padding: 6px 6px 2px;
   color: #fff;
   display: flex;
   font-size: 15px;
   gap: 15px;
   height: 20px;
   justify-content: center;
-  padding: 2px 18px;
   position: relative;
   transition: all 0.3s ease-out;
   border-radius: 5px;
   width: auto;
-  cursor: default;
+  cursor: pointer;
   &::after {
     border-inline-start: 9px solid transparent;
     border-inline-end: 9px solid transparent;
@@ -3025,14 +3031,21 @@ footer {
   }
 
   .show_price {
-    font-size: 12px;
+    font-size: 14px;
+    line-height: 20px;
+  }
+  &.highlight {
+    padding: 12px;
+    .show_price {
+      display: none;
+    }
   }
   .details {
     display: none;
     flex: 1;
     .img {
       width: 100%;
-      aspect-ratio: 3/2;
+      aspect-ratio: 1 / 1;
       border-radius: 8px;
       object-fit: cover;
     }
@@ -3040,24 +3053,51 @@ footer {
 
   .content {
     display: flex;
-    padding: 16px;
+    align-items: start;
     flex-direction: column;
     color: black;
-    margin-inline-end: 25px;
-    gap: 4px;
+    gap: 5px;
+    flex: 2;
+    width: 160px;
+
     .address {
       font-size: 11px;
     }
     .price {
       font-weight: bold;
       font-family: "fontBold", sans-serif;
-      font-size: 11px;
+      font-size: 14px;
     }
     .description_home {
-      font-size: 11px;
       font-size: 15px;
       font-weight: 700;
       min-width: 90px;
+    }
+    .type {
+      font-size: 12px;
+    }
+    .tit {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    a {
+      width: 100%;
+      text-decoration: none;
+      justify-content: start;
+      align-items: baseline;
+      margin-top: auto;
+      gap: 4px;
+      line-height: 12px;
+    }
+    .property-details {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      font-size: 14px;
+      color: #777;
+      font-size: 14px;
     }
   }
 
@@ -3066,16 +3106,18 @@ footer {
     border-radius: 8px;
     box-shadow: 10px 10px 5px rgba(0, 0, 0, 0.2);
     height: auto;
-    width: auto;
+    max-width: 70vw;
     &::after {
       border-top: 9px solid #ffffff;
     }
     .details {
       display: flex;
+      gap: 8px;
     }
   }
 }
 
+//////////////////////////////////////////
 ///counteer
 ///
 .counters {
@@ -3123,13 +3165,26 @@ footer {
   text-align: center;
   color: rgb(46, 46, 46);
 }
+
+.count-text {
+  font-size: 16px;
+  font-weight: normal;
+  margin-top: 10px;
+  margin-bottom: 0;
+  text-align: center;
+}
+
+.fa-2x {
+  margin: 0 auto;
+  float: none;
+  display: table;
+  color: #4ad1e5;
+}
 //////////////
-/// //////////////////////////
-/// ////////
 /// Courses
 .Courses {
-  margin: 28px 0;
   background-color: #eee;
+  padding: 25px;
 
   .Course_container {
     width: min(100% - 24px, 1320px);
@@ -3147,7 +3202,7 @@ footer {
     color: #efefee;
     filter: grayscale(0.5);
     min-width: 200px;
-    padding: 30px 20px 20px;
+    padding: 16px;
     display: flex;
     align-items: center;
     flex-direction: column;
@@ -3157,10 +3212,17 @@ footer {
     position: relative;
     transition: all 0.3s ease-out;
     margin: 10px 5px;
+    p {
+      font-size: 12px !important;
+      line-height: 24px;
+    }
     &:hover {
       background-color: #808080;
       transform: scale(1.05);
       filter: grayscale(0);
+    }
+    img {
+      height: 70px;
     }
   }
 }
@@ -3182,11 +3244,10 @@ body {
     position: fixed;
     width: 54px;
     height: 54px;
-    right: 20px;
+    left: 20px;
     display: flex;
     align-items: center;
     justify-content: center;
-
     bottom: 20px;
     z-index: 2000;
     svg {
@@ -3203,7 +3264,7 @@ body {
     position: fixed;
     width: 54px;
     height: 54px;
-    right: 20px;
+    left: 20px;
     bottom: 84px;
     z-index: 2000;
     display: flex;
@@ -3216,5 +3277,10 @@ body {
         fill: #fff;
       }
     }
+  }
+}
+.projects {
+  img {
+    height: 120px;
   }
 }

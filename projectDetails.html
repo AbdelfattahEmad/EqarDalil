@@ -1,838 +1,927 @@
 <!DOCTYPE html>
 <html>
-  <head>
-    <!-- Required meta tags -->
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="" />
-    <!-- title -->
-    <title>دار دليل العقارية</title>
-    <!-- favicon -->
-    <link rel="icon" type="image/x-icon" href="img/fav.svg" />
-    <!-- aos -->
-    <link rel="stylesheet" href="css/aos.css" />
-    <!-- odometer -->
-    <link rel="stylesheet" href="css/odometer.min.css" />
-    <!-- Swiper -->
-    <link rel="stylesheet" href="css/swiper-bundle.min.css" />
-    <!-- fancybox -->
-    <link rel="stylesheet" href="css/jquery.fancybox.min.css" />
-    <!-- select2 -->
-    <link rel="stylesheet" href="css/select2.min.css" />
-    <!--datatable css-->
-    <link rel="stylesheet" href="css/datatable/responsive.bootstrap.min.css" />
-    <!-- Custom style  -->
-    <link rel="stylesheet" id="styleLink" href="css/style.css" />
-  </head>
 
-  <body>
-    <a class="whatssap">
-      <svg
-        xmlns="http://www.w3.org/2000/svg"
-        version="1.1"
-        xmlns:xlink="http://www.w3.org/1999/xlink"
-        x="0"
-        y="0"
-        viewBox="0 0 308 308"
-        style="enable-background: new 0 0 512 512"
-        xml:space="preserve"
-        class=""
-      >
-        <g>
-          <path
-            d="M227.904 176.981c-.6-.288-23.054-11.345-27.044-12.781-1.629-.585-3.374-1.156-5.23-1.156-3.032 0-5.579 1.511-7.563 4.479-2.243 3.334-9.033 11.271-11.131 13.642-.274.313-.648.687-.872.687-.201 0-3.676-1.431-4.728-1.888-24.087-10.463-42.37-35.624-44.877-39.867-.358-.61-.373-.887-.376-.887.088-.323.898-1.135 1.316-1.554 1.223-1.21 2.548-2.805 3.83-4.348a140.77 140.77 0 0 1 1.812-2.153c1.86-2.164 2.688-3.844 3.648-5.79l.503-1.011c2.344-4.657.342-8.587-.305-9.856-.531-1.062-10.012-23.944-11.02-26.348-2.424-5.801-5.627-8.502-10.078-8.502-.413 0 0 0-1.732.073-2.109.089-13.594 1.601-18.672 4.802C90 87.918 80.89 98.74 80.89 117.772c0 17.129 10.87 33.302 15.537 39.453.116.155.329.47.638.922 17.873 26.102 40.154 45.446 62.741 54.469 21.745 8.686 32.042 9.69 37.896 9.69h.001c2.46 0 4.429-.193 6.166-.364l1.102-.105c7.512-.666 24.02-9.22 27.775-19.655 2.958-8.219 3.738-17.199 1.77-20.458-1.348-2.216-3.671-3.331-6.612-4.743z"
-            fill="#000000"
-            opacity="1"
-            data-original="#000000"
-            class=""
-          ></path>
-          <path
-            d="M156.734 0C73.318 0 5.454 67.354 5.454 150.143c0 26.777 7.166 52.988 20.741 75.928L.212 302.716a3.998 3.998 0 0 0 4.999 5.096l79.92-25.396c21.87 11.685 46.588 17.853 71.604 17.853C240.143 300.27 308 232.923 308 150.143 308 67.354 240.143 0 156.734 0zm0 268.994c-23.539 0-46.338-6.797-65.936-19.657a3.996 3.996 0 0 0-3.406-.467l-40.035 12.726 12.924-38.129a4.002 4.002 0 0 0-.561-3.647c-14.924-20.392-22.813-44.485-22.813-69.677 0-65.543 53.754-118.867 119.826-118.867 66.064 0 119.812 53.324 119.812 118.867.001 65.535-53.746 118.851-119.811 118.851z"
-            fill="#000000"
-            opacity="1"
-            data-original="#000000"
-            class=""
-          ></path>
-        </g>
-      </svg>
-    </a>
+<head>
+  <!-- Required meta tags -->
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="" />
+  <!-- title -->
+  <title>دار دليل العقارية</title>
+  <!-- favicon -->
+  <link rel="icon" type="image/x-icon" href="img/fav.svg" />
+  <!-- aos -->
+  <link rel="stylesheet" href="css/aos.css" />
+  <!-- odometer -->
+  <link rel="stylesheet" href="css/odometer.min.css" />
+  <!-- Swiper -->
+  <link rel="stylesheet" href="css/swiper-bundle.min.css" />
+  <!-- fancybox -->
+  <link rel="stylesheet" href="css/jquery.fancybox.min.css" />
+  <!-- select2 -->
+  <link rel="stylesheet" href="css/select2.min.css" />
+  <!--datatable css-->
+  <link rel="stylesheet" href="css/datatable/responsive.bootstrap.min.css" />
+  <!-- Custom style  -->
+  <link rel="stylesheet" id="styleLink" href="css/style.css" />
+</head>
 
-    <a class="call_phone" href="chat.html">
-      <svg
-        xmlns="http://www.w3.org/2000/svg"
-        version="1.1"
-        xmlns:xlink="http://www.w3.org/1999/xlink"
-        x="0"
-        y="0"
-        viewBox="0 0 384 384"
-        style="enable-background: new 0 0 512 512"
-        xml:space="preserve"
-        class=""
-      >
-        <g>
-          <path
-            d="M353.188 252.052c-23.51 0-46.594-3.677-68.469-10.906-10.719-3.656-23.896-.302-30.438 6.417l-43.177 32.594c-50.073-26.729-80.917-57.563-107.281-107.26l31.635-42.052c8.219-8.208 11.167-20.198 7.635-31.448-7.26-21.99-10.948-45.063-10.948-68.583C132.146 13.823 118.323 0 101.333 0h-70.52C13.823 0 0 13.823 0 30.813 0 225.563 158.438 384 353.188 384c16.99 0 30.813-13.823 30.813-30.813v-70.323c-.001-16.989-13.824-30.812-30.813-30.812z"
-            fill="#000000"
-            opacity="1"
-            data-original="#000000"
-          ></path>
-        </g>
-      </svg>
-    </a>
+<body>
+  <a class="whatssap" href="https://api.whatsapp.com/send?phone=966500000000">
+    <svg xmlns="http://www.w3.org/2000/svg" height="24" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" x="0"
+      y="0" viewBox="0 0 308 308" style="enable-background: new 0 0 512 512" xml:space="preserve">
+      <g>
+        <path
+          d="M227.904 176.981c-.6-.288-23.054-11.345-27.044-12.781-1.629-.585-3.374-1.156-5.23-1.156-3.032 0-5.579 1.511-7.563 4.479-2.243 3.334-9.033 11.271-11.131 13.642-.274.313-.648.687-.872.687-.201 0-3.676-1.431-4.728-1.888-24.087-10.463-42.37-35.624-44.877-39.867-.358-.61-.373-.887-.376-.887.088-.323.898-1.135 1.316-1.554 1.223-1.21 2.548-2.805 3.83-4.348a140.77 140.77 0 0 1 1.812-2.153c1.86-2.164 2.688-3.844 3.648-5.79l.503-1.011c2.344-4.657.342-8.587-.305-9.856-.531-1.062-10.012-23.944-11.02-26.348-2.424-5.801-5.627-8.502-10.078-8.502-.413 0 0 0-1.732.073-2.109.089-13.594 1.601-18.672 4.802C90 87.918 80.89 98.74 80.89 117.772c0 17.129 10.87 33.302 15.537 39.453.116.155.329.47.638.922 17.873 26.102 40.154 45.446 62.741 54.469 21.745 8.686 32.042 9.69 37.896 9.69h.001c2.46 0 4.429-.193 6.166-.364l1.102-.105c7.512-.666 24.02-9.22 27.775-19.655 2.958-8.219 3.738-17.199 1.77-20.458-1.348-2.216-3.671-3.331-6.612-4.743z"
+          fill="#000000" opacity="1" data-original="#000000" class=""></path>
+        <path
+          d="M156.734 0C73.318 0 5.454 67.354 5.454 150.143c0 26.777 7.166 52.988 20.741 75.928L.212 302.716a3.998 3.998 0 0 0 4.999 5.096l79.92-25.396c21.87 11.685 46.588 17.853 71.604 17.853C240.143 300.27 308 232.923 308 150.143 308 67.354 240.143 0 156.734 0zm0 268.994c-23.539 0-46.338-6.797-65.936-19.657a3.996 3.996 0 0 0-3.406-.467l-40.035 12.726 12.924-38.129a4.002 4.002 0 0 0-.561-3.647c-14.924-20.392-22.813-44.485-22.813-69.677 0-65.543 53.754-118.867 119.826-118.867 66.064 0 119.812 53.324 119.812 118.867.001 65.535-53.746 118.851-119.811 118.851z"
+          fill="#000000" opacity="1" data-original="#000000" class=""></path>
+      </g>
+    </svg>
+  </a>
 
-    <!-- ================ Header ================= -->
-    <section class="headerContact">
-      <div class="inner">
-        <a href="#!" class="link location">
-          <img src="img/icons/location.svg" class="icon" alt="" />
-          الرياض - المملكة العربية السعودية
-        </a>
-        <a href="#!" class="link working">
-          <img src="img/icons/clock.svg" class="icon" alt="" />
-          الاحد - الخميس 9:00 - 1800
-        </a>
-        <a href="#!" class="link call">
-          <img src="img/icons/call.svg" class="icon" alt="" />
-          (+996)05000000
-        </a>
-      </div>
-    </section>
-    <header>
-      <nav>
-        <!-- logo -->
-        <a
-          class="logo"
-          href="index.html"
-          style="text-decoration: none; color: #0000"
-        >
-          <img src="img/logo.svg" />
-        </a>
-        <!-- nav menu -->
-        <div class="navMenu">
-          <a class="navLink" href="index.html"> الرئيسية </a>
-          <a class="navLink" href="map.html"> الخريطه </a>
+  <a class="call_phone" href="tel:0500000000">
+    <svg xmlns="http://www.w3.org/2000/svg" height="20" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" x="0"
+      y="0" viewBox="0 0 384 384" style="enable-background: new 0 0 512 512" xml:space="preserve" class="">
+      <g>
+        <path
+          d="M353.188 252.052c-23.51 0-46.594-3.677-68.469-10.906-10.719-3.656-23.896-.302-30.438 6.417l-43.177 32.594c-50.073-26.729-80.917-57.563-107.281-107.26l31.635-42.052c8.219-8.208 11.167-20.198 7.635-31.448-7.26-21.99-10.948-45.063-10.948-68.583C132.146 13.823 118.323 0 101.333 0h-70.52C13.823 0 0 13.823 0 30.813 0 225.563 158.438 384 353.188 384c16.99 0 30.813-13.823 30.813-30.813v-70.323c-.001-16.989-13.824-30.812-30.813-30.812z"
+          fill="#000000" opacity="1" data-original="#000000"></path>
+      </g>
+    </svg>
+  </a>
 
-          <a class="navLink" href="about.html"> من نحن </a>
-          <a class="navLink" href="allProjects.html"> المشاريع </a>
-          <a class="navLink" href="gallery.html"> معرض الصور </a>
-          <a class="navLink" href="contact.html"> تواصل </a>
-          <div class="dropdown">
-            <img class="icon me-2" src="img/icons/language.svg" alt="" />
-            اللغة
-            <div class="dropdown-content">
-              <a href="#!" id="arabicLanguage" class="dropdownItem">
-                <img src="img/flag.svg" alt="" />
-                عربي
-              </a>
-              <a href="#!" id="englishLanguage" class="dropdownItem">
-                <img src="img/en_flag.svg" alt="" />
-                English
-              </a>
-            </div>
+  <!-- Loader -->
+  <div class="spinerLoader">
+    <div class="spinerLoaderImg"></div>
+  </div>
+  <!-- ================ Header ================= -->
+  <!-- <section class="headerContact">
+    <div class="inner">
+      <a href="#!" class="link location">
+        <img src="img/icons/location.svg" class="icon" alt="" />
+        الرياض - المملكة العربية السعودية
+      </a>
+
+      <a href="#!" class="link working">
+        <img src="img/icons/clock.svg" class="icon" alt="" />
+        الاحد - الخميس 9:00 - 1800
+      </a>
+
+      <a href="#!" class="link call">
+        <img src="img/icons/call.svg" class="icon" alt="" />
+        0503277973 - 0555171405
+      </a>
+
+      <a href="#!" class="link call">
+        <img src="img/icons/email.svg" class="icon" alt="" />
+        realestate@dardalil.info
+      </a>
+    </div>
+  </section> -->
+
+  <header>
+    <nav>
+      <!-- logo -->
+      <a class="logo" href="index.html" style="text-decoration: none; color: #0000">
+        <img src="img/logo.svg" />
+      </a>
+
+      <!-- nav menu -->
+      <div class="navMenu">
+        <a class="navLink" href="index.html"> الرئيسية </a>
+        <!-- <a class="navLink" href="map.html"> الخريطه </a> -->
+
+        <a class="navLink" href="about.html"> من نحن </a>
+        <a class="navLink" href="allProjects.html"> المشاريع </a>
+        <a class="navLink" href="gallery.html"> معرض الصور </a>
+        <a class="navLink" href="contact.html"> تواصل </a>
+        <div class="dropdown">
+          <img class="icon me-2" src="img/icons/language.svg" alt="" />
+          اللغة
+          <div class="dropdown-content">
+            <a href="#!" id="arabicLanguage" class="dropdownItem">
+              <img src="img/flag.svg" alt="" />
+              عربي
+            </a>
+            <a href="#!" id="englishLanguage" class="dropdownItem">
+              <img src="img/en_flag.svg" alt="" />
+              English
+            </a>
           </div>
         </div>
-        <!-- toggle btn -->
-        <div class="navBtn">
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
-      </nav>
-    </header>
-    <!-- ================ /Header ================= -->
-    <!--(((((((((((((((((((((((()))))))))))))))))))))))-->
-    <!--((((((((((((((((((( content )))))))))))))))))))-->
-    <!--(((((((((((((((((((((((()))))))))))))))))))))))-->
-    <content>
-      <!-- banner -->
-      <section class="banner">
-        <div class="routeNav">
-          <!-- <button onclick="history.back()" class="Back">
+      </div>
+      <!-- toggle btn -->
+      <div class="navBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+  </header>
+  <!-- ================ /Header ================= -->
+  <!--(((((((((((((((((((((((()))))))))))))))))))))))-->
+  <!--((((((((((((((((((( content )))))))))))))))))))-->
+  <!--(((((((((((((((((((((((()))))))))))))))))))))))-->
+  <content>
+    <!-- banner -->
+    <section class="banner">
+      <div class="routeNav">
+        <!-- <button onclick="history.back()" class="Back">
           <img src="img/icons/arrow.svg" alt="">
         </button> -->
-          <div class="navigetor">
-            <h1>مشروع مدينتي</h1>
-            <div class="links">
-              <a href="index.html"> الرئيسية </a>
-              <a href="allProjects.html"> المشاريع </a>
-              <a href="#!"> تفاصيل المشروع </a>
-            </div>
+        <div class="navigetor">
+          <h1>مشروع مدينتي</h1>
+          <div class="links">
+            <a href="index.html"> الرئيسية </a>
+            <a href="allProjects.html"> المشاريع </a>
+            <a href="#!"> تفاصيل المشروع </a>
           </div>
         </div>
-      </section>
-      <!-- project details -->
-      <section class="projectDetails">
-        <div class="inner">
-          <!-- mainInfo -->
-          <section class="mainInfo">
-            <!-- main Slider -->
-            <div class="swiperContainer">
-              <div class="swiper projectDetailsSlider">
-                <div class="swiper-wrapper">
-                  <!-- swiper-slide -->
-                  <div class="swiper-slide">
-                    <a data-fancybox="madinatyProject" href="img/banner1-1.jpg">
-                      <img src="img/banner1-1.jpg" alt="" />
-                    </a>
-                  </div>
-                  <!-- swiper-slide -->
-                  <div class="swiper-slide">
-                    <a data-fancybox="madinatyProject" href="img/banner1-2.jpg">
-                      <img src="img/banner1-2.jpg" alt="" />
-                    </a>
-                  </div>
-                  <!-- swiper-slide -->
-                  <div class="swiper-slide">
-                    <a data-fancybox="madinatyProject" href="img/banner1-3.jpg">
-                      <img src="img/banner1-3.jpg" alt="" />
-                    </a>
-                  </div>
-                  <!-- swiper-slide -->
-                  <div class="swiper-slide">
-                    <a data-fancybox="madinatyProject" href="img/banner1-4.jpg">
-                      <img src="img/banner1-4.jpg" alt="" />
-                    </a>
-                  </div>
-                </div>
-              </div>
-              <div
-                class="projectDetailsSliderPagination swiper-pagination"
-              ></div>
-              <div class="projectDetailsSliderNext swiper-button-next"></div>
-              <div class="projectDetailsSliderPrev swiper-button-prev"></div>
-            </div>
-            <!-- info -->
-            <div class="info">
-              <div class="tags" data-aos="fade-up">
-                <span> فلل سكنية </span>
-              </div>
-              <h1 data-aos="fade-up">مشروع مدينتي</h1>
-              <p data-aos="fade-up">
-                مشروع شقق 27 في مدينة الخبر حي الحمراء , يتكون المشروع من
-                عمارتين و عدد الشقق 77 , تتميز الشقق بمواصفات ومساحات مختلفة
-                تلبي احتياجات عملائنا واختلاف الاذواق , كما انها تقع في موقع
-                مميز و استراتيجي بالإضافة الى توفر مواقف خاصة لكل شقة
-              </p>
-              <p class="location" data-aos="fade-up">
-                <img src="img/icons/location.svg" alt="" /> الرياض - الحي
-                الثقافي
-              </p>
-
-              <div class="info_container_details">
-                <div class="moreInfo" data-aos="fade-up">
-                  <span class="details">
-                    <img src="img/icons/dimension.svg" alt="" /> المسـاحات
-
-                    <span>م100 - 200م</span>
-                  </span>
-                </div>
-
-                <div class="moreInfo" data-aos="fade-up">
-                  <span class="details">
-                    <img src="img/icons/Building.svg" alt="" />
-                    <span>عدد العمارات</span>
-                    <span> 5</span>
-                  </span>
-                </div>
-
-                <div class="moreInfo" data-aos="fade-up">
-                  <span class="details">
-                    <img src="img/icons/flat.svg" alt="" />
-                    <span> عدد الشقق </span>
-
-                    <span> 70 شقه</span>
-                  </span>
-                </div>
-
-                <div class="moreInfo" data-aos="fade-up">
-                  <span class="details">
-                    <img src="img/bed-svgrepo-com.svg" alt="" />
-                    <span>عدد الغرف</span>
-                    <span> 4 </span>
-                  </span>
-                </div>
-
-                <div class="moreInfo" data-aos="fade-up">
-                  <span class="details">
-                    <img src="img/chair-6-svgrepo-com.svg" alt="" />
-                    <span>عدد الصالات</span>
-                    <span> 1 </span>
-                  </span>
-                </div>
-
-                <div class="moreInfo" data-aos="fade-up">
-                  <span class="details">
-                    <img src="img/bathroom-tube-svgrepo-com.svg" alt="" />
-                    <span> عدد دورات المياه</span>
-                    <span> 2 </span>
-                  </span>
-                </div>
-
-                <div class="moreInfo" data-aos="fade-up">
-                  <span class="details">
-                    <img src="img/building-svgrepo-com.svg" alt="" />
-                    <span> رقم الطابق</span>
-                    <span> 5 </span>
-                  </span>
-                </div>
-                <div class="moreInfo" data-aos="fade-up">
-                  <span class="details">
-                    <span> عمر العقار </span>
-                    <span> 8 سنه </span>
-                  </span>
-                </div>
-
-                <div class="btnGroup" data-aos="fade-up">
-                  <a href="#!" class="btn" download>
-                    <img src="img/fav.svg" alt="" /> بروشور المشروع
-                  </a>
-                  <a href="#!" class="btn"> احجز الآن </a>
-                </div>
-              </div>
-            </div>
-          </section>
-          <!-- Reservation -->
-          <section class="reservation">
-            <!-- form -->
-            <form action="" class="searchForm">
-              <!-- input -->
-              <div class="inputField">
-                <label class="form-label"> رقم الشقة : </label>
-                <input
-                  type="search"
-                  class="inputForm"
-                  placeholder=" بحث ... "
-                />
-              </div>
-              <!-- input -->
-              <div class="inputField">
-                <label class="form-label"> رقم العمارة :</label>
-                <select name="" id="" class="select2">
-                  <option value="" selected disabled>اختر</option>
-                  <option value="">اختيار 1</option>
-                  <option value="">اختيار 2</option>
-                  <option value="">اختيار 3</option>
-                </select>
-              </div>
-              <!-- input -->
-              <div class="inputField">
-                <label class="form-label"> عدد الغرف : </label>
-                <select name="" id="" class="select2">
-                  <option value="" selected disabled>اختر</option>
-                  <option value="">اختيار 1</option>
-                  <option value="">اختيار 2</option>
-                  <option value="">اختيار 3</option>
-                </select>
-              </div>
-              <!-- input -->
-              <div class="inputField">
-                <label class="form-label"> دورة مياة : </label>
-                <select name="" id="" class="select2">
-                  <option value="" selected disabled>اختر</option>
-                  <option value="">اختيار 1</option>
-                  <option value="">اختيار 2</option>
-                  <option value="">اختيار 3</option>
-                </select>
-              </div>
-              <div class="btnGroup">
-                <button type="button" class="btn">اعادة تعيين</button>
-                <button type="submit" class="btn">ابحث</button>
-              </div>
-            </form>
-            <!-- table -->
-            <div class="tableDiv">
-              <table
-                class="table datatable table-bordered dt-responsive nowrap table-striped align-middle"
-              >
-                <thead>
-                  <tr>
-                    <th>رقم العمارة</th>
-                    <th>رقم الشقة</th>
-                    <th>رقم الدور</th>
-                    <th>المساحة</th>
-                    <th>المواصفات</th>
-                    <th>المميزات</th>
-                    <th>السعر</th>
-                    <th>الحالة</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td>1</td>
-                    <td>1</td>
-                    <td>الأول</td>
-                    <td>156</td>
-                    <td>3 غرف + 3 دورات مياه</td>
-                    <td>
-                      <span>مطبخ + </span>
-                      <span>غرفة ملابس + </span>
-                      <span>غرفة غسيل + </span>
-                      <span>صالة مفتوحة على مجلس </span>
-                    </td>
-                    <td>669,000ريال</td>
-                    <td>
-                      <btn class="reserve"> احجز الآن </btn>
-                    </td>
-                  </tr>
-                  <tr>
-                    <td>1</td>
-                    <td>2</td>
-                    <td>الأول</td>
-                    <td>151</td>
-                    <td>3 غرف + 3 دورات مياه</td>
-                    <td>
-                      <span>مجلس + </span>
-                      <span>مطبخ + </span>
-                      <span>غرفة ملابس + </span>
-                      <span>غرفة غسيل + </span>
-                      <span>صالة </span>
-                    </td>
-                    <td>659,000ريال</td>
-                    <td>
-                      <btn class="reserve"> احجز الآن </btn>
-                    </td>
-                  </tr>
-                  <tr>
-                    <td>1</td>
-                    <td>7</td>
-                    <td>-</td>
-                    <td>-</td>
-                    <td>-</td>
-                    <td>-</td>
-                    <td>-</td>
-                    <td>مباعة</td>
-                  </tr>
-                  <tr>
-                    <td>1</td>
-                    <td>8</td>
-                    <td>-</td>
-                    <td>-</td>
-                    <td>-</td>
-                    <td>-</td>
-                    <td>-</td>
-                    <td>مباعة</td>
-                  </tr>
-                  <tr>
-                    <td>1</td>
-                    <td>9</td>
-                    <td>الثاني</td>
-                    <td>156</td>
-                    <td>3 غرف + 3 دورات مياه</td>
-                    <td>
-                      <span>مطبخ + </span>
-                      <span>غرفة ملابس + </span>
-                      <span>غرفة غسيل + </span>
-                      <span>صالة مفتوحة على مجلس </span>
-                    </td>
-                    <td>669,000ريال</td>
-                    <td>
-                      <btn class="reserve"> احجز الآن </btn>
-                    </td>
-                  </tr>
-                  <tr>
-                    <td>1</td>
-                    <td>13</td>
-                    <td>-</td>
-                    <td>-</td>
-                    <td>-</td>
-                    <td>-</td>
-                    <td>-</td>
-                    <td>مباعة</td>
-                  </tr>
-                  <tr>
-                    <td>1</td>
-                    <td>14</td>
-                    <td>-</td>
-                    <td>-</td>
-                    <td>-</td>
-                    <td>-</td>
-                    <td>-</td>
-                    <td>مباعة</td>
-                  </tr>
-                  <tr>
-                    <td>1</td>
-                    <td>15</td>
-                    <td>الثاني</td>
-                    <td>155</td>
-                    <td>3 غرف + 3 دورات مياه</td>
-                    <td>
-                      <span>مطبخ + </span>
-                      <span>غرفة ملابس + </span>
-                      <span>غرفة غسيل + </span>
-                      <span>صالة مفتوحة على مجلس </span>
-                    </td>
-                    <td>669,000ريال</td>
-                    <td>
-                      <btn class="reserve"> احجز الآن </btn>
-                    </td>
-                  </tr>
-                  <tr>
-                    <td>1</td>
-                    <td>16</td>
-                    <td>-</td>
-                    <td>-</td>
-                    <td>-</td>
-                    <td>-</td>
-                    <td>-</td>
-                    <td>مباعة</td>
-                  </tr>
-                  <tr>
-                    <td>1</td>
-                    <td>17</td>
-                    <td>الثالث</td>
-                    <td>156</td>
-                    <td>3 غرف + 3 دورات مياه</td>
-                    <td>
-                      <span>مطبخ + </span>
-                      <span>غرفة ملابس + </span>
-                      <span>غرفة غسيل + </span>
-                      <span>صالة مفتوحة على مجلس </span>
-                    </td>
-                    <td>669,000ريال</td>
-                    <td>
-                      <btn class="reserve"> احجز الآن </btn>
-                    </td>
-                  </tr>
-                  <tr>
-                    <td>1</td>
-                    <td>23</td>
-                    <td>الثالث</td>
-                    <td>155</td>
-                    <td>3 غرف + 3 دورات مياه</td>
-                    <td>
-                      <span>مطبخ + </span>
-                      <span>غرفة ملابس + </span>
-                      <span>غرفة غسيل + </span>
-                      <span>صالة مفتوحة على مجلس </span>
-                    </td>
-                    <td>669,000ريال</td>
-                    <td>
-                      <btn class="reserve"> احجز الآن </btn>
-                    </td>
-                  </tr>
-                  <tr>
-                    <td>1</td>
-                    <td>24</td>
-                    <td>الثالث</td>
-                    <td>157</td>
-                    <td>3 غرف + 3 دورات مياه</td>
-                    <td>
-                      <span>مجلس + </span>
-                      <span>مطبخ + </span>
-                      <span>غرفة ملابس + </span>
-                      <span>غرفة غسيل + </span>
-                      <span>صالة </span>
-                    </td>
-                    <td>674,000ريال</td>
-                    <td>
-                      <btn class="reserve"> احجز الآن </btn>
-                    </td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-            <!-- modal -->
-            <div class="modal">
-              <span class="modalBG"></span>
-              <div class="modalContent">
-                <span class="closeModal">&times;</span>
-                <form action="">
-                  <!-- input -->
-                  <div class="inputField">
-                    <label class="form-label"> الاسم : </label>
-                    <input
-                      type="text"
-                      class="inputForm"
-                      placeholder=" مثال : محمد احمد "
-                    />
-                  </div>
-                  <!-- input -->
-                  <div class="inputField">
-                    <label class="form-label"> البريد الالكتروني : </label>
-                    <input
-                      type="email"
-                      class="inputForm"
-                      placeholder=" مثال : mail@mail.com "
-                    />
-                  </div>
-                  <!-- input -->
-                  <div class="inputField">
-                    <label class="form-label"> الجوال : </label>
-                    <input
-                      type="number"
-                      class="inputForm"
-                      placeholder=" مثال : 0500000000 "
-                    />
-                  </div>
-                  <button type="submit" class="btn">ارسال</button>
-                </form>
-              </div>
-            </div>
-          </section>
-        </div>
-        <!-- projectGuarantees  -->
-        <section class="projectGuarantees">
-          <!-- title -->
-          <div class="sectionTitle">
-            <h6 data-aos="fade-up">
-              تعرف علي الضمانات التي نقدمها لك مع الحجز .
-            </h6>
-            <h1 data-aos="fade-up">ضمانات المشروع</h1>
-          </div>
-          <div class="inner">
-            <!--guarantee  -->
-            <div class="guarantee">
-              <img src="img/guarantees/home.svg" alt="" />
-              <p>شامل كل شيئ لمدة <span> سنة </span></p>
-            </div>
-            <!--guarantee  -->
-            <div class="guarantee">
-              <img src="img/guarantees/building.svg" alt="" />
-              <p>الهيكل الانشائي <span> 10 سنوات </span></p>
-            </div>
-            <!--guarantee  -->
-            <div class="guarantee">
-              <img src="img/guarantees/elevator.svg" alt="" />
-              <p>المصاعد <span> سنتين </span></p>
-            </div>
-            <!--guarantee  -->
-            <div class="guarantee">
-              <img src="img/guarantees/paint.svg" alt="" />
-              <p>الدهان <span> سنة </span></p>
-            </div>
-            <!--guarantee  -->
-            <div class="guarantee">
-              <img src="img/guarantees/door.svg" alt="" />
-              <p>الابواب <span> سنة </span></p>
-            </div>
-            <!--guarantee  -->
-            <div class="guarantee">
-              <img src="img/guarantees/electricity.svg" alt="" />
-              <p>التمديدات الكهربائية <span> 5 سنوات </span></p>
-            </div>
-            <!--guarantee  -->
-            <div class="guarantee">
-              <img src="img/guarantees/electrical_breakers.svg" alt="" />
-              <p>القواطع والعلب الكهربائية <span> 25 سنوات </span></p>
-            </div>
-            <!--guarantee  -->
-            <div class="guarantee">
-              <img src="img/guarantees/waterproofing.svg" alt="" />
-              <p>العزل المائي والحراري <span> 10 سنوات </span></p>
-            </div>
-            <!--guarantee  -->
-            <div class="guarantee">
-              <img src="img/guarantees/lighting.svg" alt="" />
-              <p>الاضائة <span> 3 سنوات </span></p>
-            </div>
-            <!--guarantee  -->
-            <div class="guarantee">
-              <img src="img/guarantees/heat.svg" alt="" />
-              <p>المواسير الحرارية <span> 15 سنوات </span></p>
-            </div>
-            <!--guarantee  -->
-            <div class="guarantee">
-              <img src="img/guarantees/pipes.svg" alt="" />
-              <p>تمديدات السباكة <span> 5 سنوات </span></p>
-            </div>
-          </div>
-        </section>
-        <!-- After-sales service  -->
-        <section class="afterSalesService">
-          <!-- title -->
-          <div class="sectionTitle">
-            <h6 data-aos="fade-up">خدمة العملاء</h6>
-            <h1 data-aos="fade-up">خدمات ما بعد البيع</h1>
-          </div>
-          <div class="inner">
-            <!--service  -->
-            <div class="service">
-              <img src="img/services/clean.svg" alt="" />
-              <p>نظافة الممرات المشتركة</p>
-            </div>
-            <!--service  -->
-            <div class="service">
-              <img src="img/services/elevator.svg" alt="" />
-              <p>تسديد رسوم صيانة المصعد</p>
-            </div>
-            <!--service  -->
-            <div class="service">
-              <img src="img/services/electricity.svg" alt="" />
-              <p>تسديد فواتير الكهرباء العام</p>
-            </div>
-            <!--service  -->
-            <div class="service">
-              <img src="img/services/water.svg" alt="" />
-              <p>تسديد فواتير المياه العام</p>
-            </div>
-            <!--service  -->
-            <div class="service">
-              <img src="img/services/water_tank.svg" alt="" />
-              <p>صيانة خزانات الماء</p>
-            </div>
-            <!--service  -->
-            <div class="service">
-              <img src="img/services/water_floats.svg" alt="" />
-              <p>اصلاح او تغيير مواطير وعوامات الماء</p>
-            </div>
-          </div>
-        </section>
-      </section>
-    </content>
-    <!--(((((((((((((((((((((((()))))))))))))))))))))))-->
-    <!--((((((((((((((((( / content )))))))))))))))))))-->
-    <!--(((((((((((((((((((((((()))))))))))))))))))))))-->
-    <!-- ================ Footer ================= -->
-    <footer>
+      </div>
+    </section>
+    <!-- project details -->
+    <section class="projectDetails">
       <div class="inner">
-        <!-- col -->
-        <div class="col info">
-          <img src="img/logo.svg" alt="" />
-          <p>
-            شركة دار دليل العقارية للعقارات شركة مساهمة سعودية مقفلة هي واحدة من
-            أكبر شركات التطوير العقاري السكني في المملكة العربية السعودية.
+        <!-- mainInfo -->
+        <section class="mainInfo">
+          <!-- main Slider -->
+          <div class="swiperContainer">
+            <div class="swiper projectDetailsSlider">
+              <div class="swiper-wrapper">
+                <!-- swiper-slide -->
+                <div class="swiper-slide">
+                  <a data-fancybox="madinatyProject" href="img/banner1-1.jpg">
+                    <img src="img/banner1-1.jpg" alt="" />
+                  </a>
+                </div>
+                <!-- swiper-slide -->
+                <div class="swiper-slide">
+                  <a data-fancybox="madinatyProject" href="img/banner1-2.jpg">
+                    <img src="img/banner1-2.jpg" alt="" />
+                  </a>
+                </div>
+                <!-- swiper-slide -->
+                <div class="swiper-slide">
+                  <a data-fancybox="madinatyProject" href="img/banner1-3.jpg">
+                    <img src="img/banner1-3.jpg" alt="" />
+                  </a>
+                </div>
+                <!-- swiper-slide -->
+                <div class="swiper-slide">
+                  <a data-fancybox="madinatyProject" href="img/banner1-4.jpg">
+                    <img src="img/banner1-4.jpg" alt="" />
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="projectDetailsSliderPagination swiper-pagination"></div>
+            <div class="projectDetailsSliderNext swiper-button-next"></div>
+            <div class="projectDetailsSliderPrev swiper-button-prev"></div>
+          </div>
+          <!-- info -->
+          <div class="info">
+            <div class="tags" data-aos="fade-up">
+              <span> فلل سكنية </span>
+            </div>
+            <h1 data-aos="fade-up">مشروع مدينتي</h1>
+            <p data-aos="fade-up">
+              مشروع شقق 27 في مدينة الخبر حي الحمراء , يتكون المشروع من
+              عمارتين و عدد الشقق 77 , تتميز الشقق بمواصفات ومساحات مختلفة
+              تلبي احتياجات عملائنا واختلاف الاذواق , كما انها تقع في موقع
+              مميز و استراتيجي بالإضافة الى توفر مواقف خاصة لكل شقة
+            </p>
+            <p class="location" data-aos="fade-up">
+              <img src="img/icons/location.svg" alt="" /> الرياض - الحي
+              الثقافي
+            </p>
+
+            <div class="info_container_details">
+              <div class="moreInfo" data-aos="fade-up">
+                <span class="details">
+                  <img src="img/icons/dimension.svg" alt="" /> المسـاحات
+
+                  <span>م100 - 200م</span>
+                </span>
+              </div>
+
+              <div class="moreInfo" data-aos="fade-up">
+                <span class="details">
+                  <img src="img/icons/Building.svg" alt="" />
+                  <span>عدد العمارات</span>
+                  <span> 5</span>
+                </span>
+              </div>
+
+              <div class="moreInfo" data-aos="fade-up">
+                <span class="details">
+                  <img src="img/icons/flat.svg" alt="" />
+                  <span> عدد الشقق </span>
+
+                  <span> 70 شقه</span>
+                </span>
+              </div>
+
+              <div class="moreInfo" data-aos="fade-up">
+                <span class="details">
+                  <img src="img/bed-svgrepo-com.svg" alt="" />
+                  <span>عدد الغرف</span>
+                  <span> 4 </span>
+                </span>
+              </div>
+
+              <div class="moreInfo" data-aos="fade-up">
+                <span class="details">
+                  <img src="img/chair-6-svgrepo-com.svg" alt="" />
+                  <span>عدد الصالات</span>
+                  <span> 1 </span>
+                </span>
+              </div>
+
+              <div class="moreInfo" data-aos="fade-up">
+                <span class="details">
+                  <img src="img/bathroom-tube-svgrepo-com.svg" alt="" />
+                  <span> عدد دورات المياه</span>
+                  <span> 2 </span>
+                </span>
+              </div>
+
+              <div class="moreInfo" data-aos="fade-up">
+                <span class="details">
+                  <img src="img/building-svgrepo-com.svg" alt="" />
+                  <span> رقم الطابق</span>
+                  <span> 5 </span>
+                </span>
+              </div>
+              <div class="moreInfo" data-aos="fade-up">
+                <span class="details">
+                  <span> عمر العقار </span>
+                  <span> 8 سنه </span>
+                </span>
+              </div>
+
+              <div class="btnGroup" data-aos="fade-up">
+                <a href="#!" class="btn" download>
+                  <img src="img/fav.svg" alt="" /> بروشور المشروع
+                </a>
+                <a href="#!" class="btn"> احجز الآن </a>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- Reservation -->
+        <section class="reservation">
+          <!-- form -->
+          <form action="" class="searchForm">
+            <!-- input -->
+            <div class="inputField">
+              <label class="form-label"> رقم الشقة : </label>
+              <input type="search" class="inputForm" placeholder=" بحث ... " />
+            </div>
+            <!-- input -->
+            <div class="inputField">
+              <label class="form-label"> رقم العمارة :</label>
+              <select name="" id="" class="select2">
+                <option value="" selected disabled>اختر</option>
+                <option value="">اختيار 1</option>
+                <option value="">اختيار 2</option>
+                <option value="">اختيار 3</option>
+              </select>
+            </div>
+            <!-- input -->
+            <div class="inputField">
+              <label class="form-label"> عدد الغرف : </label>
+              <select name="" id="" class="select2">
+                <option value="" selected disabled>اختر</option>
+                <option value="">اختيار 1</option>
+                <option value="">اختيار 2</option>
+                <option value="">اختيار 3</option>
+              </select>
+            </div>
+            <!-- input -->
+            <div class="inputField">
+              <label class="form-label"> دورة مياة : </label>
+              <select name="" id="" class="select2">
+                <option value="" selected disabled>اختر</option>
+                <option value="">اختيار 1</option>
+                <option value="">اختيار 2</option>
+                <option value="">اختيار 3</option>
+              </select>
+            </div>
+            <div class="btnGroup">
+              <button type="button" class="btn">اعادة تعيين</button>
+              <button type="submit" class="btn">ابحث</button>
+            </div>
+          </form>
+          <!-- table -->
+          <div class="tableDiv">
+            <table class="table datatable table-bordered dt-responsive nowrap table-striped align-middle">
+              <thead>
+                <tr>
+                  <th>رقم العمارة</th>
+                  <th>رقم الشقة</th>
+                  <th>رقم الدور</th>
+                  <th>المساحة</th>
+                  <th>المواصفات</th>
+                  <th>المميزات</th>
+                  <th>السعر</th>
+                  <th>الحالة</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1</td>
+                  <td>1</td>
+                  <td>الأول</td>
+                  <td>156</td>
+                  <td>3 غرف + 3 دورات مياه</td>
+                  <td>
+                    <span>مطبخ + </span>
+                    <span>غرفة ملابس + </span>
+                    <span>غرفة غسيل + </span>
+                    <span>صالة مفتوحة على مجلس </span>
+                  </td>
+                  <td>669,000ريال</td>
+                  <td>
+                    <btn class="reserve"> احجز الآن </btn>
+                  </td>
+                </tr>
+                <tr>
+                  <td>1</td>
+                  <td>2</td>
+                  <td>الأول</td>
+                  <td>151</td>
+                  <td>3 غرف + 3 دورات مياه</td>
+                  <td>
+                    <span>مجلس + </span>
+                    <span>مطبخ + </span>
+                    <span>غرفة ملابس + </span>
+                    <span>غرفة غسيل + </span>
+                    <span>صالة </span>
+                  </td>
+                  <td>659,000ريال</td>
+                  <td>
+                    <btn class="reserve"> احجز الآن </btn>
+                  </td>
+                </tr>
+                <tr>
+                  <td>1</td>
+                  <td>7</td>
+                  <td>-</td>
+                  <td>-</td>
+                  <td>-</td>
+                  <td>-</td>
+                  <td>-</td>
+                  <td>مباعة</td>
+                </tr>
+                <tr>
+                  <td>1</td>
+                  <td>8</td>
+                  <td>-</td>
+                  <td>-</td>
+                  <td>-</td>
+                  <td>-</td>
+                  <td>-</td>
+                  <td>مباعة</td>
+                </tr>
+                <tr>
+                  <td>1</td>
+                  <td>9</td>
+                  <td>الثاني</td>
+                  <td>156</td>
+                  <td>3 غرف + 3 دورات مياه</td>
+                  <td>
+                    <span>مطبخ + </span>
+                    <span>غرفة ملابس + </span>
+                    <span>غرفة غسيل + </span>
+                    <span>صالة مفتوحة على مجلس </span>
+                  </td>
+                  <td>669,000ريال</td>
+                  <td>
+                    <btn class="reserve"> احجز الآن </btn>
+                  </td>
+                </tr>
+                <tr>
+                  <td>1</td>
+                  <td>13</td>
+                  <td>-</td>
+                  <td>-</td>
+                  <td>-</td>
+                  <td>-</td>
+                  <td>-</td>
+                  <td>مباعة</td>
+                </tr>
+                <tr>
+                  <td>1</td>
+                  <td>14</td>
+                  <td>-</td>
+                  <td>-</td>
+                  <td>-</td>
+                  <td>-</td>
+                  <td>-</td>
+                  <td>مباعة</td>
+                </tr>
+                <tr>
+                  <td>1</td>
+                  <td>15</td>
+                  <td>الثاني</td>
+                  <td>155</td>
+                  <td>3 غرف + 3 دورات مياه</td>
+                  <td>
+                    <span>مطبخ + </span>
+                    <span>غرفة ملابس + </span>
+                    <span>غرفة غسيل + </span>
+                    <span>صالة مفتوحة على مجلس </span>
+                  </td>
+                  <td>669,000ريال</td>
+                  <td>
+                    <btn class="reserve"> احجز الآن </btn>
+                  </td>
+                </tr>
+                <tr>
+                  <td>1</td>
+                  <td>16</td>
+                  <td>-</td>
+                  <td>-</td>
+                  <td>-</td>
+                  <td>-</td>
+                  <td>-</td>
+                  <td>مباعة</td>
+                </tr>
+                <tr>
+                  <td>1</td>
+                  <td>17</td>
+                  <td>الثالث</td>
+                  <td>156</td>
+                  <td>3 غرف + 3 دورات مياه</td>
+                  <td>
+                    <span>مطبخ + </span>
+                    <span>غرفة ملابس + </span>
+                    <span>غرفة غسيل + </span>
+                    <span>صالة مفتوحة على مجلس </span>
+                  </td>
+                  <td>669,000ريال</td>
+                  <td>
+                    <btn class="reserve"> احجز الآن </btn>
+                  </td>
+                </tr>
+                <tr>
+                  <td>1</td>
+                  <td>23</td>
+                  <td>الثالث</td>
+                  <td>155</td>
+                  <td>3 غرف + 3 دورات مياه</td>
+                  <td>
+                    <span>مطبخ + </span>
+                    <span>غرفة ملابس + </span>
+                    <span>غرفة غسيل + </span>
+                    <span>صالة مفتوحة على مجلس </span>
+                  </td>
+                  <td>669,000ريال</td>
+                  <td>
+                    <btn class="reserve"> احجز الآن </btn>
+                  </td>
+                </tr>
+                <tr>
+                  <td>1</td>
+                  <td>24</td>
+                  <td>الثالث</td>
+                  <td>157</td>
+                  <td>3 غرف + 3 دورات مياه</td>
+                  <td>
+                    <span>مجلس + </span>
+                    <span>مطبخ + </span>
+                    <span>غرفة ملابس + </span>
+                    <span>غرفة غسيل + </span>
+                    <span>صالة </span>
+                  </td>
+                  <td>674,000ريال</td>
+                  <td>
+                    <btn class="reserve"> احجز الآن </btn>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <!-- modal -->
+          <div class="modal">
+            <span class="modalBG"></span>
+            <div class="modalContent">
+              <span class="closeModal">&times;</span>
+              <form action="">
+                <!-- input -->
+                <div class="inputField">
+                  <label class="form-label"> الاسم : </label>
+                  <input type="text" class="inputForm" placeholder=" مثال : محمد احمد " />
+                </div>
+                <!-- input -->
+                <div class="inputField">
+                  <label class="form-label"> البريد الالكتروني : </label>
+                  <input type="email" class="inputForm" placeholder=" مثال : mail@mail.com " />
+                </div>
+                <!-- input -->
+                <div class="inputField">
+                  <label class="form-label"> الجوال : </label>
+                  <input type="number" class="inputForm" placeholder=" مثال : 0500000000 " />
+                </div>
+                <button type="submit" class="btn">ارسال</button>
+              </form>
+            </div>
+          </div>
+        </section>
+      </div>
+      <!-- projectGuarantees  -->
+      <section class="projectGuarantees">
+        <!-- title -->
+        <div class="sectionTitle">
+          <h6 data-aos="fade-up">
+            تعرف علي الضمانات التي نقدمها لك مع الحجز .
+          </h6>
+          <h1 data-aos="fade-up">ضمانات المشروع</h1>
+        </div>
+        <div class="inner">
+          <!--guarantee  -->
+          <div class="guarantee">
+            <img src="img/guarantees/home.svg" alt="" />
+            <p>شامل كل شيئ لمدة <span> سنة </span></p>
+          </div>
+          <!--guarantee  -->
+          <div class="guarantee">
+            <img src="img/guarantees/building.svg" alt="" />
+            <p>الهيكل الانشائي <span> 10 سنوات </span></p>
+          </div>
+          <!--guarantee  -->
+          <div class="guarantee">
+            <img src="img/guarantees/elevator.svg" alt="" />
+            <p>المصاعد <span> سنتين </span></p>
+          </div>
+          <!--guarantee  -->
+          <div class="guarantee">
+            <img src="img/guarantees/paint.svg" alt="" />
+            <p>الدهان <span> سنة </span></p>
+          </div>
+          <!--guarantee  -->
+          <div class="guarantee">
+            <img src="img/guarantees/door.svg" alt="" />
+            <p>الابواب <span> سنة </span></p>
+          </div>
+          <!--guarantee  -->
+          <div class="guarantee">
+            <img src="img/guarantees/electricity.svg" alt="" />
+            <p>التمديدات الكهربائية <span> 5 سنوات </span></p>
+          </div>
+          <!--guarantee  -->
+          <div class="guarantee">
+            <img src="img/guarantees/electrical_breakers.svg" alt="" />
+            <p>القواطع والعلب الكهربائية <span> 25 سنوات </span></p>
+          </div>
+          <!--guarantee  -->
+          <div class="guarantee">
+            <img src="img/guarantees/waterproofing.svg" alt="" />
+            <p>العزل المائي والحراري <span> 10 سنوات </span></p>
+          </div>
+          <!--guarantee  -->
+          <div class="guarantee">
+            <img src="img/guarantees/lighting.svg" alt="" />
+            <p>الاضائة <span> 3 سنوات </span></p>
+          </div>
+          <!--guarantee  -->
+          <div class="guarantee">
+            <img src="img/guarantees/heat.svg" alt="" />
+            <p>المواسير الحرارية <span> 15 سنوات </span></p>
+          </div>
+          <!--guarantee  -->
+          <div class="guarantee">
+            <img src="img/guarantees/pipes.svg" alt="" />
+            <p>تمديدات السباكة <span> 5 سنوات </span></p>
+          </div>
+        </div>
+      </section>
+      <!-- After-sales service  -->
+      <section class="afterSalesService">
+        <!-- title -->
+        <div class="sectionTitle">
+          <h6 data-aos="fade-up">خدمة العملاء</h6>
+          <h1 data-aos="fade-up">خدمات ما بعد البيع</h1>
+        </div>
+        <div class="inner">
+          <!--service  -->
+          <div class="service">
+            <img src="img/services/clean.svg" alt="" />
+            <p>نظافة الممرات المشتركة</p>
+          </div>
+          <!--service  -->
+          <div class="service">
+            <img src="img/services/elevator.svg" alt="" />
+            <p>تسديد رسوم صيانة المصعد</p>
+          </div>
+          <!--service  -->
+          <div class="service">
+            <img src="img/services/electricity.svg" alt="" />
+            <p>تسديد فواتير الكهرباء العام</p>
+          </div>
+          <!--service  -->
+          <div class="service">
+            <img src="img/services/water.svg" alt="" />
+            <p>تسديد فواتير المياه العام</p>
+          </div>
+          <!--service  -->
+          <div class="service">
+            <img src="img/services/water_tank.svg" alt="" />
+            <p>صيانة خزانات الماء</p>
+          </div>
+          <!--service  -->
+          <div class="service">
+            <img src="img/services/water_floats.svg" alt="" />
+            <p>اصلاح او تغيير مواطير وعوامات الماء</p>
+          </div>
+        </div>
+      </section>
+    </section>
+    <section class="latestProjects" style="background-color: #eee" data-aos="fade-up">
+      <!-- title -->
+      <div class="title">
+        <div class="side">
+          <p data-aos="fade-up">
+            شاهد احدث ابداعتنا في مجال المعمار والعقارات
           </p>
-          <div class="social">
-            <!-- link -->
-            <a target="_blank" href="#!">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                version="1.1"
-                xmlns:xlink="http://www.w3.org/1999/xlink"
-                xmlns:svgjs="http://svgjs.com/svgjs"
-                width="20"
-                height="20"
-                x="0"
-                y="0"
-                viewBox="0 0 512 512"
-                style="enable-background: new 0 0 512 512"
-                xml:space="preserve"
-              >
-                <path
-                  d="M512,97.248c-19.04,8.352-39.328,13.888-60.48,16.576c21.76-12.992,38.368-33.408,46.176-58.016
+        </div>
+        <span class="distance"></span>
+        <div class="side">
+          <!-- <h6 data-aos="fade-up"> المشاريع </h6> -->
+          <h1 data-aos="fade-up">العقارات المشابهة</h1>
+        </div>
+      </div>
+
+      <div class="swiperContainer" data-aos="fade-up">
+        <!-- siper conrtol -->
+        <div class="swiperBtns">
+          <div class="featureSliderPrev swiper-button-prev"></div>
+          <div class="featureSliderPrevPagination swiper-pagination"></div>
+          <div class="featureSliderPrevNext swiper-button-next"></div>
+        </div>
+        <!-- slider -->
+        <div class="swiper projectFeaturesSlider" id="">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <!-- project -->
+              <div class="project" data-aos="fade-up">
+                <a href="projectDetails.html">
+                  <img src="img/banner1-1.jpg" alt="" />
+                </a>
+                <div class="inner">
+                  <div class="tags">
+                    <span> فلل سكنية </span>
+                  </div>
+                  <a href="projectDetails.html" class="projectName">
+                    مدينتي
+                  </a>
+                  <p class="location">
+                    <img src="img/icons/location.svg" alt="" /> الرياض - الحي
+                    الثقافي
+                  </p>
+                  <p class="des">
+                    مشروع شقق في مدينة الخبر حي الحمراء , يتكون المشروع من
+                    عمارتين و عدد الشقق 77 , تتميز الشقق بمواصفات ومساحات
+                    مختلفة تلبي احتياجات عملائنا واختلاف الاذواق , كما انها
+                    تقع في موقع مميز و استراتيجي بالإضافة الى توفر مواقف خاصة
+                    لكل شقة
+                  </p>
+                  <div class="moreInfo">
+                    <span class="details">
+                      <img src="img/icons/Building.svg" alt="" /> 2
+                      <span class="tooltip"> عدد العمارات </span>
+                    </span>
+                    <span class="details">
+                      <img src="img/icons/flat.svg" alt="" /> 78 شقة
+                      <span class="tooltip"> عدد الشقق </span></span>
+                    <span class="details">
+                      <img src="img/icons/dimension.svg" alt="" /> 100 - 200 م
+                      <span class="tooltip"> المساحات </span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <!-- project -->
+              <div class="project" data-aos="fade-up">
+                <a href="projectDetails.html">
+                  <img src="img/banner1-2.jpg" alt="" />
+                </a>
+                <div class="inner">
+                  <div class="tags">
+                    <span> فلل سكنية </span>
+                  </div>
+                  <a href="projectDetails.html" class="projectName">
+                    مدينتي
+                  </a>
+                  <p class="location">
+                    <img src="img/icons/location.svg" alt="" /> الرياض - الحي
+                    الثقافي
+                  </p>
+                  <p class="des">
+                    مشروع شقق في مدينة الخبر حي الحمراء , يتكون المشروع من
+                    عمارتين و عدد الشقق 77 , تتميز الشقق بمواصفات ومساحات
+                    مختلفة تلبي احتياجات عملائنا واختلاف الاذواق , كما انها
+                    تقع في موقع مميز و استراتيجي بالإضافة الى توفر مواقف خاصة
+                    لكل شقة
+                  </p>
+                  <div class="moreInfo">
+                    <span class="details">
+                      <img src="img/icons/Building.svg" alt="" /> 2
+                      <span class="tooltip"> عدد العمارات </span>
+                    </span>
+                    <span class="details">
+                      <img src="img/icons/flat.svg" alt="" /> 78 شقة
+                      <span class="tooltip"> عدد الشقق </span></span>
+                    <span class="details">
+                      <img src="img/icons/dimension.svg" alt="" /> 100 - 200 م
+                      <span class="tooltip"> المساحات </span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <!-- project -->
+              <div class="project" data-aos="fade-up">
+                <a href="projectDetails.html">
+                  <img src="img/banner1-3.jpg" alt="" />
+                </a>
+                <div class="inner">
+                  <div class="tags">
+                    <span> فلل سكنية </span>
+                  </div>
+                  <a href="projectDetails.html" class="projectName">
+                    مدينتي
+                  </a>
+                  <p class="location">
+                    <img src="img/icons/location.svg" alt="" /> الرياض - الحي
+                    الثقافي
+                  </p>
+                  <p class="des">
+                    مشروع شقق في مدينة الخبر حي الحمراء , يتكون المشروع من
+                    عمارتين و عدد الشقق 77 , تتميز الشقق بمواصفات ومساحات
+                    مختلفة تلبي احتياجات عملائنا واختلاف الاذواق , كما انها
+                    تقع في موقع مميز و استراتيجي بالإضافة الى توفر مواقف خاصة
+                    لكل شقة
+                  </p>
+                  <div class="moreInfo">
+                    <span class="details">
+                      <img src="img/icons/Building.svg" alt="" /> 2
+                      <span class="tooltip"> عدد العمارات </span>
+                    </span>
+                    <span class="details">
+                      <img src="img/icons/flat.svg" alt="" /> 78 شقة
+                      <span class="tooltip"> عدد الشقق </span></span>
+                    <span class="details">
+                      <img src="img/icons/dimension.svg" alt="" /> 100 - 200 م
+                      <span class="tooltip"> المساحات </span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <!-- project -->
+              <div class="project" data-aos="fade-up">
+                <a href="projectDetails.html">
+                  <img src="img/banner1-4.jpg" alt="" />
+                </a>
+                <div class="inner">
+                  <div class="tags">
+                    <span> فلل سكنية </span>
+                  </div>
+                  <a href="projectDetails.html" class="projectName">
+                    مدينتي
+                  </a>
+                  <p class="location">
+                    <img src="img/icons/location.svg" alt="" /> الرياض - الحي
+                    الثقافي
+                  </p>
+                  <p class="des">
+                    مشروع شقق في مدينة الخبر حي الحمراء , يتكون المشروع من
+                    عمارتين و عدد الشقق 77 , تتميز الشقق بمواصفات ومساحات
+                    مختلفة تلبي احتياجات عملائنا واختلاف الاذواق , كما انها
+                    تقع في موقع مميز و استراتيجي بالإضافة الى توفر مواقف خاصة
+                    لكل شقة
+                  </p>
+                  <div class="moreInfo">
+                    <span class="details">
+                      <img src="img/icons/Building.svg" alt="" /> 2
+                      <span class="tooltip"> عدد العمارات </span>
+                    </span>
+                    <span class="details">
+                      <img src="img/icons/flat.svg" alt="" /> 78 شقة
+                      <span class="tooltip"> عدد الشقق </span></span>
+                    <span class="details">
+                      <img src="img/icons/dimension.svg" alt="" /> 100 - 200 م
+                      <span class="tooltip"> المساحات </span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </content>
+  <!--(((((((((((((((((((((((()))))))))))))))))))))))-->
+  <!--((((((((((((((((( / content )))))))))))))))))))-->
+  <!--(((((((((((((((((((((((()))))))))))))))))))))))-->
+  <!-- ================ Footer ================= -->
+  <footer>
+    <div class="inner">
+      <!-- col -->
+      <div class="col info">
+        <img src="img/logo.svg" alt="" />
+        <p>
+          شركة دار دليل العقارية للعقارات شركة مساهمة سعودية مقفلة هي واحدة من
+          أكبر شركات التطوير العقاري السكني في المملكة العربية السعودية.
+        </p>
+        <div class="social">
+          <!-- link -->
+          <a target="_blank" href="#!">
+            <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink"
+              xmlns:svgjs="http://svgjs.com/svgjs" width="20" height="20" x="0" y="0" viewBox="0 0 512 512"
+              style="enable-background: new 0 0 512 512" xml:space="preserve">
+              <path d="M512,97.248c-19.04,8.352-39.328,13.888-60.48,16.576c21.76-12.992,38.368-33.408,46.176-58.016
                       c-20.288,12.096-42.688,20.64-66.56,25.408C411.872,60.704,384.416,48,354.464,48c-58.112,0-104.896,47.168-104.896,104.992
                       c0,8.32,0.704,16.32,2.432,23.936c-87.264-4.256-164.48-46.08-216.352-109.792c-9.056,15.712-14.368,33.696-14.368,53.056
                       c0,36.352,18.72,68.576,46.624,87.232c-16.864-0.32-33.408-5.216-47.424-12.928c0,0.32,0,0.736,0,1.152
                       c0,51.008,36.384,93.376,84.096,103.136c-8.544,2.336-17.856,3.456-27.52,3.456c-6.72,0-13.504-0.384-19.872-1.792
                       c13.6,41.568,52.192,72.128,98.08,73.12c-35.712,27.936-81.056,44.768-130.144,44.768c-8.608,0-16.864-0.384-25.12-1.44
                       C46.496,446.88,101.6,464,161.024,464c193.152,0,298.752-160,298.752-298.688c0-4.64-0.16-9.12-0.384-13.568
-                      C480.224,136.96,497.728,118.496,512,97.248z"
-                  data-original="#000000"
-                ></path>
-              </svg>
-            </a>
-            <!-- link -->
-            <a target="_blank" href="#!">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                version="1.1"
-                xmlns:xlink="http://www.w3.org/1999/xlink"
-                xmlns:svgjs="http://svgjs.com/svgjs"
-                width="20"
-                height="20"
-                x="0"
-                y="0"
-                viewBox="0 0 155.139 155.139"
-                style="enable-background: new 0 0 512 512"
-                xml:space="preserve"
-              >
-                <path
-                  id="f_1_"
-                  d="M89.584,155.139V84.378h23.742l3.562-27.585H89.584V39.184
+                      C480.224,136.96,497.728,118.496,512,97.248z" data-original="#000000"></path>
+            </svg>
+          </a>
+          <!-- link -->
+          <a target="_blank" href="#!">
+            <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink"
+              xmlns:svgjs="http://svgjs.com/svgjs" width="20" height="20" x="0" y="0" viewBox="0 0 155.139 155.139"
+              style="enable-background: new 0 0 512 512" xml:space="preserve">
+              <path id="f_1_" d="M89.584,155.139V84.378h23.742l3.562-27.585H89.584V39.184
                           c0-7.984,2.208-13.425,13.67-13.425l14.595-0.006V1.08C115.325,0.752,106.661,0,96.577,0C75.52,0,61.104,12.853,61.104,36.452
-                          v20.341H37.29v27.585h23.814v70.761H89.584z"
-                  data-original="#010002"
-                ></path>
-              </svg>
-            </a>
-            <!-- link -->
-            <a target="_blank" href="#!">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                version="1.1"
-                xmlns:xlink="http://www.w3.org/1999/xlink"
-                xmlns:svgjs="http://svgjs.com/svgjs"
-                width="512"
-                height="512"
-                x="0"
-                y="0"
-                viewBox="0 0 512 512"
-                style="enable-background: new 0 0 512 512"
-                xml:space="preserve"
-              >
+                          v20.341H37.29v27.585h23.814v70.761H89.584z" data-original="#010002"></path>
+            </svg>
+          </a>
+          <!-- link -->
+          <a target="_blank" href="#!">
+            <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink"
+              xmlns:svgjs="http://svgjs.com/svgjs" width="512" height="512" x="0" y="0" viewBox="0 0 512 512"
+              style="enable-background: new 0 0 512 512" xml:space="preserve">
+              <g>
                 <g>
                   <g>
-                    <g>
-                      <path
-                        d="M404.831,94.739c-6.853,0-12.43,5.577-12.43,12.43s5.577,12.43,12.43,12.43c6.854,0,12.43-5.576,12.43-12.43
-                                      S411.685,94.739,404.831,94.739z"
-                        fill="#000000"
-                        data-original="#000000"
-                      ></path>
-                    </g>
+                    <path d="M404.831,94.739c-6.853,0-12.43,5.577-12.43,12.43s5.577,12.43,12.43,12.43c6.854,0,12.43-5.576,12.43-12.43
+                                      S411.685,94.739,404.831,94.739z" fill="#000000" data-original="#000000"></path>
                   </g>
+                </g>
+                <g>
                   <g>
-                    <g>
-                      <path
-                        d="M256,145.804c-60.762,0-110.196,49.434-110.196,110.196c0,60.762,49.434,110.197,110.196,110.197
+                    <path
+                      d="M256,145.804c-60.762,0-110.196,49.434-110.196,110.196c0,60.762,49.434,110.197,110.196,110.197
                                       c60.763,0,110.197-49.434,110.197-110.196C366.197,195.239,316.763,145.804,256,145.804z"
-                        fill="#000000"
-                        data-original="#000000"
-                      ></path>
-                    </g>
+                      fill="#000000" data-original="#000000"></path>
                   </g>
+                </g>
+                <g>
                   <g>
-                    <g>
-                      <path
-                        d="M371.643,0H140.357C62.964,0,0,62.964,0,140.358v231.285C0,449.037,62.964,512,140.357,512h231.286
+                    <path d="M371.643,0H140.357C62.964,0,0,62.964,0,140.358v231.285C0,449.037,62.964,512,140.357,512h231.286
                                       C449.037,512,512,449.036,512,371.643V140.358C512,62.964,449.037,0,371.643,0z M256,396.432
                                       c-77.435,0-140.431-62.997-140.431-140.432S178.566,115.57,256,115.57S396.432,178.566,396.432,256S333.434,396.432,256,396.432z
                                        M404.831,149.836c-23.526,0-42.666-19.14-42.666-42.666c0-23.526,19.14-42.667,42.666-42.667
                                       c23.526,0,42.666,19.14,42.666,42.666S428.357,149.836,404.831,149.836z"
-                        fill="#000000"
-                        data-original="#000000"
-                      ></path>
-                    </g>
+                      fill="#000000" data-original="#000000"></path>
                   </g>
-                  <g></g>
-                  <g></g>
-                  <g></g>
-                  <g></g>
-                  <g></g>
-                  <g></g>
-                  <g></g>
-                  <g></g>
-                  <g></g>
-                  <g></g>
-                  <g></g>
-                  <g></g>
-                  <g></g>
-                  <g></g>
-                  <g></g>
                 </g>
-              </svg>
-            </a>
-            <!-- link -->
-            <a target="_blank" href="#!">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                version="1.1"
-                xmlns:xlink="http://www.w3.org/1999/xlink"
-                xmlns:svgjs="http://svgjs.com/svgjs"
-                width="512"
-                height="512"
-                x="0"
-                y="0"
-                viewBox="0 0 511.976 511.976"
-                style="enable-background: new 0 0 512 512"
-                xml:space="preserve"
-              >
+                <g></g>
+                <g></g>
+                <g></g>
+                <g></g>
+                <g></g>
+                <g></g>
+                <g></g>
+                <g></g>
+                <g></g>
+                <g></g>
+                <g></g>
+                <g></g>
+                <g></g>
+                <g></g>
+                <g></g>
+              </g>
+            </svg>
+          </a>
+          <!-- link -->
+          <a target="_blank" href="#!">
+            <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink"
+              xmlns:svgjs="http://svgjs.com/svgjs" width="512" height="512" x="0" y="0" viewBox="0 0 511.976 511.976"
+              style="enable-background: new 0 0 512 512" xml:space="preserve">
+              <g>
                 <g>
                   <g>
-                    <g>
-                      <path
-                        d="M501.94,374.42c-68.448-11.264-99.296-81.376-100.544-84.352c-0.096-0.192-0.16-0.384-0.288-0.576
+                    <path d="M501.94,374.42c-68.448-11.264-99.296-81.376-100.544-84.352c-0.096-0.192-0.16-0.384-0.288-0.576
                                       c-3.488-7.104-4.32-12.96-2.4-17.408c3.744-8.768,18.08-13.312,27.552-16.32c2.752-0.864,5.344-1.696,7.488-2.528
                                       c9.344-3.68,16-7.68,20.416-12.192c5.248-5.408,6.272-10.592,6.208-13.952c-0.16-8.192-6.432-15.488-16.448-19.04
                                       c-3.36-1.376-7.232-2.112-11.136-2.112c-2.656,0-6.624,0.352-10.368,2.112c-8,3.744-15.168,5.792-21.344,6.08
@@ -854,147 +943,146 @@
                                       c4.96,0.96,8.8,1.44,11.776,1.44h0.288h0.288c6.528,0,11.328-3.584,13.152-9.824c1.216-4.128,2.08-7.968,2.944-11.904
                                       c0.736-3.392,1.952-8.832,3.04-10.944c21.984-3.456,38.816-7.808,50.08-13.024c9.184-4.256,14.848-9.088,17.312-14.784
                                       c0.736-1.696,1.184-3.456,1.28-5.28C512.308,380.788,507.988,375.38,501.94,374.42z"
-                        fill="#000000"
-                        data-original="#000000"
-                      ></path>
-                    </g>
+                      fill="#000000" data-original="#000000"></path>
                   </g>
-                  <g></g>
-                  <g></g>
-                  <g></g>
-                  <g></g>
-                  <g></g>
-                  <g></g>
-                  <g></g>
-                  <g></g>
-                  <g></g>
-                  <g></g>
-                  <g></g>
-                  <g></g>
-                  <g></g>
-                  <g></g>
-                  <g></g>
                 </g>
-              </svg>
-            </a>
-          </div>
-        </div>
-        <!-- col -->
-        <div class="col hotLinks">
-          <h4 class="footerTitle">روابط سريعة</h4>
-          <div class="links">
-            <a href="index.html"> الرئيسية </a>
-            <a href="about.html"> من نحن </a>
-            <a href="allProjects.html"> المشاريع </a>
-            <a href="gallery.html"> معرض الصور </a>
-            <a href="contact.html"> تواصل </a>
-          </div>
-        </div>
-        <!-- col -->
-        <div class="col contactFooter">
-          <h4 class="footerTitle">تواصل معنا</h4>
-          <div class="contactData">
-            <a href="#!" class="contactLink location">
-              <img src="img/icons/location.svg" class="icon" alt="" />
-              الرياض - المملكة العربية السعودية
-            </a>
-            <a href="#!" class="contactLink working">
-              <img src="img/icons/clock.svg" class="icon" alt="" />
-              الاحد - الخميس 9:00 - 1800
-            </a>
-            <a href="#!" class="contactLink call">
-              <img src="img/icons/call.svg" class="icon" alt="" />
-              (+996)05000000
-            </a>
-            <a href="#!" class="contactLink call">
-              <img src="img/icons/email.svg" class="icon" alt="" />
-              mail@mail.com
-            </a>
-          </div>
-        </div>
-        <!-- col -->
-        <div class="col gallery">
-          <h4 class="footerTitle">معرض الصور</h4>
-          <div class="photos">
-            <a data-fancybox="footerImg" href="img/banner1-1.jpg">
-              <img src="img/banner1-1.jpg" alt="" />
-            </a>
-            <a data-fancybox="footerImg" href="img/banner1-2.jpg">
-              <img src="img/banner1-2.jpg" alt="" />
-            </a>
-            <a data-fancybox="footerImg" href="img/banner1-3.jpg">
-              <img src="img/banner1-3.jpg" alt="" />
-            </a>
-            <a data-fancybox="footerImg" href="img/banner1-4.jpg">
-              <img src="img/banner1-4.jpg" alt="" />
-            </a>
-            <a data-fancybox="footerImg" href="img/banner1-1.jpg">
-              <img src="img/banner1-1.jpg" alt="" />
-            </a>
-            <a data-fancybox="footerImg" href="img/banner1-2.jpg">
-              <img src="img/banner1-2.jpg" alt="" />
-            </a>
-          </div>
+                <g></g>
+                <g></g>
+                <g></g>
+                <g></g>
+                <g></g>
+                <g></g>
+                <g></g>
+                <g></g>
+                <g></g>
+                <g></g>
+                <g></g>
+                <g></g>
+                <g></g>
+                <g></g>
+                <g></g>
+              </g>
+            </svg>
+          </a>
         </div>
       </div>
-      <div class="copyR">
-        كل الحقوق محفوظة
-        <a class="company" href="#!" target="_blank">
-          <!-- <img src="img/romoz_logo.png" alt=""> -->
-          دار دليل العقارية
-        </a>
-        <script>
-          document.write(new Date().getFullYear());
-        </script>
-        &copy;
+      <!-- col -->
+      <div class="col hotLinks">
+        <h4 class="footerTitle">روابط سريعة</h4>
+        <div class="links">
+          <a href="index.html"> الرئيسية </a>
+          <a href="about.html"> من نحن </a>
+          <a href="allProjects.html"> المشاريع </a>
+          <a href="gallery.html"> معرض الصور </a>
+          <a href="contact.html"> تواصل </a>
+        </div>
       </div>
-    </footer>
-    <!-- ================ /Footer ================= -->
-    <!--////////////////////////////////////////////////////////////////////////////////-->
-    <!--////////////////////////////////////////////////////////////////////////////////-->
-    <!--////////////////////////////////////////////////////////////////////////////////-->
-    <!--/////////////////////////////JavaScript/////////////////////////////////////////-->
-    <!--////////////////////////////////////////////////////////////////////////////////-->
-    <!--////////////////////////////////////////////////////////////////////////////////-->
-    <!--////////////////////////////////////////////////////////////////////////////////-->
-    <!-- jquery -->
-    <script src="js/jquery.min.js"></script>
-    <!-- apper -->
-    <script src="js/jquery.appear.js"></script>
-    <!-- animation on scroll -->
-    <script src="js/aos.js"></script>
-    <!-- odometer counterUp  -->
-    <script src="js/odometer.min.js"></script>
-    <!-- select2  -->
-    <script src="js/select2.min.js"></script>
-    <!-- Swiper JS -->
-    <script src="js/swiper-bundle.min.js"></script>
-    <!-- fancybox JS -->
-    <script src="js/jquery.fancybox.min.js"></script>
-    <!-- custom -->
-    <script src="js/custom.js"></script>
-    <!--datatable js-->
-    <script src="js/datatable/jquery.dataTables.min.js"></script>
-    <script src="js/datatable/dataTables.responsive.min.js"></script>
-    <script>
-      $(document).ready(function () {
-        $(".datatable").DataTable({
-          searching: false,
-          lengthChange: false,
-          language: {
-            sLengthMenu: "اظهار _MENU_",
-            sEmptyTable: " لا يوجد مدخلات ",
-            sInfo: "اظهار السجلات  من  _START_ الي _END_ من _TOTAL_ مدخل",
-            sInfoEmpty: " ",
-            oPaginate: {
-              sFirst: " الاول ",
-              sLast: " الاخير ",
-              sNext: " التالي ",
-              sPrevious: " السابق ",
-            },
+      <!-- col -->
+      <div class="col contactFooter">
+        <h4 class="footerTitle">تواصل معنا</h4>
+        <div class="contactData">
+          <a href="#!" class="contactLink location">
+            <img src="img/icons/location.svg" class="icon" alt="" />
+            الرياض - المملكة العربية السعودية
+          </a>
+          <a href="#!" class="contactLink working">
+            <img src="img/icons/clock.svg" class="icon" alt="" />
+            الاحد - الخميس 9:00 - 1800
+          </a>
+          <a href="#!" class="contactLink call">
+            <img src="img/icons/call.svg" class="icon" alt="" />
+            (+996)05000000
+          </a>
+          <a href="#!" class="contactLink call">
+            <img src="img/icons/email.svg" class="icon" alt="" />
+            mail@mail.com
+          </a>
+        </div>
+      </div>
+      <!-- col -->
+      <div class="col gallery">
+        <h4 class="footerTitle">معرض الصور</h4>
+        <div class="photos">
+          <a data-fancybox="footerImg" href="img/banner1-1.jpg">
+            <img src="img/banner1-1.jpg" alt="" />
+          </a>
+          <a data-fancybox="footerImg" href="img/banner1-2.jpg">
+            <img src="img/banner1-2.jpg" alt="" />
+          </a>
+          <a data-fancybox="footerImg" href="img/banner1-3.jpg">
+            <img src="img/banner1-3.jpg" alt="" />
+          </a>
+          <a data-fancybox="footerImg" href="img/banner1-4.jpg">
+            <img src="img/banner1-4.jpg" alt="" />
+          </a>
+          <a data-fancybox="footerImg" href="img/banner1-1.jpg">
+            <img src="img/banner1-1.jpg" alt="" />
+          </a>
+          <a data-fancybox="footerImg" href="img/banner1-2.jpg">
+            <img src="img/banner1-2.jpg" alt="" />
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="copyR">
+      كل الحقوق محفوظة
+      <a class="company" href="#!" target="_blank">
+        <!-- <img src="img/romoz_logo.png" alt=""> -->
+        دار دليل العقارية
+      </a>
+      <script>
+        document.write(new Date().getFullYear());
+      </script>
+      &copy;
+    </div>
+  </footer>
+  <!-- ================ /Footer ================= -->
+  <!--////////////////////////////////////////////////////////////////////////////////-->
+  <!--////////////////////////////////////////////////////////////////////////////////-->
+  <!--////////////////////////////////////////////////////////////////////////////////-->
+  <!--/////////////////////////////JavaScript/////////////////////////////////////////-->
+  <!--////////////////////////////////////////////////////////////////////////////////-->
+  <!--////////////////////////////////////////////////////////////////////////////////-->
+  <!--////////////////////////////////////////////////////////////////////////////////-->
+  <!-- jquery -->
+  <script src="js/jquery.min.js"></script>
+  <!-- apper -->
+  <script src="js/jquery.appear.js"></script>
+  <!-- animation on scroll -->
+  <script src="js/aos.js"></script>
+  <!-- odometer counterUp  -->
+  <script src="js/odometer.min.js"></script>
+  <!-- select2  -->
+  <script src="js/select2.min.js"></script>
+  <!-- Swiper JS -->
+  <script src="js/swiper-bundle.min.js"></script>
+  <!-- fancybox JS -->
+  <script src="js/jquery.fancybox.min.js"></script>
+  <!-- custom -->
+  <script src="js/custom.js"></script>
+  <!--datatable js-->
+  <script src="js/datatable/jquery.dataTables.min.js"></script>
+  <script src="js/datatable/dataTables.responsive.min.js"></script>
+  <script>
+    $(document).ready(function () {
+      $(".datatable").DataTable({
+        searching: false,
+        lengthChange: false,
+        language: {
+          sLengthMenu: "اظهار _MENU_",
+          sEmptyTable: " لا يوجد مدخلات ",
+          sInfo: "اظهار السجلات  من  _START_ الي _END_ من _TOTAL_ مدخل",
+          sInfoEmpty: " ",
+          oPaginate: {
+            sFirst: " الاول ",
+            sLast: " الاخير ",
+            sNext: " التالي ",
+            sPrevious: " السابق ",
           },
-        });
+        },
       });
-    </script>
-  </body>
+    });
+  </script>
+</body>
+
 </html>
