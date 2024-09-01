@@ -941,8 +941,8 @@ textarea.inputForm {
       backdrop-filter: blur(4px);
       border-radius: 100px;
       span {
+        color: red;
         background-color: var(--secondColor);
-        color: var(--whiteColor);
         padding: 8px 16px;
         border-radius: 100px;
         display: flex;
@@ -951,6 +951,7 @@ textarea.inputForm {
         font-size: 10px;
       }
     }
+
     .projectName {
       font-weight: bold;
       font-family: "fontBold", sans-serif;
@@ -1411,6 +1412,9 @@ footer {
     }
   }
   .loadMore {
+    display: flex;
+    align-items: center;
+    gap: 12px;
     width: min-content;
     white-space: nowrap;
     margin: auto;
@@ -1419,6 +1423,7 @@ footer {
       width: 20px;
       height: 20px;
       object-fit: contain;
+
       filter: invert(1) contrast(2);
     }
     .loadingAnimation {
@@ -2337,12 +2342,13 @@ footer {
           a {
             display: flex;
             align-items: center;
-            flex: 1;
+            flex: 1 0;
             gap: 8px;
           }
           svg {
-            width: 20px;
-            height: 20px;
+            display: flex;
+            align-items: center;
+            flex: 1 0;
           }
         }
       }
@@ -3282,5 +3288,25 @@ body {
 .projects {
   img {
     height: 120px;
+  }
+}
+
+.media {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  a {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: var(--mainColor30);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    svg {
+      height: 16px;
+      stroke: #1f3236;
+    }
   }
 }

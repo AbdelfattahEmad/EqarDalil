@@ -1415,6 +1415,10 @@ footer {
     }
   }
   .loadMore {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
     width: min-content;
     white-space: nowrap;
     margin: auto;
@@ -1423,12 +1427,13 @@ footer {
       width: 20px;
       height: 20px;
       object-fit: contain;
-      filter: invert(1) contrast(2);
+      color: var(--mainColor);
+      filter: invert(1) contrast(1);
     }
     .loadingAnimation {
       min-width: 20px;
       min-height: 20px;
-      border: 2px solid var(--whiteColor);
+      border: 2px solid var(--mainColor);
       border-top-color: transparent;
       border-radius: 50%;
       animation: rotate 1s linear infinite;
@@ -1493,6 +1498,7 @@ footer {
             }
           }
         }
+
         .swiper-button-next {
           left: 10px;
           top: unset;
@@ -1503,6 +1509,7 @@ footer {
             filter: invert(1);
           }
         }
+
         .swiper-button-prev {
           left: 55px;
           right: unset;
@@ -1513,6 +1520,7 @@ footer {
             filter: invert(1);
           }
         }
+
         .swiper-pagination {
           right: 10px !important;
           left: unset !important;
@@ -1559,6 +1567,7 @@ footer {
             display: flex;
             align-items: center;
             gap: 12px;
+            color: #fff;
             a {
               width: 42px;
               height: 42px;
@@ -1660,6 +1669,7 @@ footer {
     }
   }
 }
+
 .dataTables_wrapper {
   .table {
     text-align: center;
@@ -2369,12 +2379,13 @@ footer {
           a {
             display: flex;
             align-items: center;
-            flex: 1;
+            flex: 1 0;
             gap: 8px;
           }
           svg {
-            width: 20px;
-            height: 20px;
+            display: flex;
+            align-items: center;
+            flex: 1 0;
           }
         }
       }

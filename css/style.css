@@ -1509,6 +1509,9 @@ footer .copyR img {
   }
 }
 .allProjects .loadMore {
+  display: flex;
+  align-items: center;
+  gap: 12px;
   width: -moz-min-content;
   width: min-content;
   white-space: nowrap;
@@ -1520,12 +1523,13 @@ footer .copyR img {
   height: 20px;
   -o-object-fit: contain;
      object-fit: contain;
-  filter: invert(1) contrast(2);
+  color: var(--mainColor);
+  filter: invert(1) contrast(1);
 }
 .allProjects .loadMore .loadingAnimation {
   min-width: 20px;
   min-height: 20px;
-  border: 2px solid var(--whiteColor);
+  border: 2px solid var(--mainColor);
   border-top-color: transparent;
   border-radius: 50%;
   animation: rotate 1s linear infinite;
@@ -1670,6 +1674,7 @@ footer .copyR img {
   display: flex;
   align-items: center;
   gap: 12px;
+  color: #fff;
 }
 .projectDetails .inner .mainInfo .info .tags .media a {
   width: 42px;
@@ -2484,12 +2489,13 @@ footer .copyR img {
 .contactUs .contact .col .data .info a {
   display: flex;
   align-items: center;
-  flex: 1;
+  flex: 1 0;
   gap: 8px;
 }
 .contactUs .contact .col .data .info svg {
-  width: 20px;
-  height: 20px;
+  display: flex;
+  align-items: center;
+  flex: 1 0;
 }
 .contactUs .contact .col:hover .icon svg path {
   fill: #fff;

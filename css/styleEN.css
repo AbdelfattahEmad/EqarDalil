@@ -1026,8 +1026,8 @@ textarea.inputForm {
   border-radius: 100px;
 }
 .project .inner .tags span {
+  color: red;
   background-color: var(--secondColor);
-  color: var(--whiteColor);
   padding: 8px 16px;
   border-radius: 100px;
   display: flex;
@@ -1507,6 +1507,9 @@ footer .copyR img {
   }
 }
 .allProjects .loadMore {
+  display: flex;
+  align-items: center;
+  gap: 12px;
   width: -moz-min-content;
   width: min-content;
   white-space: nowrap;
@@ -2457,12 +2460,13 @@ footer .copyR img {
 .contactUs .contact .col .data .info a {
   display: flex;
   align-items: center;
-  flex: 1;
+  flex: 1 0;
   gap: 8px;
 }
 .contactUs .contact .col .data .info svg {
-  width: 20px;
-  height: 20px;
+  display: flex;
+  align-items: center;
+  flex: 1 0;
 }
 .contactUs .contact .col:hover .icon svg path {
   fill: #fff;
@@ -3388,4 +3392,23 @@ body .call_phone svg path {
 
 .projects img {
   height: 120px;
+}
+
+.media {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.media a {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--mainColor30);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.media a svg {
+  height: 16px;
+  stroke: #1f3236;
 }/*# sourceMappingURL=styleEN.css.map */
