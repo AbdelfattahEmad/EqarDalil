@@ -2489,13 +2489,13 @@ footer .copyR img {
 .contactUs .contact .col .data .info a {
   display: flex;
   align-items: center;
-  flex: 1 0;
-  gap: 8px;
+  gap: 6px;
 }
 .contactUs .contact .col .data .info svg {
   display: flex;
   align-items: center;
   flex: 1 0;
+  min-width: 24px !important;
 }
 .contactUs .contact .col:hover .icon svg path {
   fill: #fff;

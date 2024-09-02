@@ -2342,13 +2342,13 @@ footer {
           a {
             display: flex;
             align-items: center;
-            flex: 1 0;
             gap: 8px;
           }
           svg {
             display: flex;
             align-items: center;
             flex: 1 0;
+            min-width: 24px !important;
           }
         }
       }
