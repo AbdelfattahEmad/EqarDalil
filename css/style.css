@@ -879,92 +879,6 @@ textarea.inputForm {
   background-color: var(--whiteColor);
 }
 
-.fullSearch {
-  width: min(100% - 24px, 1320px);
-  background-color: var(--whiteColor);
-  margin: auto;
-  margin-top: -80px;
-  padding: 20px;
-  box-shadow: var(--BigShadow);
-  border-radius: 12px;
-  bottom: 16px;
-  left: 50%;
-  transform: translateX(-50%);
-  position: absolute;
-}
-.fullSearch form {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-@media (max-width: 992px) {
-  .fullSearch form {
-    flex-direction: column;
-  }
-}
-.fullSearch form .mainInputs {
-  flex: 1;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-}
-.fullSearch form .mainInputs .defaultInputs {
-  width: 100%;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-.fullSearch form .mainInputs .defaultInputs .inputField {
-  flex: 1;
-}
-.fullSearch form .mainInputs .moreFeatures,
-.fullSearch form .mainInputs .advancedSearch {
-  width: 100%;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-.fullSearch form .mainInputs .moreFeatures .inputField,
-.fullSearch form .mainInputs .advancedSearch .inputField {
-  flex: 1;
-}
-.fullSearch form .mainInputs .moreFeaturesBtn {
-  display: flex;
-  align-items: center;
-  background: none;
-  border: none;
-  gap: 8px;
-  margin-top: 20px;
-}
-.fullSearch form .btnGroup {
-  margin-top: 24px;
-  height: -moz-fit-content;
-  height: fit-content;
-  flex-wrap: wrap;
-}
-.fullSearch form .btnGroup .btn {
-  height: -moz-fit-content;
-  height: fit-content;
-  background-color: var(--secondColor10);
-  color: var(--secondColor);
-  border-color: var(--secondColor30);
-  justify-content: center;
-  white-space: nowrap;
-  min-width: 120px;
-  flex: 1;
-  max-width: 240px;
-}
-@media (min-width: 992px) {
-  .fullSearch form .btnGroup .btn {
-    min-width: 160px;
-  }
-}
-.fullSearch form .btnGroup .btn:nth-child(2n) {
-  background-color: var(--mainColor);
-  color: var(--whiteColor);
-  border-color: var(--mainColor);
-}
-
 .latestProjects {
   padding: 40px 0;
   display: flex;
@@ -3057,10 +2971,16 @@ footer .copyR img {
 
 .Map {
   position: relative;
+  width: 90%;
+  margin: 0 auto;
+  border-radius: 25px;
+  border: 2px solid var(--mainColor);
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
 }
 .Map #map {
   min-height: calc(100vh - 76px);
   width: 100%;
+  border-radius: 25px;
 }
 
 .fullSearchMap {
@@ -3070,7 +2990,7 @@ footer .copyR img {
   box-shadow: var(--BigShadow);
   border-radius: 12px;
   position: absolute;
-  bottom: 2%;
+  top: 2%;
   left: 50%;
   translate: -50%;
   background-color: #fff;

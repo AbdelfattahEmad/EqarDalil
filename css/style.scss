@@ -808,85 +808,7 @@ textarea.inputForm {
     }
   }
 }
-.fullSearch {
-  width: min(100% - 24px, 1320px);
-  background-color: var(--whiteColor);
-  margin: auto;
-  margin-top: -80px;
-  padding: 20px;
-  box-shadow: var(--BigShadow);
-  border-radius: 12px;
-  bottom: 16px;
-  left: 50%;
-  transform: translateX(-50%);
-  position: absolute;
 
-  form {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    @media (max-width: 992px) {
-      flex-direction: column;
-    }
-    .mainInputs {
-      flex: 1;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      .defaultInputs {
-        width: 100%;
-        display: flex;
-        flex-wrap: wrap;
-        gap: 8px;
-        .inputField {
-          flex: 1;
-        }
-      }
-      .moreFeatures,
-      .advancedSearch {
-        width: 100%;
-        display: flex;
-        flex-wrap: wrap;
-        gap: 8px;
-        .inputField {
-          flex: 1;
-        }
-      }
-      .moreFeaturesBtn {
-        display: flex;
-        align-items: center;
-        background: none;
-        border: none;
-        gap: 8px;
-        margin-top: 20px;
-      }
-    }
-    .btnGroup {
-      margin-top: 24px;
-      height: fit-content;
-      flex-wrap: wrap;
-      .btn {
-        height: fit-content;
-        background-color: var(--secondColor10);
-        color: var(--secondColor);
-        border-color: var(--secondColor30);
-        justify-content: center;
-        white-space: nowrap;
-        min-width: 120px;
-        flex: 1;
-        max-width: 240px;
-        @media (min-width: 992px) {
-          min-width: 160px;
-        }
-        &:nth-child(2n) {
-          background-color: var(--mainColor);
-          color: var(--whiteColor);
-          border-color: var(--mainColor);
-        }
-      }
-    }
-  }
-}
 .latestProjects {
   padding: 40px 0;
   display: flex;
@@ -2959,9 +2881,17 @@ footer {
 ////////////////////////////////////
 .Map {
   position: relative;
+  width: 90%;
+  margin: 0 auto;
+  border-radius: 25px;
+  border: 2px solid var(--mainColor);
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+
   #map {
     min-height: calc(100vh - 76px);
+    //height:400px;
     width: 100%;
+    border-radius: 25px;
   }
 }
 .fullSearchMap {
@@ -2971,7 +2901,7 @@ footer {
   box-shadow: var(--BigShadow);
   border-radius: 12px;
   position: absolute;
-  bottom: 2%;
+  top: 2%;
   left: 50%;
   translate: -50%;
   background-color: #fff;

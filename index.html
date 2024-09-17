@@ -197,11 +197,11 @@
     <!--((((((((((((((((((( content )))))))))))))))))))-->
     <!--(((((((((((((((((((((((()))))))))))))))))))))))-->
     <content>
-      <section class="Map">
+      <section class="Map" style="height: 400px">
         <!--The div element for the map -->
         <div id="map"></div>
 
-        <section class="fullSearch">
+        <section class="fullSearchMap">
           <form action="">
             <!-- main Inputs -->
             <div class="mainInputs">
@@ -1401,22 +1401,27 @@
         const { AdvancedMarkerElement } = await google.maps.importLibrary(
           "marker"
         );
-        const center = { lat: 24.7136, lng: 46.6753 };
+        const position = { lat: 26.33333, lng: 43.96667 };
         const map = new Map(document.getElementById("map"), {
           zoom: 7,
-          center,
-          mapId: "DEMO_MAP_ID",
+          mapTypeId: "satellite",
+          center: position,
+          mapId: "satellite",
+          disableDefaultUI: true,
         });
         for (const property of properties) {
-          const AdvancedMarkerElement =
-            new google.maps.marker.AdvancedMarkerElement({
-              map,
-              content: buildContent(property),
-              position: property.position,
-              title: property.description,
-            });
-          AdvancedMarkerElement.addListener("click", () => {
-            toggleHighlight(AdvancedMarkerElement, property);
+          const MarkerElement = new AdvancedMarkerElement({
+            map,
+            content: buildContent(property),
+            position: position,
+            title: property.description,
+          });
+          MarkerElement.addListener("click", () => {
+            if (highlightedMarker) {
+              toggleHighlight(highlightedMarker, false); // Remove highlight from previous marker
+            }
+            toggleHighlight(MarkerElement, true); // Highlight the clicked marker
+            highlightedMarker = MarkerElement; // Update the currently highlighted marker
           });
         }
       }
@@ -1449,37 +1454,38 @@
         content.classList.add("property");
 
         content.innerHTML = `
-      <div class="propertyLink">
-        <p class="show_price">${property.price}</p>
-        <div class="details">
-          <div class="content">
-            <div class="tit">
-              <div class="address">${property.address}</div>
-              <div class="type">${property.type}</div>
+        <div class="propertyLink">
+          <p class="show_price">${property.price}</p>
+          <div class="details">
+            <div class="content">
+              <div class="tit">
+                <div class="address">${property.address}</div>
+                <div class="type">${property.type}</div>
+              </div>
+              <div class="description_home">${property.description}</div>
+              <div class="price">${property.price}</div>
+              <ul class="property-details">
+                <li>المساحة: ${property.area}</li>
+                <li>عرض الشارع: ${property.streetWidth}</li>
+              </ul>
+              <a href="projectDetails.html" class="more-info-link">
+                <svg xmlns="http://www.w3.org/2000/svg" height="14" viewBox="0 0 128 128" class="arrow-icon">
+                  <g>
+                    <path d="M124 8v36c0 2.211-1.789 4-4 4s-4-1.789-4-4V17.656L58.828 74.828C58.047 75.609 57.023 76 56 76s-2.047-.391-2.828-1.172a3.997 3.997 0 0 1 0-5.656L110.344 12H84c-2.211 0-4-1.789-4-4s1.789-4 4-4h36c2.211 0 4 1.789 4 4zm-16 104V64c0-2.211-1.789-4-4-4s-4 1.789-4 4v48c0 2.207-1.793 4-4 4H16c-2.207 0-4-1.793-4-4V32c0-2.207 1.793-4 4-4h48c2.211 0 4-1.789 4-4s-1.789-4-4-4H16C9.383 20 4 25.383 4 32v80c0 6.617 5.383 12 12 12h80c6.617 0 12-5.383 12-12z" fill="#000000"></path>
+                  </g>
+                </svg>
+                عرض المزيد
+              </a>
             </div>
-            <div class="description_home">${property.description}</div>
-            <div class="price">${property.price}</div>
-            <ul class="property-details">
-              <li>المساحة: ${property.area}</li>
-              <li>عرض الشارع: ${property.streetWidth}</li>
-            </ul>
-            <a href="projectDetails.html" class="more-info-link">
-              <svg xmlns="http://www.w3.org/2000/svg" height="14" viewBox="0 0 128 128" class="arrow-icon">
-                <g>
-                  <path d="M124 8v36c0 2.211-1.789 4-4 4s-4-1.789-4-4V17.656L58.828 74.828C58.047 75.609 57.023 76 56 76s-2.047-.391-2.828-1.172a3.997 3.997 0 0 1 0-5.656L110.344 12H84c-2.211 0-4-1.789-4-4s1.789-4 4-4h36c2.211 0 4 1.789 4 4zm-16 104V64c0-2.211-1.789-4-4-4s-4 1.789-4 4v48c0 2.207-1.793 4-4 4H16c-2.207 0-4-1.793-4-4V32c0-2.207 1.793-4 4-4h48c2.211 0 4-1.789 4-4s-1.789-4-4-4H16C9.383 20 4 25.383 4 32v80c0 6.617 5.383 12 12 12h80c6.617 0 12-5.383 12-12z" fill="#000000"></path>
-                </g>
-              </svg>
-              عرض المزيد
+            <a class="image" href="projectDetails.html">
+              <img src="${property.image}" alt="صورة العقار" class="img"/>
             </a>
           </div>
-          <a class="image" href="projectDetails.html">
-            <img src="${property.image}" alt="صورة العقار" class="img"/>
-          </a>
         </div>
-      </div>
-    `;
+      `;
         return content;
       }
+
       const properties = [
         {
           address: "مدينه جده",
