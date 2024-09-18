@@ -2976,13 +2976,16 @@ footer .copyR img {
   border-radius: 25px;
   border: 2px solid var(--mainColor);
   box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
-  margin-top: 40px;
-  margin-bottom: 40px;
+  margin-top: 20px;
+  margin-bottom: 20px;
 }
 .Map #map {
-  min-height: calc(100vh - 200px);
+  min-height: calc(100vh - 250px);
   width: 100%;
   border-radius: 25px;
+}
+.Map .maping .fullSearch {
+  margin-top: 0;
 }
 
 .fullSearchMap {
