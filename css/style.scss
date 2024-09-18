@@ -2967,9 +2967,11 @@ footer {
   border-radius: 25px;
   border: 2px solid var(--mainColor);
   box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  margin-top: 40px;
+  margin-bottom: 40px;
 
   #map {
-    min-height: calc(100vh - 76px);
+    min-height: calc(100vh - 200px);
     //height:400px;
     width: 100%;
     border-radius: 25px;
@@ -3357,7 +3359,9 @@ body {
 }
 ///////////////////
 ///
-
+///
+///
+///
 .offer {
   .fullSearch {
     width: min(100% - 24px, 1320px);
@@ -3367,6 +3371,88 @@ body {
     padding: 20px;
     box-shadow: var(--BigShadow);
     border-radius: 12px;
+
+    form {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      @media (max-width: 992px) {
+        flex-direction: column;
+      }
+      .mainInputs {
+        flex: 1;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        .defaultInputs {
+          width: 100%;
+          display: flex;
+          flex-wrap: wrap;
+          gap: 8px;
+          .inputField {
+            flex: 1;
+          }
+        }
+        .moreFeatures,
+        .advancedSearch {
+          width: 100%;
+          display: flex;
+          flex-wrap: wrap;
+          gap: 8px;
+          .inputField {
+            flex: 1;
+          }
+        }
+        .moreFeaturesBtn {
+          display: flex;
+          align-items: center;
+          background: none;
+          border: none;
+          gap: 8px;
+          margin-top: 20px;
+        }
+      }
+      .btnGroup {
+        margin-top: 24px;
+        height: fit-content;
+        flex-wrap: wrap;
+        .btn {
+          height: fit-content;
+          background-color: var(--secondColor10);
+          color: var(--secondColor);
+          border-color: var(--secondColor30);
+          justify-content: center;
+          white-space: nowrap;
+          min-width: 120px;
+          flex: 1;
+          max-width: 240px;
+          @media (min-width: 992px) {
+            min-width: 160px;
+          }
+          &:nth-child(2n) {
+            background-color: var(--mainColor);
+            color: var(--whiteColor);
+            border-color: var(--mainColor);
+          }
+        }
+      }
+    }
+  }
+}
+
+.maping {
+  .fullSearch {
+    width: min(100% - 24px, 1320px);
+    background-color: var(--whiteColor);
+    margin: auto;
+    margin-top: 20px;
+    padding: 20px;
+    box-shadow: var(--BigShadow);
+    border-radius: 12px;
+    position: absolute;
+    top: 4%;
+    right: 50%;
+    translate: 50%;
 
     form {
       display: flex;

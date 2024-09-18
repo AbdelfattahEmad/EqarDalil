@@ -2976,9 +2976,11 @@ footer .copyR img {
   border-radius: 25px;
   border: 2px solid var(--mainColor);
   box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  margin-top: 40px;
+  margin-bottom: 40px;
 }
 .Map #map {
-  min-height: calc(100vh - 76px);
+  min-height: calc(100vh - 200px);
   width: 100%;
   border-radius: 25px;
 }
@@ -3438,6 +3440,92 @@ body .call_phone svg path {
   }
 }
 .offer .fullSearch form .btnGroup .btn:nth-child(2n) {
+  background-color: var(--mainColor);
+  color: var(--whiteColor);
+  border-color: var(--mainColor);
+}
+
+.maping .fullSearch {
+  width: min(100% - 24px, 1320px);
+  background-color: var(--whiteColor);
+  margin: auto;
+  margin-top: 20px;
+  padding: 20px;
+  box-shadow: var(--BigShadow);
+  border-radius: 12px;
+  position: absolute;
+  top: 4%;
+  right: 50%;
+  translate: 50%;
+}
+.maping .fullSearch form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+@media (max-width: 992px) {
+  .maping .fullSearch form {
+    flex-direction: column;
+  }
+}
+.maping .fullSearch form .mainInputs {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.maping .fullSearch form .mainInputs .defaultInputs {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.maping .fullSearch form .mainInputs .defaultInputs .inputField {
+  flex: 1;
+}
+.maping .fullSearch form .mainInputs .moreFeatures,
+.maping .fullSearch form .mainInputs .advancedSearch {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.maping .fullSearch form .mainInputs .moreFeatures .inputField,
+.maping .fullSearch form .mainInputs .advancedSearch .inputField {
+  flex: 1;
+}
+.maping .fullSearch form .mainInputs .moreFeaturesBtn {
+  display: flex;
+  align-items: center;
+  background: none;
+  border: none;
+  gap: 8px;
+  margin-top: 20px;
+}
+.maping .fullSearch form .btnGroup {
+  margin-top: 24px;
+  height: -moz-fit-content;
+  height: fit-content;
+  flex-wrap: wrap;
+}
+.maping .fullSearch form .btnGroup .btn {
+  height: -moz-fit-content;
+  height: fit-content;
+  background-color: var(--secondColor10);
+  color: var(--secondColor);
+  border-color: var(--secondColor30);
+  justify-content: center;
+  white-space: nowrap;
+  min-width: 120px;
+  flex: 1;
+  max-width: 240px;
+}
+@media (min-width: 992px) {
+  .maping .fullSearch form .btnGroup .btn {
+    min-width: 160px;
+  }
+}
+.maping .fullSearch form .btnGroup .btn:nth-child(2n) {
   background-color: var(--mainColor);
   color: var(--whiteColor);
   border-color: var(--mainColor);
