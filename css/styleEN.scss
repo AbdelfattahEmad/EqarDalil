@@ -810,85 +810,87 @@ textarea.inputForm {
     }
   }
 }
-.fullSearch {
-  width: min(100% - 24px, 1320px);
-  background-color: var(--whiteColor);
-  margin: auto;
-  margin-top: -80px;
-  padding: 20px;
-  box-shadow: var(--BigShadow);
-  border-radius: 12px;
-  bottom: 16px;
-  left: 50%;
-  transform: translateX(-50%);
-  position: absolute;
+// .fullSearch {
+//   width: min(100% - 24px, 1320px);
+//   background-color: var(--whiteColor);
+//   margin: auto;
+//   margin-top: -80px;
+//   padding: 20px;
+//   box-shadow: var(--BigShadow);
+//   border-radius: 12px;
+//   bottom: 16px;
+//   left: 50%;
+//   transform: translateX(-50%);
+//   position: absolute;
 
-  form {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    @media (max-width: 992px) {
-      flex-direction: column;
-    }
-    .mainInputs {
-      flex: 1;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      .defaultInputs {
-        width: 100%;
-        display: flex;
-        flex-wrap: wrap;
-        gap: 8px;
-        .inputField {
-          flex: 1;
-        }
-      }
-      .moreFeatures,
-      .advancedSearch {
-        width: 100%;
-        display: flex;
-        flex-wrap: wrap;
-        gap: 8px;
-        .inputField {
-          flex: 1;
-        }
-      }
-      .moreFeaturesBtn {
-        display: flex;
-        align-items: center;
-        background: none;
-        border: none;
-        gap: 8px;
-        margin-top: 20px;
-      }
-    }
-    .btnGroup {
-      margin-top: 24px;
-      height: fit-content;
-      flex-wrap: wrap;
-      .btn {
-        height: fit-content;
-        background-color: var(--secondColor10);
-        color: var(--secondColor);
-        border-color: var(--secondColor30);
-        justify-content: center;
-        white-space: nowrap;
-        min-width: 120px;
-        flex: 1;
-        max-width: 240px;
-        @media (min-width: 992px) {
-          min-width: 160px;
-        }
-        &:nth-child(2n) {
-          background-color: var(--mainColor);
-          color: var(--whiteColor);
-          border-color: var(--mainColor);
-        }
-      }
-    }
-  }
-}
+//   form {
+//     display: flex;
+//     flex-wrap: wrap;
+//     gap: 8px;
+//     @media (max-width: 992px) {
+//       flex-direction: column;
+//     }
+//     .mainInputs {
+//       flex: 1;
+//       display: flex;
+//       flex-wrap: wrap;
+//       gap: 12px;
+//       .defaultInputs {
+//         width: 100%;
+//         display: flex;
+//         flex-wrap: wrap;
+//         gap: 8px;
+//         .inputField {
+//           flex: 1;
+//         }
+//       }
+//       .moreFeatures,
+//       .advancedSearch {
+//         width: 100%;
+//         display: flex;
+//         flex-wrap: wrap;
+//         gap: 8px;
+//         .inputField {
+//           flex: 1;
+//         }
+//       }
+//       .moreFeaturesBtn {
+//         display: flex;
+//         align-items: center;
+//         background: none;
+//         border: none;
+//         gap: 8px;
+//         margin-top: 20px;
+//       }
+//     }
+
+//     .btnGroup {
+//       margin-top: 24px;
+//       height: fit-content;
+//       flex-wrap: wrap;
+//       .btn {
+//         height: fit-content;
+//         background-color: var(--secondColor10);
+//         color: var(--secondColor);
+//         border-color: var(--secondColor30);
+//         justify-content: center;
+//         white-space: nowrap;
+//         min-width: 120px;
+//         flex: 1;
+//         max-width: 240px;
+//         @media (min-width: 992px) {
+//           min-width: 160px;
+//         }
+//         &:nth-child(2n) {
+//           background-color: var(--mainColor);
+//           color: var(--whiteColor);
+//           border-color: var(--mainColor);
+//         }
+//       }
+//     }
+//   }
+// }
+
 .latestProjects {
   padding: 40px 0;
   display: flex;
@@ -1444,6 +1446,7 @@ footer {
     }
   }
 }
+
 .projectDetails {
   .inner {
     width: min(100% - 24px, 1320px);
@@ -3004,6 +3007,22 @@ footer {
     }
   }
 }
+.full_visits {
+  width: min(100% - 24px, 1320px);
+  padding: 20px;
+  box-shadow: var(--BigShadow);
+  border-radius: 12px;
+  position: absolute;
+  top: 20%;
+  left: 50%;
+  translate: -50%;
+  background-color: #fff;
+  transition: 0.3s ease !important;
+  &:hover {
+    background-color: #ffffff;
+  }
+}
+
 /*
  * Property styles in unhighlighted state.
  */
@@ -3317,6 +3336,172 @@ body {
     svg {
       height: 16px;
       stroke: #1f3236;
+    }
+  }
+}
+
+////////
+///
+///
+///
+///
+///
+.offer {
+  .fullSearch {
+    width: min(100% - 24px, 1320px);
+    background-color: var(--whiteColor);
+    margin: auto;
+    margin-top: 20px;
+    padding: 20px;
+    box-shadow: var(--BigShadow);
+    border-radius: 12px;
+
+    form {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      @media (max-width: 992px) {
+        flex-direction: column;
+      }
+      .mainInputs {
+        flex: 1;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        .defaultInputs {
+          width: 100%;
+          display: flex;
+          flex-wrap: wrap;
+          gap: 8px;
+          .inputField {
+            flex: 1;
+          }
+        }
+        .moreFeatures,
+        .advancedSearch {
+          width: 100%;
+          display: flex;
+          flex-wrap: wrap;
+          gap: 8px;
+          .inputField {
+            flex: 1;
+          }
+        }
+        .moreFeaturesBtn {
+          display: flex;
+          align-items: center;
+          background: none;
+          border: none;
+          gap: 8px;
+          margin-top: 20px;
+        }
+      }
+      .btnGroup {
+        margin-top: 24px;
+        height: fit-content;
+        flex-wrap: wrap;
+        .btn {
+          height: fit-content;
+          background-color: var(--secondColor10);
+          color: var(--secondColor);
+          border-color: var(--secondColor30);
+          justify-content: center;
+          white-space: nowrap;
+          min-width: 120px;
+          flex: 1;
+          max-width: 240px;
+          @media (min-width: 992px) {
+            min-width: 160px;
+          }
+          &:nth-child(2n) {
+            background-color: var(--mainColor);
+            color: var(--whiteColor);
+            border-color: var(--mainColor);
+          }
+        }
+      }
+    }
+  }
+}
+
+.maping {
+  .fullSearch {
+    width: min(100% - 24px, 1320px);
+    background-color: var(--whiteColor);
+    margin: auto;
+    margin-top: 20px;
+    padding: 20px;
+    box-shadow: var(--BigShadow);
+    border-radius: 12px;
+    position: absolute;
+    top: 4%;
+    right: 50%;
+    translate: 50%;
+
+    form {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      @media (max-width: 992px) {
+        flex-direction: column;
+      }
+      .mainInputs {
+        flex: 1;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        .defaultInputs {
+          width: 100%;
+          display: flex;
+          flex-wrap: wrap;
+          gap: 8px;
+          .inputField {
+            flex: 1;
+          }
+        }
+        .moreFeatures,
+        .advancedSearch {
+          width: 100%;
+          display: flex;
+          flex-wrap: wrap;
+          gap: 8px;
+          .inputField {
+            flex: 1;
+          }
+        }
+        .moreFeaturesBtn {
+          display: flex;
+          align-items: center;
+          background: none;
+          border: none;
+          gap: 8px;
+          margin-top: 20px;
+        }
+      }
+      .btnGroup {
+        margin-top: 24px;
+        height: fit-content;
+        flex-wrap: wrap;
+        .btn {
+          height: fit-content;
+          background-color: var(--secondColor10);
+          color: var(--secondColor);
+          border-color: var(--secondColor30);
+          justify-content: center;
+          white-space: nowrap;
+          min-width: 120px;
+          flex: 1;
+          max-width: 240px;
+          @media (min-width: 992px) {
+            min-width: 160px;
+          }
+          &:nth-child(2n) {
+            background-color: var(--mainColor);
+            color: var(--whiteColor);
+            border-color: var(--mainColor);
+          }
+        }
+      }
     }
   }
 }

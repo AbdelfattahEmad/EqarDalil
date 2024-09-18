@@ -3057,6 +3057,23 @@ footer .copyR img {
   border-color: var(--mainColor);
 }
 
+.full_visits {
+  width: min(100% - 24px, 1320px);
+  margin-top: 30px;
+  padding: 20px;
+  box-shadow: var(--BigShadow);
+  border-radius: 12px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  translate: -50%;
+  background-color: #fff;
+  transition: 0.3s ease !important;
+}
+.full_visits:hover {
+  background-color: #ffffff;
+}
+
 /*
  * Property styles in unhighlighted state.
  */
@@ -3342,4 +3359,86 @@ body .call_phone svg path {
 
 .projects img {
   height: 120px;
+}
+
+.offer .fullSearch {
+  width: min(100% - 24px, 1320px);
+  background-color: var(--whiteColor);
+  margin: auto;
+  margin-top: 20px;
+  padding: 20px;
+  box-shadow: var(--BigShadow);
+  border-radius: 12px;
+}
+.offer .fullSearch form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+@media (max-width: 992px) {
+  .offer .fullSearch form {
+    flex-direction: column;
+  }
+}
+.offer .fullSearch form .mainInputs {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.offer .fullSearch form .mainInputs .defaultInputs {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.offer .fullSearch form .mainInputs .defaultInputs .inputField {
+  flex: 1;
+}
+.offer .fullSearch form .mainInputs .moreFeatures,
+.offer .fullSearch form .mainInputs .advancedSearch {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.offer .fullSearch form .mainInputs .moreFeatures .inputField,
+.offer .fullSearch form .mainInputs .advancedSearch .inputField {
+  flex: 1;
+}
+.offer .fullSearch form .mainInputs .moreFeaturesBtn {
+  display: flex;
+  align-items: center;
+  background: none;
+  border: none;
+  gap: 8px;
+  margin-top: 20px;
+}
+.offer .fullSearch form .btnGroup {
+  margin-top: 24px;
+  height: -moz-fit-content;
+  height: fit-content;
+  flex-wrap: wrap;
+}
+.offer .fullSearch form .btnGroup .btn {
+  height: -moz-fit-content;
+  height: fit-content;
+  background-color: var(--secondColor10);
+  color: var(--secondColor);
+  border-color: var(--secondColor30);
+  justify-content: center;
+  white-space: nowrap;
+  min-width: 120px;
+  flex: 1;
+  max-width: 240px;
+}
+@media (min-width: 992px) {
+  .offer .fullSearch form .btnGroup .btn {
+    min-width: 160px;
+  }
+}
+.offer .fullSearch form .btnGroup .btn:nth-child(2n) {
+  background-color: var(--mainColor);
+  color: var(--whiteColor);
+  border-color: var(--mainColor);
 }/*# sourceMappingURL=style.css.map */
