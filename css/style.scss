@@ -3530,6 +3530,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    flex-wrap: wrap;
   }
   .Select_Btn {
     display: flex;
@@ -3537,6 +3538,7 @@ body {
     gap: 4px;
     padding: 6px;
     border-radius: 5px;
+    margin-bottom: 2px;
     &:hover {
       cursor: pointer;
       border: 1px solid var(--mainColor);
@@ -3557,6 +3559,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
+    margin-bottom: 5px;
     &:hover {
       cursor: pointer;
       border: 1px solid #000;
@@ -3667,6 +3670,8 @@ body {
       background: rgba(0, 0, 0, .8);
       visibility: visible;
       animation: fadein .8s;
+      height: 60vh;
+      border-radius: 12px;
       .container {
         .search-main {
           input {

@@ -3538,6 +3538,7 @@ body .call_phone svg path {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
 }
 .fullSearch .Select_Btn {
   display: flex;
@@ -3545,6 +3546,7 @@ body .call_phone svg path {
   gap: 4px;
   padding: 6px;
   border-radius: 5px;
+  margin-bottom: 2px;
 }
 .fullSearch .Select_Btn:hover {
   cursor: pointer;
@@ -3565,6 +3567,7 @@ body .call_phone svg path {
   display: flex;
   align-items: center;
   justify-content: center;
+  margin-bottom: 5px;
 }
 .fullSearch .Search_btn:hover {
   cursor: pointer;
@@ -3668,6 +3671,8 @@ body .call_phone svg path {
   background: rgba(0, 0, 0, 0.8);
   visibility: visible;
   animation: fadein 0.8s;
+  height: 60vh;
+  border-radius: 12px;
 }
 .fullSearch #search-box.-open .container .search-main input {
   font-size: 25px;
