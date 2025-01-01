@@ -3532,4 +3532,153 @@ body .call_phone svg path {
   background-color: var(--mainColor);
   color: var(--whiteColor);
   border-color: var(--mainColor);
+}
+
+.fullSearch .Selects {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.fullSearch .Select_Btn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px;
+  border-radius: 5px;
+}
+.fullSearch .Select_Btn:hover {
+  cursor: pointer;
+  border: 1px solid var(--mainColor);
+}
+.fullSearch .Select_Btn img {
+  width: 25px;
+}
+.fullSearch .Select_Btn span {
+  font-size: 15px;
+  color: var(--mainColor);
+}
+.fullSearch .Search_btn {
+  border: 1px solid var(--mainColor);
+  padding: 5px 25px;
+  background-color: #fff;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.fullSearch .Search_btn:hover {
+  cursor: pointer;
+  border: 1px solid #000;
+}
+.fullSearch .Search_btn img {
+  width: 15px;
+}
+.fullSearch #search-box {
+  visibility: hidden;
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 999999999;
+}
+.fullSearch #search-box .container {
+  display: table;
+  width: 100%;
+  height: 100%;
+}
+.fullSearch #search-box .container .close {
+  position: absolute;
+  right: 32px;
+  top: 32px;
+  width: 32px;
+  height: 32px;
+  opacity: 0.3;
+}
+.fullSearch #search-box .container .close:hover {
+  opacity: 1;
+}
+.fullSearch #search-box .container .close:before,
+.fullSearch #search-box .container .close:after {
+  position: absolute;
+  left: 15px;
+  content: " ";
+  height: 33px;
+  width: 2px;
+  background-color: white;
+}
+.fullSearch #search-box .container .close:before {
+  transform: rotate(45deg);
+}
+.fullSearch #search-box .container .close:after {
+  transform: rotate(-45deg);
+}
+.fullSearch #search-box .container .search-main {
+  display: table-cell;
+  vertical-align: middle;
+}
+.fullSearch #search-box .container .search-main .search-inner {
+  width: 80%;
+  margin: 0 auto;
+}
+.fullSearch #search-box .container .search-main form {
+  position: relative;
+}
+.fullSearch #search-box .container .search-main input {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  padding: 12px 74px 12px 0;
+  font-size: 72px;
+  height: 84px;
+  border-bottom: 2px solid white;
+  display: block;
+  color: white;
+  margin-bottom: 0;
+  width: 100%;
+  transform: scale3d(0, 1, 1);
+  transform-origin: 0% 50%;
+  transition: transform 3s;
+}
+.fullSearch #search-box .container .search-main input:focus {
+  outline: none;
+}
+.fullSearch #search-box .container .search-main button {
+  border: 0;
+  left: auto;
+  outline: none;
+  padding: 0;
+  position: absolute;
+  right: 0;
+  top: 0.3em;
+  bottom: 0.3em;
+  background: transparent;
+  font-size: 43px;
+}
+.fullSearch #search-box .container .search-main .search-info {
+  display: block;
+  color: white;
+  text-align: right;
+  float: right;
+  margin-top: 4px;
+}
+.fullSearch #search-box.-open {
+  background: rgba(0, 0, 0, 0.8);
+  visibility: visible;
+  animation: fadein 0.8s;
+}
+.fullSearch #search-box.-open .container .search-main input {
+  font-size: 25px;
+  transform: scale3d(1, 1, 1);
+  transition-duration: 1s;
+}
+@keyframes fadein {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
 }/*# sourceMappingURL=style.css.map */
